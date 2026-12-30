@@ -2,6 +2,35 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V19　꺼지지 않는 등불　2026.12.30
+
+[무한 경영 열기](https://superedbull.github.io/Kai_Studio/games/pawn/index.html?v=19)
+
+제목 화면에서 **무한 경영 시작**을 누르면 150만 원으로 첫날을 엽니다. 하루 세 손님과 거래하고 장부를 마감하면 내일도 영업할 수 있습니다. **경영 체험**은 저장되지 않으며 창을 닫으면 체험 기록이 사라집니다.
+
+### V12~V19 통합 업데이트
+
+- **V12 단골의 기억**　새 가게를 열면 선택한 본편의 지난 거래가 단골의 기억에 남습니다. 전당표를 대조하고 손님에게 답해 보세요. 신뢰를 쌓은 단골에게는 하루 한 번 특별 주문으로 더 좋은 값을 받을 수 있습니다.
+- **V13 첫 거래 안내**　본편 첫 거래에서 관찰, 근거 제시, 가격 제안 순서를 안내합니다. 무한 경영은 영업대, 진열장, 가게 관리, 검은 파도, 도감, 장부로 나눴습니다.
+- **V14 정밀 감정**　새 도감 400종 중 120종은 희귀판입니다. 확대경으로 홈을, 자외선으로 형광점을, 분해핀으로 고정핀을 확인하세요. 모조품 80종은 표식의 개수까지 따라 했으니 모양도 대조해야 합니다.
+- **V15 시세와 경쟁**　날마다 품목별 시세가 달라지고 닷새마다 희귀품 특별전이 열립니다. 경쟁자의 제안가를 확인하고 매입품을 바로 팔지, 가격표를 붙여 마감까지 기다릴지 결정하세요.
+- **V16 손님 연출**　손님이 가방을 들고 들어와 앉아 물건을 꺼냅니다. 흥정과 거래 결과에 따른 반응을 추가했습니다. 설정에서 동작을 줄일 수 있습니다.
+- **V17 가게 확장**　진열장, 보관실, 감정실을 각각 세 단계까지 확장하세요. 매입한 물건이 선반에 놓이고 시간대와 날씨에 따라 가게 풍경이 달라집니다.
+- **V18 검은 파도**　경찰과 장물 조직이 얽힌 사건 7편에 각 5가지 결말이 있습니다. 증거와 증언을 대조한 뒤 누구에게 맡길지 결정하세요. 다시 조사해 다른 결말을 기록할 수 있고 보상은 사건별로 처음 한 번만 받습니다.
+- **V19 무한 경영**　영업일 제한 없이 감정사, 판매원, 경비원을 고용하고 운영비와 급여를 관리하세요. 업적을 달성하고 진품을 영구 소장할 수 있습니다. 소장한 물건은 다시 팔 수 없습니다.
+
+**저장과 이전**　기존 본편 세 사건과 외전 ‘자정의 전당표’는 그대로 이어갈 수 있습니다. 같은 사이트와 브라우저에서 제11판까지의 본편 장부를 읽으며 이후 본편 진행은 `ym.files.v19`, 무한 경영은 `ym.pier.v19`에 따로 저장합니다. 기기를 바꿀 때는 포털의 **저장 기록 관리**에서 함께 백업하세요. 게임 안에서 직접 옮길 때는 본편과 외전의 저장 기록을 내보내고, 무한 경영은 **장부 → 장부 옮기기**에서 `YM19-`로 시작하는 기록을 별도로 복사하세요.
+
+### V19　The Light Stays On
+
+This release combines milestones V12–V19. Choose **무한 경영 시작** to open an endless shop with ₩1,500,000. Trade with three visitors a day, then close the books and start another day. Choose **경영 체험** to practice without saving. The game is in Korean.
+
+Regulars remember deals from the selected campaign. Trusted customers can place a premium order once a day. A first-trade guide, animated visits and a shop that changes with the weather accompany a catalogue of 400 items, including 120 rare editions. Compare the shape and number of marks, watch daily prices and competing bids, expand three rooms and hire an appraiser, a salesperson and a guard. Collect genuine items, unlock achievements and follow seven linked Black Tide investigations with 35 endings in total.
+
+Campaign saves through V11 can be resumed. Endless mode has its own save. A portal backup includes both. For manual transfers, export the campaign and side story, then copy the separate `YM19-` ledger from **장부 → 장부 옮기기**.
+
+[제11판 복구 기준 · V11 rollback snapshot](https://github.com/superedbull/Kai_Studio/tree/e2e7d4a2430d8fe4d78310583876b282266acbe9/games/pawn)　복구 전에는 두 장부를 모두 백업하세요. V11에서는 V19 기록을 읽을 수 없습니다. Back up both saves before reverting. V11 cannot read V19 records.
+
 ## V11　값을 묻는 밤　2026.12.30
 
 **제목 화면 → 값을 묻는 밤 → 흥정 체험**으로 손목시계를 먼저 살펴보세요. 확대 그림에서 보이는 내용과 손님의 말을 대조하세요. 체험은 별도 자금 120만 원으로 시작하고 본편 장부에 남지 않습니다.
