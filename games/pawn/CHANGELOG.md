@@ -2,6 +2,22 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V9　사진관의 불 꺼진 밤　2026.12.30
+
+사진전 개막을 앞두고 〈첫차〉가 사라진 지 8년. 신문사 자료실에서 그날 밤을 찍은 필름 세 장이 나왔습니다. 수리공은 정말 사진을 훔쳤을까요?
+
+- **바로 체험하기**　제목 화면에서 **사진관의 불 꺼진 밤 → 암실 체험 시작**을 누르세요. 세 장을 연달아 조사할 수 있습니다. 체험은 본편을 바꾸지 않습니다.
+- **암실에서**　사진 가운데를 좌우로 끌어 두 삼각형을 맞추세요. 방향키와 화면 버튼도 쓸 수 있습니다. 빛의 세기를 조절하고 사진을 인화하세요. 셔터 소리를 끄고도 모든 단서를 확인할 수 있습니다.
+- **사진과 증언**　시계를 확대하거나 사진 설명을 읽고 시각을 고르세요. 손님의 세 마디 중 사진과 맞지 않는 말 하나를 짚고, 그 말을 반박하는 증거를 제시하세요. 틀리면 힌트가 나옵니다. 다시 시도해도 불이익은 없습니다.
+- **마지막 대조**　같은 어른이 찍힌 사진 두 장을 골라 그날 밤의 동선을 밝히세요. 정정 기사에 무엇을 실을지에 따라 두 가지 후일담으로 이어집니다. 본편에서는 사건을 마치면 평판이 최대 1 오릅니다. 상한은 10입니다.
+- **본편과 저장**　세 사건 모두 1·3·5일 차에 필름이 한 장씩 도착합니다. 마지막 선택 전까지 순서대로 조사할 수 있습니다. 인화와 시각 판독, 심문 완료, 최종 대조와 후일담 선택이 저장됩니다. 필름을 맞추는 도중에 창을 닫으면 위치와 밝기는 초기화됩니다. 기존 본편 결말 21종, 막차 유실물과 재방문, 외전은 유지됩니다.
+
+이전 본편 장부를 읽고 V9에 진행을 따로 저장합니다. 기기나 브라우저를 옮길 때는 게임 안의 **저장 기록 내보내기**와 **저장 기록 불러오기**를 사용하세요. 이전 판으로 복구할 때는 [V8 게임 파일](https://github.com/superedbull/Kai_Studio/tree/dcb56d9faa20ee20e7dcf3281930d0fc5199d5f7/games/pawn)과 V8에서 보관한 기록을 사용하세요. V8은 V9에서 만든 장부를 읽지 못합니다.
+
+### The Night the Studio Went Dark
+
+Open **사진관의 불 꺼진 밤 → 암실 체험 시작** for a separate trial. Align each negative, adjust the exposure and print the photograph. Read the clock and challenge a statement with physical evidence. Compare two photographs to reconstruct the route and decide what the newspaper should publish. The case has two epilogues. In all three campaigns the negatives arrive on days 1, 3 and 5. Existing saves and the 21 campaign endings carry over. The game is in Korean.
+
 ## V8　두 번째 노크　2026.12.30
 
 “그날 우산 아래엔 아이가 몇 명이었을까요?” 문해진이 낡은 사진 세 장을 내밉니다. 수첩에는 그날 두 사람이 했던 말이 고스란히 남아 있습니다.
