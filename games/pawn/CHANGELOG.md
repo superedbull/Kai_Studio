@@ -2,6 +2,21 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V23　손끝의 감정　2026.12.30
+
+**105만원으로 네 점 중 무엇을 살까요?** 제목 화면에서 **봉인 경매**를 누르세요. 첫 물건에 저울추를 올려 균형을 맞추고, 무게가 기준 범위 안에 드는지 확인하세요. 경쟁자에게 넘기면 다음 물건에 쓸 돈을 아낄 수 있습니다.
+
+- **직접 감정**　저울로 무게를 재고, 수신기의 주파수를 맞춰 긴 신호와 짧은 신호를 대조하세요. 인장을 돌려 사라진 획을 찾거나 손님에게 서류의 표식을 물어볼 수도 있습니다.
+- **세 본편과 무한 경영**　첫 검사 전에 물건 아래의 감정 동작을 선택하세요. 결과를 보고 직접 판정하면 손님에게 그 근거를 제시합니다. 본편의 사건 물건은 증빙을 확인하면 수첩에 단서를 남길 수 있습니다. 기존 도구도 사용할 수 있습니다.
+- **봉인 입찰**　무한 경영에서 두 번째 손님이나 경쟁이 붙은 물건, 희귀품에 입찰할 수 있습니다. 한 번 가격을 써 내면 흥정은 끝납니다. 상대보다 높게 쓰고 손님의 최저가도 넘겨야 합니다. 같은 금액이면 먼저 입찰한 상대가 가져갑니다.
+- **경매 체험**　배가 떠날 때까지 낙찰금이 묶입니다. 감정 전에 한 번만 선입찰하면 낙찰 시 최대 7만원을 정산 때 돌려받습니다. 재도전할 때는 감정 순서도 바뀝니다. 체험 결과는 가게 장부에 쓰지 않습니다.
+
+### The Sealed Bid
+
+Start **봉인 경매** on the title screen. With ₩1,050,000 and four lots to consider, weigh a piece, tune a receiver, align a seal and question a seller. Compare the evidence with the reference before deciding what to pay. Skip a lot to save cash. Once per run you can bid before inspection for a rebate of up to ₩70,000 if you win. The practice auction leaves your shop untouched.
+
+In all three story campaigns and in endless mode, choose the hands-on action before the first inspection. A judgment can change a negotiation or uncover a clue. In endless mode use **봉인 입찰** to make a single offer against a rival. You must meet the seller’s minimum and beat the rival outright. Gameplay is in Korean.
+
 ## V22　등불 아래 내 가게　2026.12.30
 
 **연무항의 전당포에 어떤 등을 걸어 볼까요?** 제목에서 **매장 꾸미기 → 체험**을 선택하세요. ‘푸른 항로’를 고른 뒤 ‘조명’에서 ‘한지 등롱’을 골라 보세요. 노을 질 때와 밤에 빛이 어떻게 달라지는지 바로 확인할 수 있습니다.
