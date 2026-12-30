@@ -2,6 +2,19 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V20　항구의 결산일　2026.12.30
+
+**연무항 야시장 → 바로 체험**에서 라디오, 녹음기, 자명종 세 점에 가격표를 붙여 보세요. 세 물건 모두 가장 낮은 가격표를 고르면 야시장 매출 115만 원이 확정됩니다. 시작 잔액 55만 원에 매출을 더하고 운영비 5만 원과 도난 손실 12만 원을 빼면 153만 원으로 다음 날을 맞습니다. 체험은 기존 장부에 저장되지 않습니다.
+
+- **야시장**은 7일마다 열립니다. 장부에서 네 차례 장터의 품목을 확인하세요. 개장일에 해당하는 진품을 가격표로 판매하면 판매가가 25%, 확률이 10%p 오릅니다. 확률의 상한은 100%입니다. 즉시 판매와 단골 주문은 별도입니다.
+- **마감 준비**에서 판매 결과에 따른 잔액 범위와 운영비를 비교하세요. 15일 차부터 개점 잔액이 500만 원을 넘으면 직원 1인당 하루 성과급 1만 원을 지급하고, 초과액 100만 원마다 조합비 1만 원을 냅니다. 나머지 금액도 한 구간으로 계산합니다. 조합비는 하루 최대 28만 원입니다.
+- **거래 연출**에 확대 검사, 설득과 반발 동작, 저녁 등대와 수면의 빛, 야시장 종소리를 더했습니다. 감정 직후에 직원을 고용해도 이미 지급한 감정 수당이 잘못 표시되지 않도록 수정했습니다.
+- **장부 복원**은 기존 본편, 외전과 무한 경영 기록을 그대로 이어갑니다. 무한 경영 장부를 변경한 뒤에는 ‘장부 가져오기 → 기기 보관함’에서 이 브라우저에 남은 최근 기록과 마감 또는 교체 직전 기록을 확인할 수 있습니다. 적용 전에 날짜와 잔액을 확인하세요. 저장소가 차단되거나 사이트 데이터를 지우면 복구할 수 없습니다. 브라우저에서는 ‘장부 → 장부 옮기기 → 장부 파일 저장’으로 내보낼 수 있습니다. 복원할 때 파일의 YM19 기록을 복사해 붙여 넣으세요.
+
+### V20　Harbor Settlement
+
+Use **연무항 야시장 → 바로 체험** to try the night market without saving. Every seventh day, tagged genuine items in the featured category receive a 25% price increase and a 10 percentage point increase in sale chance, capped at 100%. Check the four-market calendar and preview closing cash after wages and fees. From day 15, shops opening above ₩5 million pay guild dues and a staff bonus. New inspection reactions, harbor lights and a market bell accompany the update. Your V19 campaign, side story and shop saves remain compatible. Review local recovery copies before applying one. Export a copy before clearing site data or moving devices. The game is in Korean.
+
 ## V19　꺼지지 않는 등불　2026.12.30
 
 [무한 경영 열기](https://superedbull.github.io/Kai_Studio/games/pawn/index.html?v=19)
