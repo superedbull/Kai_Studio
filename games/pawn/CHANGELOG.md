@@ -2,6 +2,20 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V22　등불 아래 내 가게　2026.12.30
+
+**연무항의 전당포에 어떤 등을 걸어 볼까요?** 제목에서 **매장 꾸미기 → 체험**을 선택하세요. ‘푸른 항로’를 고른 뒤 ‘조명’에서 ‘한지 등롱’을 골라 보세요. 노을 질 때와 밤에 빛이 어떻게 달라지는지 바로 확인할 수 있습니다.
+
+- 계산대, 조명, 진열장, 벽 장식에 각각 네 가지 선택지가 있습니다. 연무항 본점, 등대지기, 푸른 항로, 심야 극장 중 하나를 고른 뒤 원하는 부분만 바꾸면 모두 256가지 조합을 만들 수 있습니다.
+- **적용 전 보기**로 원래 모습과 비교하고 **되돌리기**로 방금 바꾼 부분을 취소하세요. 연무항 본점을 고르면 처음 모습으로 돌아갑니다. 미리 보는 시간은 영업 시간에 영향을 주지 않습니다.
+- 계속 사용하려면 **무한 경영 → 가게 관리 → 매장 꾸미기 → 적용하고 저장**을 누르세요. 저장한 모습은 손님을 맞을 때와 매장 확대 화면에도 보입니다. 기존 장부와 시설 등급은 유지되고 비용은 들지 않습니다. 제목에서 시작한 체험은 저장되지 않습니다.
+
+### V22　A Shop of My Own
+
+Choose **매장 꾸미기 → 체험** on the title screen to try the four shop themes without saving. Mix counters, lamps, display cases and wall decorations to make 256 combinations. Compare daylight, sunset and night without advancing time.
+
+To keep your design, choose **무한 경영 → 가게 관리 → 매장 꾸미기 → 적용하고 저장**. Your shop keeps its stock, upgrade levels and prices. Changing the decor is free. In-game text is in Korean.
+
 ## V21　일곱 날의 장부　2026.12.30
 
 **115만 원어치를 팔고 나면 얼마가 남을까요?** 제목에서 **주간 결산 → 체험**을 선택하면 첫 야시장 직전의 가게가 열립니다. **재고 평가**에서 라디오, 녹음기, 자명종의 판매 조건을 비교해 보세요. 세 물건의 원가는 71만 원이고 지금 바로 팔면 100만 원입니다.
