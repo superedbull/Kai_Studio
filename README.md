@@ -15,8 +15,8 @@
 <td width="33%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v4.3</p>
-<p>다섯 주사위 중 어느 둘을 맞부딪칠까요? 화룡의 숨결에 맞서 벼락을 부르거나 방벽을 세우세요. 연습 전투에서 영웅 10명과 몬스터 50종을 직접 고를 수 있습니다.</p>
+<p>전략 로그라이트 · v4.4</p>
+<p>다섯 주사위 중 둘을 맞부딪쳐 번개를 부르고 화룡의 숨결을 막으세요. 영웅 10명의 필살기를 미리 보고 몬스터 50종과 연습할 수 있습니다. 보스의 체력이 절반으로 떨어지면 눈빛과 날개에 나타나는 변화를 살펴보세요.</p>
 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>
