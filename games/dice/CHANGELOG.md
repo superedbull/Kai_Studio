@@ -1,5 +1,17 @@
 # KAI STUDIO · 주사위 대장장이
 
+## 전설의 장비와 영웅 진화 · v6.0
+
+[전설 공방](https://dice-smith.nearbyclove128.chatgpt.site/#legend) · [새벽 원정](https://dice-smith.nearbyclove128.chatgpt.site/) · [조합표](https://dice-smith.nearbyclove128.chatgpt.site/#recipes)
+
+세라핀의 월식도는 두 번째 연쇄부터 관통 피해를 주고, 아리아의 여명성검은 방어 주사위를 충돌시킬 때 관통과 방어를 함께 올립니다. 전설 공방에서 영웅 10명의 전용 무기를 확인하고 최종 진화 모습을 미리 보세요.
+
+- 새벽 원정과 주간 도전에서 보스를 쓰러뜨리면 보스 불씨 2개를 받습니다. 승리 보상에서도 전설 공방을 열 수 있습니다.
+- 전설 무기는 전용 슬롯에 장착합니다. Ⅰ단계 제작에 불씨 2개, Ⅱ단계와 Ⅲ단계 강화에 각각 3개와 5개가 듭니다. 제작과 강화는 항상 성공합니다.
+- 레벨 10 영웅이 전설 Ⅲ을 장착하고 기술을 쓰면 최종 진화합니다. 그 전투가 끝날 때까지 매 턴 관통 4와 방어 3이 추가됩니다.
+- 무기와 갑옷의 등급 및 강화 단계에 따라 장식이 바뀝니다. 장비 25세트에 두 개와 네 개 착용 시 발동하는 추가 효과가 생겼습니다. 장비 공방에서 효과를 확인하세요.
+- 새벽 원정에는 장착 변경이 바로 반영됩니다. 각성 보스 연속전에는 도전을 시작할 때 착용한 장비가 적용됩니다. 진행 중인 연속전과 기존 원정은 그대로 이어집니다.
+
 ## 각성 보스 연속전 · v5.9
 
 [오늘의 5연전](https://dice-smith.nearbyclove128.chatgpt.site/#rush) · [보스 수련](https://dice-smith.nearbyclove128.chatgpt.site/#bosses) · [조합표](https://dice-smith.nearbyclove128.chatgpt.site/#recipes)
