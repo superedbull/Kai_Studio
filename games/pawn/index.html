@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101b1a">
-<title>수상한 전당포 · 막차의 유실물 | KAI STUDIO</title>
+<title>수상한 전당포 · 두 번째 노크 | KAI STUDIO</title>
 <!--
 Yeonmu, a subset of Noto Serif CJK KR Bold
 © 2017-2024 Adobe (http://www.adobe.com/).
@@ -104,8 +104,8 @@ Copyright 2010-2012 Google Corporation
 
 -->
 <style>
-@font-face{font-family:Yeonmu;src:url("./media/yeonmu.woff?v=8f8c118f9bd3") format("woff");font-weight:700;font-display:swap}
-:root{--terminus:url("./media/terminus.webp?v=4b87f13dfb8c");--keeper:url("./media/keeper.webp?v=8493f5878e28");--entrance:url("./media/entrance.webp?v=858adc027a4d");--studio:url("./media/studio.webp?v=5a0c6b3313de");--midnight:url("./media/midnight.webp?v=8f30cc916ad8");--harbor:url("./media/harbor.webp?v=750f693f628b");--shop:url("./media/shop.webp?v=b4e7c3ab60a3");--people:url("./media/people.webp?v=1a21712dc84f");--angry:url("./media/angry.webp?v=dae227bffef0");--happy:url("./media/happy.webp?v=56e661f62dcd")}
+@font-face{font-family:Yeonmu;src:url("./media/yeonmu.woff?v=1321a3dc3b6c") format("woff");font-weight:700;font-display:swap}
+:root{--knock:url("./media/knock.webp?v=6a5cf08ad9e8");--terminus:url("./media/terminus.webp?v=4b87f13dfb8c");--keeper:url("./media/keeper.webp?v=8493f5878e28");--entrance:url("./media/entrance.webp?v=858adc027a4d");--studio:url("./media/studio.webp?v=5a0c6b3313de");--midnight:url("./media/midnight.webp?v=8f30cc916ad8");--harbor:url("./media/harbor.webp?v=750f693f628b");--shop:url("./media/shop.webp?v=b4e7c3ab60a3");--people:url("./media/people.webp?v=1a21712dc84f");--angry:url("./media/angry.webp?v=dae227bffef0");--happy:url("./media/happy.webp?v=56e661f62dcd")}
 :root{
  --gold:#f0c47e;--ink:#14201f;--line:#c9b17e43;--wheat:#eee4d4;--dust:#bfb9aa;--teal:#8ad0b3;
  --serif:Yeonmu,"Nanum Myeongjo",Batang,serif;--round:9px;--frame:min(1150px,94vw);
@@ -1762,6 +1762,107 @@ button.moodGauge{gap:4px;flex-wrap:wrap;justify-content:space-between;min-height
  .cover footer{font-size:10px;letter-spacing:0}
 }
 
+/* Two dispatches on the title, and an evidence table lit from the left. */
+.knCollection{position:absolute;right:5vw;bottom:max(78px,9vh);width:clamp(285px,29vw,408px);display:grid;gap:9px}
+.cover .knCollection .busPoster{position:static;width:100%;min-height:72px;margin:0;padding:12px 18px}
+.cover .knCollection .busPoster:not(.knPoster) strong{font-size:1.18rem}
+.cover .knCollection .knPoster,.knBack{
+ background:linear-gradient(90deg,#061816ed,#091d1bb5 35%,#0919170d 74%,#0616175c),var(--knock) 58% 41%/cover;
+ color:#ffedcb;text-shadow:0 1px 6px #020b0e,0 0 12px #091114
+}
+.cover .knCollection .knPoster{min-height:clamp(147px,13vw,220px);padding-bottom:18px}
+.knPoster strong{font-size:clamp(1.55rem,2.1vw,2rem)}
+.knCollection .busPoster:hover{transform:translateY(-2px)}
+.dialog[data-page=knGuide]{width:min(600px,100%)}
+.dialog[data-page=knock]{width:min(762px,100%);max-height:95dvh;background:#112323}
+.dialog:is([data-page=knGuide],[data-page=knock]) .modalBody{padding:0;line-height:1.6}
+.dialog:is([data-page=knGuide],[data-page=knock]) .modalhead{background:#0b191b;z-index:3;padding:7px 17px}
+.dialog:is([data-page=knGuide],[data-page=knock]) .modalhead h2{font-size:1.17rem}
+.knBrief small{color:#cfc6b5}
+.knPage>header{text-align:left;background-position:56% 39%;padding:13px 24px;border-bottom:1px solid #caac7377}
+.knPage>header small,.knLetter small,.knArrival small,.knReceipt small{letter-spacing:.08em;color:#f4ce90}
+.knPage h3{font-size:1.55rem;line-height:1.35;margin:4px 0}
+.knBody{padding:18px 24px 24px;background:radial-gradient(ellipse at left top,#35524b77,transparent 70%)}
+.knBody :is(p,small){margin:0;line-height:1.65}
+.knBody button{min-height:45px}
+.knBody h4{margin:14px 0 6px;font-size:.95rem;font-weight:600;color:#f1d9af}
+.knArrival,.knReceipt,.knClue,.knPhoto{display:grid;align-items:center;gap:20px;grid-template-columns:45% 1fr}
+.knReceipt>div:first-child,.knPhoto>svg{filter:drop-shadow(0 7px 7px #02070780);transform:rotate(-2deg)}
+.knArrival svg,.knClue svg,.knPaper svg,.knReceipt svg,.knPhoto>svg,.knEnlarge svg{display:block;width:100%;max-width:100%;height:auto}
+.knTalk{padding:16px 17px;margin:16px 0}
+.knTalk .por{width:clamp(74px,10vw,108px);flex-shrink:0}
+.knTalk b,.knClue b,.knWitness b{color:var(--gold)}
+.knClue{background:#081717aa;grid-template-columns:110px 1fr;gap:10px;padding:4px 16px 4px 4px;border-radius:5px}
+.knClue b{display:block}
+.knWitnesses,.knPapers{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+.knWitness,.knPaper,.knStamp{display:block;position:relative;padding:12px 14px;text-align:left;font-size:.95rem;font-weight:400;line-height:1.55}
+.knWitness b{display:block;margin-bottom:4px;font-size:1.07rem;font-family:var(--serif)}
+.knPapers{grid-template-columns:repeat(3,1fr)}
+.knPaper,.knStamp{text-align:center;padding:7px 4px;font-weight:600}
+.knPaper svg{max-width:190px;margin:0 auto 2px}
+.knPaper:hover,.knWitness:hover,.knStamp:hover{border-color:#dbbc7c}
+.knBody button.chosen{background:#354840;color:#ffedc6;border-color:#f6ce8a;box-shadow:inset 0 0 0 1px #dfc58c}
+.knBody button.chosen:after{content:"✓";position:absolute;right:5px;top:4px;background:#e9c588;color:#152420;border:1px solid #785637;border-radius:50%;font:800 14px/21px sans-serif;text-align:center;width:21px}
+.knEnlarge summary{cursor:pointer;padding:10px;color:#f6d69b;font-weight:600;text-align:center}
+.knEnlarge svg{width:min(430px,100%);margin:auto}
+.knBody>.knError,.knBody>.knHelp{display:block;padding:10px 12px;margin:12px 0;background:#091a1a99;text-align:center;color:#efcc93;border-radius:4px}
+.knBody>.knError{color:#ffd9c6;background:#552b22;border-left:3px solid #ec8564}
+.knPapers+.prime,.knRoute+small,.knRoute{margin-top:15px}
+.knRoute{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.knRoute button{flex:1 1 auto}
+.knReceipt b{display:inline-block;padding:6px 14px;border:3px double currentColor;color:#ffac89;transform:rotate(-5deg);margin:9px 0;font:700 1.2rem var(--serif)}
+.knLock{padding:16px;border:1px solid #987549a6;box-shadow:inset 0 1px 14px #070602d9;background:linear-gradient(135deg,#453e2b,#201f1a);text-align:center;border-radius:6px;margin-bottom:16px}
+.knDigits{display:flex;justify-content:center;gap:7px;margin-top:13px}
+.knDigits b{font:700 2.2rem/1.5 Georgia,serif;color:#3c2c1b;background:linear-gradient(#94724d,#ffe2a5 28%,#d9b47c 78%,#735338);width:46px;border-radius:4px;box-shadow:0 2px 6px #000}
+.knStamp :is(b,span){display:block}
+.knStamp b{font:700 1.75rem/1.5 Georgia,serif;color:#f1c786}
+.knStamp i{display:inline-block;font:700 1.1rem/1.6 Georgia,serif;border:1px solid currentColor;color:#9ad6bc;border-radius:50%;width:30px}
+.knPhoto{grid-template-columns:49% 1fr;gap:0;padding:14px 0}
+.knPhoto>svg{position:relative;z-index:1}
+.knLetter{background:linear-gradient(108deg,#d6bc8e,#f3e2bd 30%,#eddbb6);color:#352d22;padding:24px 22px 26px 30px;box-shadow:0 6px 18px #070a0a66;transform:rotate(1deg);margin-left:-12px;font-family:var(--serif)}
+.knLetter small{color:#825235}
+.knLetter h3{margin:12px 0}
+.knLetter p{line-height:1.9}
+@keyframes knEnter{from{opacity:0;transform:translateX(24px)}}
+@keyframes knDrop{from{transform:translateY(-10px) rotate(-7deg);opacity:.2}}
+@keyframes knMark{from{transform:scale(2) rotate(-15deg);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ body[data-motion=full] .knPage.in .knTalk{animation:knEnter .55s ease-out}
+ body[data-motion=full] .knPage.spread :is(.knPaper,.knPhoto),body[data-motion=full] .knPage.matched .knArrival>div:first-child{animation:knDrop .34s ease-out backwards}
+ body[data-motion=full] .knPage.spread .knPaper:nth-child(2){animation-delay:.09s}
+ body[data-motion=full] .knPage.spread .knPaper:nth-child(3){animation-delay:.18s}
+ body[data-motion=full] .knPage.seal :is(.knReceipt b,.knEnd){animation:knMark .28s ease-out backwards}
+}
+@media(max-width:880px){
+ .knCollection{position:static;width:min(415px,100%);margin:12px 0 0 3vw;grid-template-columns:1.1fr 1fr;gap:6px}
+ .cover .knCollection .busPoster,.cover .knCollection .knPoster{align-items:center;min-height:65px;padding:8px 11px;align-self:stretch}
+ .cover .knCollection .busPoster strong,.cover .knCollection .busPoster:not(.knPoster) strong{font-size:clamp(.95rem,3.5vw,1.15rem);line-height:1.6}
+ .knCollection .busPoster svg{display:none}
+}
+@media(max-width:720px){
+ .knCollection{margin:9px 0 0;width:min(390px,100%)}
+ .knPage>header{padding:10px 15px}
+ .knBody{padding:13px}
+ .knPage h3{font-size:1.26rem}
+ .knArrival,.knReceipt{grid-template-columns:40% 1fr;gap:9px}
+ .knPhoto{display:block;padding:2px 9px}
+ .knPhoto>svg{width:90%;margin:auto}
+ .knLetter{margin:-5px 0 0;padding:24px 18px 18px}
+ .knTalk,.knClue{padding:9px;gap:9px;font-size:.93rem}
+ .knClue{grid-template-columns:23% 1fr}
+ .knTalk .por{width:65px}
+ .knPapers,.knWitnesses{gap:6px}
+ .knWitness{padding:8px;font-size:.88rem}
+ .knPaper,.knStamp{padding:6px 2px;font-size:.8rem}
+ .knPaper span{display:block;letter-spacing:-.04em}
+ .knStamp b{font-size:1.4rem}
+ .knBody button.chosen:after{font-size:12px;width:17px;line-height:17px;right:3px;top:3px}
+ .knBody .knHelp{font-size:.9rem}
+ .knArrival small,.knReceipt small{letter-spacing:0}
+}
+@media(max-width:450px){.knWitnesses{grid-template-columns:1fr}.knWitness b{display:inline;font-size:.93rem;margin-right:9px}.knStamp.chosen:after{display:none}}
+@media(max-width:380px){.cover .knCollection .busPoster small{display:none}.cover .knCollection .busPoster,.cover .knCollection .knPoster{padding:7px;min-height:46px}.knBody{padding:10px}.knPage h3{font-size:1.15rem}}
+
 </style></head>
 <body>
 <div class="weather" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -1772,7 +1873,7 @@ button.moodGauge{gap:4px;flex-wrap:wrap;justify-content:space-between;min-height
 <audio id="audio2" loop preload="none" src="./media/audio2.mp3?v=33ae90433ccc"></audio>
 <audio id="audio3" loop preload="none" src="./media/audio3.mp3?v=31dae2e5e479"></audio>
 <audio id="audio4" loop preload="none" src="./media/audio4.mp3?v=b63857307f14"></audio>
-<audio preload="none" id="fx-door" src="./media/fx-door.mp3?v=8500c3dc1e5e"></audio><audio preload="none" id="fx-felt" src="./media/fx-felt.mp3?v=b77d9f3b2eb5"></audio><audio preload="none" id="fx-coin" src="./media/fx-coin.mp3?v=45dce8082676"></audio><audio preload="none" id="fx-snap" src="./media/fx-snap.mp3?v=7bcd1b1b663c"></audio><audio preload="none" id="fx-sale" src="./media/fx-sale.mp3?v=b05414ced03c"></audio><audio preload="none" id="fx-paper" src="./media/fx-paper.mp3?v=e19dbfce5b53"></audio><audio preload="none" id="fx-ring" src="./media/fx-ring.mp3?v=d0c4b2e6381f"></audio><audio preload="none" id="fx-dial" src="./media/fx-dial.mp3?v=cb6f88e4ecc4"></audio><audio preload="none" id="fx-deck" src="./media/fx-deck.mp3?v=e292516dac58"></audio><audio preload="none" id="fx-reject" src="./media/fx-reject.mp3?v=58a5c2829a5b"></audio><audio preload="none" id="fx-charm" src="./media/fx-charm.mp3?v=2a8a7d7d1c18"></audio>
+<audio preload="none" id="fx-door" src="./media/fx-door.mp3?v=8500c3dc1e5e"></audio><audio preload="none" id="fx-felt" src="./media/fx-felt.mp3?v=b77d9f3b2eb5"></audio><audio preload="none" id="fx-coin" src="./media/fx-coin.mp3?v=45dce8082676"></audio><audio preload="none" id="fx-snap" src="./media/fx-snap.mp3?v=7bcd1b1b663c"></audio><audio preload="none" id="fx-sale" src="./media/fx-sale.mp3?v=b05414ced03c"></audio><audio preload="none" id="fx-paper" src="./media/fx-paper.mp3?v=e19dbfce5b53"></audio><audio preload="none" id="fx-ring" src="./media/fx-ring.mp3?v=d0c4b2e6381f"></audio><audio preload="none" id="fx-dial" src="./media/fx-dial.mp3?v=cb6f88e4ecc4"></audio><audio preload="none" id="fx-deck" src="./media/fx-deck.mp3?v=e292516dac58"></audio><audio preload="none" id="fx-reject" src="./media/fx-reject.mp3?v=58a5c2829a5b"></audio><audio preload="none" id="fx-charm" src="./media/fx-charm.mp3?v=2a8a7d7d1c18"></audio><audio preload="none" id="fx-knocking" src="./media/fx-knocking.mp3?v=d0bc546f44a7"></audio>
 <script>
 // 연무항, 1998년 11월. 금액 단위는 만원.
 const PEOPLE=[
@@ -4052,6 +4153,7 @@ function dayEnd(){
   if(rec.fine)notices.push(t.name+' 분실 사건으로 상인회가 경고장을 보냈다. 보상액은 이미 공제됐다.');
  }
  if(g.bus)for(const row of g.bus)if(row.done===d)notices.push('17번 막차　'+BUS_STORIES[row.n][row.ok?'news':'mistake']);
+ if(g.knocks)notices.push(...knockNotices(d));
  collectPromises(d,notices);
  if(g.broadcasts?.[d])notices.push(g.broadcasts[d].news);
  if(g.calls[d])notices.push(g.calls[d].news);
@@ -4080,6 +4182,7 @@ function eligible(){return g.proof.length>=3&&g.clues.length>=4}
 function move(k,v=0){
  const t=cur(),i=g.index,s=g.stage;
  if(!Number.isInteger(v)||g.stage==='end')return false;
+ if(k.startsWith('kn'))return knockMove(k,v);
  if(k.startsWith('bus'))return busMove(k,v);
  if(k.startsWith('rv'))return rivalMove(k,v);
  if(k.startsWith('ln'))return linkMove(k,v);
@@ -4150,12 +4253,12 @@ function record(k,v=0){
  }else g.log.push([k,v]);
  return true
 }
-function pack(){return {version:7,episode:g.episode,mode:g.mode,classic:g.classic,seed:g.seed,bid:g.stage==='desk'?g.bid:null,log:g.log.map(pair=>pair.slice())}}
+function pack(){return {version:8,episode:g.episode,mode:g.mode,classic:g.classic,seed:g.seed,bid:g.stage==='desk'?g.bid:null,log:g.log.map(pair=>pair.slice())}}
 function replay(b){
  const old=g;
  try{
   const {version,episode,mode,classic,seed,log,bid}=b;
-  if(!Number.isInteger(version)||version<1||version>7||
+  if(!Number.isInteger(version)||version<1||version>8||
      !Number.isInteger(seed)||seed<100000||seed>999999||
      !Array.isArray(log)||log.length>2000)throw Error();
   if(version>=2&&(![0,1,2].includes(mode)||typeof classic!=='boolean'))throw Error();
@@ -4165,7 +4268,8 @@ function replay(b){
    if(!Array.isArray(pair)||pair.length!==2||typeof pair[0]!=='string'||!Number.isInteger(pair[1]))throw Error();
    const [cmd,value]=pair;
    // A valid action in the current game can still be foreign to an older log.
-   if((version<7&&cmd.startsWith('bus'))||
+   if((version<8&&cmd.startsWith('kn'))||
+      (version<7&&cmd.startsWith('bus'))||
       (version<6&&/^(rv|ln|district)/.test(cmd))||
       (version<5&&['give','tune','broadcast'].includes(cmd))||
       (version<4&&['repair','promise','releaseHold'].includes(cmd))||
@@ -5170,10 +5274,18 @@ const STUDIES=[
  ['잘못된 인도','Strange Horticulture','https://store.steampowered.com/app/1574580/','건네는 물건이 이후에 미치는 결과를 골목의 신뢰와 아침 신문에 반영했다.'],
  ['운전기사의 편지','Unheard','https://store.steampowered.com/app/942970/','세 장면을 끝까지 이어 보면 화자가 바뀐다. 퇴직하는 기사가 마지막 운행을 회상한다.'],
  ['유실물 대장','Unheard','https://store.steampowered.com/app/942970/','거래 장부에서 물건과 증언, 선택 이유를 되짚는다. 이미 끝난 사건의 결과는 그대로 둔다.'],
- ['연속 체험','Strange Horticulture','https://store.steampowered.com/app/1574580/','선택의 여파가 궁금하면 같은 물건을 다른 사람에게 건네 볼 수 있다. 연속 체험은 본편의 장부와 분리했다.']
+ ['연속 체험','Strange Horticulture','https://store.steampowered.com/app/1574580/','선택의 여파가 궁금하면 같은 물건을 다른 사람에게 건네 볼 수 있다. 연속 체험은 본편의 장부와 분리했다.'],
+ ['두 번째 노크','The Roottrees are Dead','https://store.steampowered.com/app/2754380/','서로 떨어진 기록을 이어 보는 방식을 연무항에 맞췄다. 처음 물건을 건넨 사람이 누구냐에 따라 같은 손님도 다른 말을 꺼낸다.'],
+ ['여섯 짝의 장화','The Case of the Golden Idol','https://store.steampowered.com/app/1677770/','한 장면 속 작은 차이를 읽는 재미를 살렸다. 사진 속 아이 수와 우산 손잡이의 바느질을 나란히 놓았다.'],
+ ['한 닢의 행선지','The Case of the Golden Idol','https://store.steampowered.com/app/1677770/','방향을 가리키는 증언과 도안을 함께 놓았다. 작은 화면에서는 그림을 크게 펼치거나 글로 읽을 수 있다.'],
+ ['별이 잠긴 자리','The Roottrees are Dead','https://store.steampowered.com/app/2754380/','지갑 주인의 어린 시절과 수리공이 고친 오르골을 아이의 그림 한 장으로 연결했다.'],
+ ['다시 건넨 물건','The Roottrees are Dead','https://store.steampowered.com/app/2754380/','한번 세운 가설을 수정해도 앞선 기록을 읽을 수 있도록 첫 인도와 정정 기록을 장부에 함께 남긴다.'],
+ ['두 사람의 기억','The Case of the Golden Idol','https://store.steampowered.com/app/1677770/','어긋난 증언과 어긋난 그림에 각각 다른 힌트를 준다. 다시 짚어 볼 때 추가 비용은 들지 않는다.'],
+ ['네 번째 봉투','The Roottrees are Dead','https://store.steampowered.com/app/2754380/','서로 다른 세 기록을 한자리에서 펼친다. 손님을 만난 순서와 시간 도장의 순서를 구별해야 한다.'],
+ ['거울 안의 손님','The Case of the Golden Idol','https://store.steampowered.com/app/1677770/','마지막 한 장면을 앞선 사건과 이어 보게 했다. 사진이 어디에 남을지는 플레이어가 결정한다.']
 ];
 function studies(){
- return '<p class="infoBox">제7판　·　막차의 유실물<br>게임은 인터넷 연결 없이 실행된다. 참고 글은 인터넷이 필요하며 Windows 패키지에서는 외부 페이지가 열리지 않는다.</p>'+STUDIES.map(([n,title,url,desc],i)=>sect(String(i+2).padStart(2,'0')+'　'+n,`<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a><p>${desc}</p>`)).join('')+'<hr>'
+ return '<p class="infoBox">제8판　·　두 번째 노크<br>게임은 인터넷 연결 없이 실행된다. 참고 글은 인터넷이 필요하며 Windows 패키지에서는 외부 페이지가 열리지 않는다.</p>'+STUDIES.map(([n,title,url,desc],i)=>sect(String(i+2).padStart(2,'0')+'　'+n,`<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a><p>${desc}</p>`)).join('')+'<hr>'
 }
 
 
@@ -5317,7 +5429,7 @@ function threshold(){
 
 ;
 // One independent running game per case. Older snapshots are left untouched.
-const SERIES='ym.files.v7';
+const SERIES='ym.files.v8';
 let selected=2,slots=[null,null,null],albums=[{},{},{}];
 function activeSlot(){return g?.episode??selected}
 function allCases(){return [...CASES,...HARBOR.cases,...RADIO.cases]}
@@ -5342,7 +5454,7 @@ function loadFiles(){
  // Skip broken containers without overwriting them. A valid newer set of
  // slots wins as a unit, even if one of the older campaigns was erased.
  let data;
- for(const key of [SERIES,'ym.files.v6','ym.files.v5','ym.files.v4','ym.files.v3']){
+ for(const key of [SERIES,'ym.files.v7','ym.files.v6','ym.files.v5','ym.files.v4','ym.files.v3']){
   const d=read(key,null);
   if(!d||!Array.isArray(d.slots)||![2,3].includes(d.slots.length))continue;
   if(!Number.isInteger(d.selected)||d.selected<0||d.selected>=d.slots.length)continue;
@@ -5409,11 +5521,11 @@ function restoreFiles(x){
   if(v5){
    if(![0,1,2].includes(active)||!data.third||!data.other||!(active===2?data.third.b:data.b))throw Error();
    const version=(active===2?data.third:data).b.version;
-   if(![5,6,7].includes(version))throw Error();
+   if(![5,6,7,8].includes(version))throw Error();
    for(const row of [data,data.other,data.third]){
     if(row.b!==null&&row.b?.version!==version)throw Error();
-    if(version===7){
-     // V7 exports always include full collection metadata on all three rows.
+    if(version>=7){
+     // V7 and later exports always include full collection metadata on all three rows.
      const score=n=>Number.isSafeInteger(n)&&n>=0;
      if(!score(row.best)||!Array.isArray(row.marks)||
         !Array.isArray(row.found)||!row.found.every(k=>typeof k==='string')||
@@ -6123,7 +6235,7 @@ function nightRefocus(k,v){
 }
 function nightShareText(){
  const p=nightPuzzle,r=midnightState.run;
- const desc='수상한 전당포 제7판 · 자정의 전당표\n'+p.title+' / '+Midnight.levels[p.level]+' / '+p.seed;
+ const desc='수상한 전당포 제8판 · 자정의 전당표\n'+p.title+' / '+Midnight.levels[p.level]+' / '+p.seed;
  const score=r.phase==='solved'?'\n내 기록 '+Midnight.points(p,r.hints,r.retries)+'점　·　추가 기록 '+r.hints+'건　·　오답 '+r.retries+'회':'';
  return '<p>난도와 번호만으로 같은 사건을 열 수 있어요. 아래 내용에는 정답과 보관 중인 장부가 들어 있지 않습니다.</p><textarea id="backup" readonly rows="4">'+desc+score+'\n외전에서 난도를 고르고 여섯 자리를 입력하세요.</textarea>'+btn('copy','사건 번호와 안내 복사','','prime wide')
 }
@@ -6708,7 +6820,7 @@ function rumorNews(){
 }
 function districtStrip(){
  const p=gossip(),banner=linkTeaser(),tip=g.courtesy?.[g.index];
- return `<div class="districtStrip">${busPrompt(true)}${banner}${p&&!p.fixed?btn('show','어제의 소문 · 해명하기','district','gossipBtn'):''}
+ return `<div class="districtStrip">${knockPrompt(true)}${busPrompt(true)}${banner}${p&&!p.fixed?btn('show','어제의 소문 · 해명하기','district','gossipBtn'):''}
  ${tip!=null?'<small>✓ '+COURTESY[tip][2]+'　'+(tip===0?'가격 우대':tip===1?'제안 +1회':'마음이 풀렸다')+'</small>':''}</div>
  <div class="townSkip">${['손님','감정대','가격 제안'].map((s,n)=>btn('districtJump',s,n,'bare')).join('')}</div>`
 }
@@ -6721,7 +6833,7 @@ function districtPage(){
  const id=cur().who,serving=['desk','receipt'].includes(g.stage),p=gossip(),deal=g.courtesy?.[g.index],a=feelings(id);
  const hint=['호감 54 · 신뢰 40 이상','신뢰 55 이상','분노 10 이상 · 감정 1회 필요',!hasRoom(0)?'찻자리 설치 필요':teaServed()?'오늘 사용 완료':'찻자리'];
  const options=COURTESY.map(([q,r,name,desc],n)=>`<div>${btn('districtTalk','<b>'+name+'</b><small>'+(n<2&&a.anger>=24?'분노 24 미만 필요':hint[n])+'</small>',n,'secondary',!courtesyReady(n))}<small>${desc}</small></div>`).join('');
- return `${busPrompt(false,true)}<div class="townTop">${btn('links','골목의 사연','','secondary',!['desk','paper','night'].includes(g.stage))}${btn('show','가게 확장','rooms','secondary')}</div>
+ return `${knockPrompt(false,true)}${busPrompt(false,true)}<div class="townTop">${btn('links','골목의 사연','','secondary',!['desk','paper','night'].includes(g.stage))}${btn('show','가게 확장','rooms','secondary')}</div>
  ${p?`<div class="townNote"><b>${p.fixed?'해명 완료':'전날의 소문 · '+p.name}</b><p>${p.fixed?'이웃들의 신뢰가 돌아왔다.':'어제 거절이 풀리지 않은 거래 '+p.n+'건. '+p.name+' 외 이웃들의 신뢰가 오늘만 '+p.cost+'씩 낮아진다.'}</p>
  ${p.fixed?'':['desk','paper','night'].includes(g.stage)?btn('districtCall','소문 해명 · '+(hasRoom(1)?'교환대 감정 +1회':'감정 1회 소모'),today(),'prime wide',!hasRoom(1)&&g.focus<1):'<small>아침이나 영업 중, 마감 전에 해명할 수 있다.</small>'}</div>`:''}
  ${serving?moodChart(id):''}
@@ -7685,7 +7797,7 @@ function busStep(rows,day,k,v){
  const row=rows[n]||{n,flip:false,heard:0,shown:false};
  if(k==='busFlip'&&v===n&&!row.flip)row.flip=true;
  else if(k==='busHear'&&v===n*2+j&&!(row.heard&(1<<j)))row.heard|=1<<j;
- else if(k==='busShow'&&v===n&&rows[n-1]?.ok&&!row.shown)row.shown=true;
+ else if(k==='busShow'&&v===n&&(rows[n-1]?.ok||rows[n-1]?.recovered)&&!row.shown)row.shown=true;
  else if(k==='busGive'&&v===n*2+j&&row.heard===3&&row.flip){
   row.done=day;row.pick=j;row.ok=j===t.owner
  }else return false;
@@ -7706,8 +7818,8 @@ function busMove(k,v){
 }
 function busLetter(rows){
  if(busCount(rows)!==3)return '';
- const wins=busWins(rows),a=BUS_LETTERS[wins];
- return `<article class="busLetter"><small>연무여객　·　17번 운전기사의 편지　 / 　반환 ${wins}점</small><h3>${a.title}</h3><p>${a.text}</p><span>막차에서, 기사가</span></article>`
+ const recovered=rows.filter(r=>r.recovered).length,wins=busWins(rows),a=BUS_LETTERS[wins];
+ return `<article class="busLetter"><small>연무여객　·　17번 운전기사의 편지　 / 　${recovered?"첫 인도":"반환"} ${wins}점</small><h3>${a.title}</h3><p>${a.text}</p><span>막차에서, 기사가</span>${recovered?'<p>장부 덧글　·　이 편지는 첫 인도 기록입니다. 재방문 때 '+recovered+'점을 더 돌려드렸습니다.</p>':''}</article>`
 }
 function busHistory(day){
  return (g.bus||[]).filter(a=>a.done===day).map(r=>{
@@ -7828,6 +7940,7 @@ function busPage(){
   return shift+`<div class="busSign"><div class="busReceipt"><div>${lastArt(n,1)}</div><div><strong class="${r.ok?'hit':''}">${out}</strong><h3>${t.item}　·　${name}</h3></div></div>
   ${back}<p>${t.reveal}</p>
   ${d.trial?'':'<b>평판 '+(r.change>0?'+':'')+r.change+'　·　'+PEOPLE[t.guests[t.owner].id][0]+' 신뢰 '+(r.ok?'+10':'−6')+'</b>'}
+  ${d.trial?'':r.recovered?'<p>두 번째 노크　·　'+knName(n)+'에게 다시 돌려드렸습니다.</p>':g.knocks?.[n]?.done!=null?'<p>두 번째 노크　·　감사 인사를 받았습니다.</p>':knCan()?(knReady(r,today())?btn('knVisit',knName(n)+'의 재방문　›',n,'secondary wide'):'<p>내일 '+knName(n)+' 님이 다시 찾아옵니다.</p>'):''}
   ${r.ok?'<div class="busGift"><b>받은 물건　·　'+t.token+'</b><p>“'+t.echo+'”</p></div>':''}
   <details class="busRecap"><summary>두 사람의 증언 다시 읽기</summary>${t.guests.map(a=>'<p><b>'+PEOPLE[a.id][0]+'</b>　'+a.detail+(r.shown?'<br>'+a.reply:'')+'</p>').join('')}</details>
   ${n===2?busLetter(rows):next?'':'<p>'+(busPlayable()?'다음 유실물은 '+(BUS_DAYS[n+1]+1)+'일 차부터 확인할 수 있습니다.':'이 장부에 남은 마지막 기록입니다.')+'</p>'}
@@ -7844,9 +7957,518 @@ function busPage(){
  }).join('');
  const reminder=!r.flip?['우산을 뒤집어 손잡이 안쪽을 보세요.','잠금쇠를 열어 안감을 보세요.','버스를 뒤집어 밑판을 보세요.'][n]:!ready?'두 사람 모두에게 특징을 물어보세요.':'안쪽의 흔적과 말이 맞는 사람을 고르세요.';
  return shift+`<p class="busIntro">${t.intro}</p><div class="busColumns"><div>${plate}
- ${rows[n-1]?.ok?(r.shown?'<div class="busGift"><b>'+BUS_STORIES[n-1].token+'</b><p>“'+BUS_STORIES[n-1].echo+'”</p></div>':btn('busToken','‘'+BUS_STORIES[n-1].token+'’ 보여 주기'+(d.trial?'':' · 두 사람 신뢰 +3'),0,'busToken wide')):''}</div>
+ ${(rows[n-1]?.ok||rows[n-1]?.recovered)?(r.shown?'<div class="busGift"><b>'+BUS_STORIES[n-1].token+'</b><p>“'+BUS_STORIES[n-1].echo+'”</p></div>':btn('busToken','‘'+BUS_STORIES[n-1].token+'’ 보여 주기'+(d.trial?'':' · 두 사람 신뢰 +3'),0,'busToken wide')):''}</div>
  <div><div class="busPair">${people}</div></div></div>
  <div class="busFoot"><span>${reminder}</span>${n?btn('busPrevious','이전 기록',0,'bare'):''}</div></section>`
+}
+
+;
+// Second visits are optional. Never rewrite the original choice or its day.
+const KNOCKS=[
+ {title:'여섯 짝의 장화',kind:'사진',time:'20:10',digit:6,paper:2,
+  welcome:'그날 아이들이 사진 찍자고 저를 빗속으로 끌어냈어요. 비슷한 사진이 세 장이나 나왔네요. 우리 우산은 어느 쪽일까요?',
+  ask:'우산이 돌아왔다고 차고지에서 전화가 왔어요. 또 다른 분이 가져가실까 봐, 사진관 문도 못 잠그고 뛰어왔어요.',
+  witness:'가죽 위로 실이 지나간 자리를 보세요. 매듭이 손에 걸렸을까요?',
+  hint:'가위표 하나에 아이 한 명. 사진 속 장화가 몇 켤레인지 세어 보세요.',
+  proof:['장화 두 켤레','장화 네 켤레','장화 세 켤레'],
+  match:'사진에서 제 팔만 보여요. 손잡이를 쥔 손, 바로 거기요. 아이들 키가 저만해질 때마다 한 땀씩 더 놨죠.',
+  fixed:'제 말 기억해 주셨네요. 자, 이 사진은 사장님 가지세요. 뒷장에 적힌 시간도요.',
+  thanks:'세 아이가 웃는 사진은 이 한 장뿐이에요. 찍는 순간 기사님이 뒤에서 경적을 빵, 두 번 울려 주셨거든요.',
+  news:'문해진이 사진관 문 앞에 우산을 펼쳤다. 그 아래 세 아이의 장화가 나란히 놓였다.'},
+ {title:'한 닢의 행선지',kind:'승차권',time:'19:45',digit:4,paper:0,
+  welcome:'차비는 갚았어요. 기사님이 이번엔 자기 차비를 내 달래요. 제비가 집으로 가는 표를 찾아드리고 싶은데요.',
+  ask:'제 지갑이 차고지 금고에 있다면서요. 동전 하나만 먼저 꺼내면 안 될까요? 이번엔 꼭 드려야 해요.',
+  witness:'가죽을 열어 보세요. 부리가 왼손에 닿을 자리에 있나요?',
+  hint:'제비 꼬리와 부리를 구별해 보세요. 집 쪽을 향한 뾰족한 끝이 부리예요.',
+  proof:['부리가 오른쪽','부리가 왼쪽','부리가 위쪽'],
+  match:'이 표 맞아요. 내릴 곳을 잊지 말라고 기사님이 제비를 그려 주셨어요. 제가 그걸 보고 핀을 달았고요.',
+  fixed:'한 닢 그대로 있네요. 봉투에 넣어서 기사님께 드려야지. 표는 두고 갈게요. 제가 처음 혼자 탄 날이에요.',
+  thanks:'그날은 동전이 없어서 울었어요. 내릴 때 보니까 제 표 뒤에 동그라미가 그려져 있더라고요. 차비 받았다는 뜻이래요.',
+  news:'준호가 건넨 차표 한 귀퉁이에 기사가 볼펜으로 동그라미를 그려 주었다.'},
+ {title:'별이 잠긴 자리',kind:'밑판 도안',time:'21:40',digit:9,paper:1,
+  welcome:'오르골을 열면 작은 그림이 한 장 더 나오게 해 놨지. 자네 눈엔 어느 도안이 그 꼬마의 솜씨 같나?',
+  ask:'차고지에서 오르골을 가져왔다지? 지금이라도 기사 양반한테 건네고 싶어. 이 도안들이면 내가 고쳤단 걸 알 텐데.',
+  witness:'위에 떠 있는 별은 회사 문장이야. 이 밑판에는 누가 손을 댄 흔적이 있지.',
+  hint:'수면을 그린 선이 둘이에요. 물속에 빠진 별은 두 선을 다 지나야 해요.',
+  proof:['물결 위의 별','물결 아래의 별','두 줄 사이의 별'],
+  match:'여기 별 끝이 살짝 뭉툭하지? 꼬마가 연필 심을 부러뜨렸거든. 내가 그 모양까지 그대로 황동을 깎았어.',
+  fixed:'늦은 선물도 선물이지. 내 손으로 건넬 수 있게 해 줘서 고맙네. 자네 몫의 초대장도 여기.',
+  thanks:'태엽을 감아 줬더니 기사 양반이 그러더군. 운전할 땐 못 봤는데, 창밖에 이런 바다가 있었느냐고.',
+  news:'기사의 창가에 작은 17번 버스가 섰다. 밤마다 유리창에 황동 별이 하나 더 뜬다.'}
+];
+const KN_END=[
+ ['빛바랜 지갑 속','기사님은 두 손으로 사진을 받아 들고 한참 웃었다. “맨날 남의 물건만 찾아줬는데, 내 것도 있었네.” 이튿날 사진관에 지갑만 한 크기로 한 장 더 뽑아 달라는 주문이 들어왔다.'],
+ ['종점의 작은 사진관','기사님이 사다리에 올라 직접 액자를 걸었다. 첫차를 기다리던 아이가 유리에 비친 제 얼굴을 보고 손을 흔들었다. 그 뒤로 17번 종점에선 누구나 기사님과 사진 한 장을 남길 수 있다.']
+];
+const knCount=q=>KNOCKS.filter((_,i)=>q?.[i]?.done!=null).length;
+const knReady=(r,day)=>r?.done!=null&&day>=Math.min(6,r.done+1);
+const knCan=()=>g&&['desk','paper','night','final'].includes(g.stage);
+function knockStep(rows,q,day,k,v){
+ if(!Number.isInteger(v)||v<0)return false;
+ if(k==='knUnlock'){
+  if(q.open||knCount(q)!==3||v!==469)return false;
+  q.open=true;return true
+ }
+ if(k==='knFinish'){
+  if(!q.open||q.ending!=null||v>1)return false;
+  q.ending=v;q.closed=day;return true
+ }
+ const n=k==='knLink'?Math.floor(v/6):v;
+ if(n>2||!knReady(rows[n],day))return false;
+ const a=q[n],r=rows[n],t=BUS_STORIES[n];
+ if(k==='knTalk'&&!a)q[n]={start:day};
+ else if(k==='knLink'&&a&&!a.link&&v%6===3*t.owner+KNOCKS[n].paper)a.link=true;
+ else if(k==='knGive'&&a?.link&&a.done==null){a.done=day;if(!r.ok)r.recovered=true}
+ else return false;
+ return true
+}
+function knockMove(k,v){
+ if(!knCan())return false;
+ const q=g.knocks||{};
+ if(!knockStep(g.bus||[],q,today(),k,v))return false;
+ g.knocks=q;
+ if(k==='knGive'){
+  const r=g.bus[v],t=BUS_STORIES[v],was=g.rep;
+  if(!r.ok&&r.change===-1)rep(1);
+  q[v].change=g.rep-was;
+  const id=t.guests[t.owner].id,trust=feelings(id).trust;
+  shiftMood(id,...(r.ok?[2,3,-3]:[3,6,-10]));
+  q[v].trust=feelings(id).trust-trust
+ }
+ return true
+}
+function knockNotices(day){
+ return KNOCKS.flatMap((a,n)=>g.knocks[n]?.done===day?['두 번째 노크　'+a.news]:[])
+}
+
+;
+// Fixed artwork. Only the per-instance SVG reference prefix varies.
+let knockPaperID=0;
+function knockArt(n,j){
+ if(![0,1,2].includes(n)||![0,1,2].includes(j))return '';
+ const id='kn-paper-'+(++knockPaperID)+'-';
+ const amount=[2,4,3][j];
+ const label=[
+  '17번 버스 앞 남색 우산 아래에 장화를 신은 아이 '+['두','네','세'][j]+' 명이 서 있는 사진',
+  '17번 승차권. 은빛 제비의 부리가 '+['오른쪽','왼쪽','위쪽'][j]+'을 향한다.',
+  '수리공의 스케치. 청록색 물결 두 줄 '+['위','아래','사이'][j]+'에 황동 별 하나가 있다.'
+ ][n];
+ const loop=(count,fn)=>Array.from({length:count},(_,i)=>fn(i)).join('');
+ const ink='#14242c',ivory='#fff5ce',rust='#9e4131';
+ const attr=(f='none',s='none',w=1,a=1)=>' fill="'+f+'" stroke="'+s+'" stroke-width="'+w+'" opacity="'+a+'"';
+ const path=(d,...a)=>'<path d="'+d+'"'+attr(...a)+'/>';
+ const rule=(d,s,w=1,a=1)=>path(d,'none',s,w,a);
+ const oval=(x,y,rx,ry,...a)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'"'+attr(...a)+'/>';
+ const box=(x,y,w,h,r,...a)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'"'+attr(...a)+'/>';
+ const group=(t,inside,a=1)=>'<g transform="'+t+'" opacity="'+a+'">'+inside+'</g>';
+ const place=(x,y,inside,scale=1)=>group('translate('+x+' '+y+') scale('+scale+')',inside);
+ const text=(x,y,size,value,color=ink,spacing=0)=>'<text x="'+x+'" y="'+y+'" fill="'+color+'" font-family="Yeonmu, Batang, serif" font-size="'+size+'" font-weight="700" letter-spacing="'+spacing+'" text-anchor="middle">'+value+'</text>';
+ let defs='',art='';
+ function paint(key,list,orientation='v'){
+  const tag=orientation==='light'?'radialGradient':'linearGradient';
+  const axis={h:'x2="1" y2="0"',v:'x2="0" y2="1"',d:'x2=".72" y2="1"',light:'cx=".5" cy=".5" r=".5"'}[orientation];
+  const stops=list.split(' ');
+  defs+='<'+tag+' id="'+id+key+'" '+axis+'>'+stops.map((s,i)=>'<stop offset="'+(i/(stops.length-1))+'" stop-color="#'+s.slice(0,6)+'" stop-opacity="'+(s.length>6?s.slice(6):1)+'"/>').join('')+'</'+tag+'>';
+  return 'url(#'+id+key+')'
+ }
+ const paper=paint('stock','b9a580 ecdcb5 f6eac8 d9bd89 b29667','d');
+ const surface=(outline,inside)=>{
+  defs+='<clipPath id="'+id+'edge"><path d="'+outline+'"/></clipPath>';
+  // A light, non-repeating scatter of paper fibers without raster filters.
+  const grain=loop(8,i=>{
+   const points=loop(17,k=>{const q=i*119+k*439+231;return 'M'+(q*q%320)+' '+((q*821+381)%207)+'l'+(q%4+1)+' -.5'});
+   return rule(points,i%2?'#fff6cf':'#55270d',i%3===0?1:.55,.19)
+  });
+  return group('translate(1 3)',path(outline,'#031118',ink,1,.67))+path(outline,paper,'#875f3d',1)+
+   '<g clip-path="url(#'+id+'edge)">'+inside+grain+'</g>'+rule(outline,ivory,.8,.45)
+ };
+ if(n===0){
+  const sky=paint('rain','10212e 305063 647b78 d5a975');
+  const road=paint('road','203339 39717a 153444 122435');
+  const glow=paint('glow','fffbce1 fecd7a.6 ff93390','light');
+  const glass=paint('glass','0c1e29 30535b 0f2e36','d');
+  const cloth=paint('navy','759fb8 38557d 16264b 081631');
+  const cream=paint('bus','cfaa74 ffd598 b79459 e1b778');
+  const city=box(10,11,300,172,0,sky)+
+   loop(14,i=>place(12+i*22,46+i*31%42,box(0,0,23,73,0,'#102730')+box(5,5,9,8,0,i%3?'#c59356':'#48808b')))+
+   box(10,116,300,66,0,road)+
+   path('M30 110L17 185H35L41 110M82 112L66 182H86L89 112','#e7c182','none',1,.62)+
+   loop(68,i=>rule('M'+(13+i*47%280)+' '+(124+i*31%57)+'h'+(2+i*29%28),i%3?'#132837':'#e7c288',1.6,.6))+
+   rule('M18 23L77 33L165 17M108 14L181 30L304 25','#13222b',1.8);
+  const bus=box(12,95,18,30,5,'#0a2026')+box(85,95,18,31,5,'#0a2026')+
+   path('M88 36L193 57L194 111L94 119Z','#3c6961',ink,2)+
+   loop(5,i=>place(103+18*i,47+3*i,box(0,0,15,34-i,1,ivory,ink,2)+box(1,8,13,22-i,0,glass)))+
+   box(10,34,90,84,11,cream,ink,2)+box(18,37,74,17,4,ink,'#ba8247',1.3)+
+   text(55,51,16,'17','#ffeb9a',2)+
+   box(14,57,82,33,5,glass,ink,2)+rule('M55 57V90M16 71V59H49M58 59H91','#958466',2)+
+   rule('M24 87l22-15M65 87l18-14','#0e1720',1.6)+
+   box(11,93,88,7,0,'#0d4b48')+box(12,102,87,16,2,'#624635',ink,1.5)+
+   box(10,116,92,5,2,ink,'#d8b074',1)+box(42,106,26,8,2,'#153336')+
+   [26,84].map(x=>oval(x,109,25,25,glow)+oval(x,109,6.4,5.6,'#fff9ce','#fabe55',1.8)).join('');
+  const shelter=path('M116 17H310V30H123Z','#06161d')+box(270,25,8,105,1,ink)+
+   rule('M277 29V121M124 29H304','#cb9762',2)+rule('M289 11V38','#1e292e',2)+
+   oval(289,45,34,39,glow)+path('M279 44L285 36H294L300 44Z',ink)+oval(289,46,8,2.7,'#ffe898');
+  const umbrella=rule('M178 34V129q0 11 9 5','#1a1718',3)+
+   path('M71 87Q94 38 178 38Q262 38 285 87Q260 72 230 87Q205 74 178 87Q151 74 126 87Q98 72 71 87Z',cloth,'#050f28',2.6)+
+   path('M76 81Q110 36 178 39Q144 47 126 85Q99 72 76 81M180 39Q248 43 282 84Q249 71 230 86Q212 45 180 39','#1b3d59','none',1,.76)+
+   rule('M73 84Q100 37 178 39Q254 38 282 83M178 39Q142 47 126 85M178 39Q216 46 230 85M178 39V86','#7fb8c9',1.1,.84)+
+   rule('M73 86Q98 73 126 86Q151 75 178 86Q204 75 230 86Q259 73 283 86','#e7af67',1.5);
+  function child(k){
+   const [hi,mid,low]=[['#fff5a3','#ffbb26','#b75011'],['#ffc28a','#f4573c','#862c22'],['#bbffed','#31d7ae','#0e6f67'],['#ffd5eb','#eb77b9','#883249']][k];
+   const coat=paint('coat'+k,[low,mid,hi,mid,low].map(v=>v.slice(1)).join(' '),'h');
+   const boots=[-1,1].map(sign=>group('scale('+sign+' 1)',box(2,-31,9,21,1,'#354853',ink,1)+
+    path('M1-18H12L13-8Q18-6 15-2L2-2Z',mid,ink,1.7)+
+    rule('M3-14H11M3-6H7',hi,1.8)+rule('M3-1H15','#1e2326',2.8))).join('');
+   const body=boots+path('M-12-53Q-19-50-22-30L-15-27L-14-34L-17-21Q1-16 17-21L14-34L15-27L22-30Q20-49 12-53Z',coat,ink,1.6)+
+    rule('M-13-43L-15-30M13-43L15-30M-14-25Q1-22 14-25',low,1.5)+
+    rule('M-13-30Q0-26 13-30',ivory,2.5,.92)+
+    path('M-15-58C-19-70 -12-82 0-82C13-82 19-70 15-58L18-49Q0-38-18-49Z',coat,ink,2)+
+    rule('M-13-67Q-11-79 0-79M-13-52Q-7-47 2-48',hi,2.5)+
+    rule('M0-80V-54M-13-49Q0-45 14-49',low,1,.74);
+   return place(178+(k-(amount-1)/2)*46,170+k%2*4,oval(0,0,20,3,'#03151e','none',1,.77)+body,[.95,1.02,.91,.99][k])
+  }
+  const rain=loop(53,i=>rule('M'+(19+i*67%287)+' '+(14+i*23%155)+'l-3 10','#d7effa',.95,i%3?.35:.56));
+  defs+='<clipPath id="'+id+'window"><rect x="14" y="13" width="292" height="166"/></clipPath>';
+  art=surface('M4 4H316V205L301 204L285 206H5Z',
+   '<g clip-path="url(#'+id+'window)">'+city+bus+shelter+umbrella+loop(amount,child)+rain+'</g>'+
+   box(14,13,292,166,0,'none','#624d37',1.5)+
+   text(53,197,10,'연무 사진관','#724d37',2)+rule('M100 192H216','#926843',.7)+
+   text(264,197,11,'NO. 017','#984d35',1.5)+path('M289 205L302 192L316 189V205Z',ivory,'#b29366',1,.65));
+ }else if(n===1){
+  const tint=paint('dye','124654 27746e 0d4b55 193843','d');
+  const silver=paint('silver','defaf3 7899a4 f9fcf7 b4c7ce 75919f fafeee','d');
+  const outline='M8 11H311V89Q284 104 311 120V199H8V120Q34 104 8 89Z';
+  const swallow=path('M-27-7Q-68-14-81-31Q-71-8-48 0Q-71 8-81 31Q-65 15-27 8Q-10 53 36 70Q14 47 14 24L30 18Q39 17 45 11L53 7L79 0L53-7L45-11Q39-17 30-18L14-24Q14-47 36-70Q-10-53-27-7Z',silver,'#082634',3)+
+   [-1,1].map(sign=>group('scale(1 '+sign+')',
+    path('M27 61Q10 42 9 20Q1 17-22 9Q-5 43 27 61','#799da8')+
+    rule('M-19 12L20 53M-10 15L15 43M-2 20L9 34','#d5eeee',1.7)+
+    path('M-25 5Q-52 6-71 22Q-57 8-45 4Z',ivory))).join('')+
+   path('M-36 0Q-9-7 18-14Q6 1 18 14Q-12 7-36 0','#f4fcf7')+
+   path('M28-13Q42-16 50-1L39 1L32 12L23 14Q28 5 28-13','#688b9b')+
+   path('M48-7L78 0L48 7Z','#ffd277',ink,1.4)+oval(39,-4,5,5,ink)+oval(40,-5,1.7,1.7,'#fff');
+  const ticket=box(17,20,286,170,3,tint,ink,1.2)+
+   box(22,25,276,160,2,'none','#ecce82',1.5)+
+   loop(30,i=>rule('M'+(89+i*7)+' 27l-48 156','#8fc9b4',.7,.22))+
+   oval(188,105,80,73,'#103e4c','#84bdaf',1.4)+oval(188,105,75,68,'none','#84bdaf',.8)+
+   loop(48,i=>group('rotate('+i*7.5+' 188 105)',rule('M188 37v5','#80b5a6',1)))+
+   place(188,105,group(['scale(1)','scale(-1 1)','rotate(-90)'][j],swallow))+
+   box(21,25,57,160,0,'#ebd7a6')+
+   text(50,51,12,'연무','#295150',2)+text(50,67,12,'여객','#295150',2)+
+   rule('M32 76H66M32 128H66','#295150',1.5)+text(50,116,38,'17','#123e4b')+
+   text(50,148,11,'승차권','#295150',1)+text(50,169,12,'0827',rust,1)+
+   loop(17,k=>oval(78,25+k*10,1.8,1.8,ink))+
+   group('rotate(90 281 107)',text(281,113,11,'Y E O N M U   •   17',ivory,1.3))+
+   rule('M92 38h21M92 41h14M92 167h21M92 170h14M239 38h23M247 41h15M239 170h23M247 167h15','#adc9a7',1.4)+
+   loop(3,k=>rule('M'+(126+k*58)+' 13l-6 183',ivory,k===1?1.5:.65,.22));
+  art=surface(outline,ticket)
+ }else{
+  const metal=paint('gold','fff19b d59432 97430c','d');
+  const star=path('M0-25L7-9L25-8L12 4L15 23L0 14L-15 23L-12 4L-25-8L-7-9Z',metal,'#542b11',2.4)+
+   path('M0-24L0 0L-7-9ZM24-8L0 0L7-9ZM15 22L0 0L12 4ZM-15 22L0 0L0 14ZM-24-8L0 0L-12 4Z','#ffdf71')+
+   path('M0-21L5-8L0 0ZM22-6L11 4L0 0ZM13 19L0 12L0 0ZM-13 19L-11 3L0 0ZM-21-7L-7-8L0 0Z','#9a541e','none',1,.7)+
+   rule('M-21-8L-7-9L0-21M7-9L21-8','#fffacf',1.5);
+  const waves=[74,136].map(y=>{
+   const d='M53 '+y+'q18-17 36 0t36 0t36 0t36 0t36 0t36 0';
+   return rule(d,'#64391d',9)+rule(d,'#13545a',7)+group('translate(0 -1.6)',rule(d,'#56968b',1.4))
+  }).join('');
+  const grid=loop(18,k=>rule('M22 '+(19+k*10)+'H298','#635a3d',.55,.33))+loop(28,k=>rule('M'+(24+k*10)+' 16V194','#635a3d',.55,.33));
+  const guides=rule('M44 75H277M44 136H277M161 18V193M36 105H285','#865d37',.9,.6)+
+   oval(161,105,79,79,'none','#8d5b3b',.8,.53)+oval(161,105,83,83,'none','#8d5b3b',.5,.56)+
+   loop(24,i=>group('rotate('+(15*i)+' 161 105)',rule('M161 22v6','#755331',1,.66)))+
+   rule('M43 65V146M39 79l8-9M39 140l8-9M273 74h13M273 136h13M281 74V136','#77563d',1.1)+
+   group('rotate(-90 281 105)',box(267,98,28,14,2,'#e8d3a6')+text(281,109,10,'6.0','#7a4c2a',1));
+  const page='M9 5L305 6L313 18V177L290 204H11L9 157L13 150L10 146Z';
+  art=surface(page,box(15,11,291,186,0,'none','#683f29',1.2)+grid+guides+
+   box(22,19,92,29,0,'#e4cf9f','#8f6840',1)+text(68,31,9,'연무 수리점','#734825',1.5)+
+   text(68,43,10,'NO. 17','#734825',1.5)+
+   group('rotate(-9 257 171)',box(224,156,67,32,3,'none',rust,2.2)+box(227,159,61,26,2,'none',rust,1)+text(257,177,12,'홍대식',rust,3),.78)+
+   rule('M21 172h83M21 184h83M62 172v12M82 172v12','#8b6342',.7)+
+   text(43,182,8,'1 / 1','#6c5234',1)+
+   waves+place(161,[38,172,105][j],star,.91)+
+   path('M289 204L291 178L313 177Z','#e9d8b0','#ae8d56',1)+rule('M16 98L304 99','#ffffdf',1.4,.35));
+ }
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" role="img" aria-label="'+label+'" stroke-linecap="round" stroke-linejoin="round"><defs>'+defs+'</defs>'+art+'</svg>'
+}
+
+;
+// The final print from the roll. Mirror, windshield and frame have separate edges.
+let knockPhotoSerial=0;
+function knockPhoto(){
+ const prefix='kn-memory-'+(++knockPhotoSerial)+'-';
+ let defs='';
+ const ink='#20191b',coal='#142027',butter='#ffe6a2',white='#fff5d6',sun='#e99951';
+ const times=(k,f)=>Array.from({length:k},(_,i)=>f(i)).join('');
+ const attrs=(f='none',s='none',w=1,o=1)=>' fill="'+f+'" stroke="'+s+'" stroke-width="'+w+'" opacity="'+o+'"';
+ const p=(d,...a)=>'<path d="'+d+'"'+attrs(...a)+'/>';
+ const l=(d,c,w,o)=>p(d,'none',c,w,o);
+ const e=(x,y,w,h,...a)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+w+'" ry="'+h+'"'+attrs(...a)+'/>';
+ const b=(x,y,w,h,r,...a)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'"'+attrs(...a)+'/>';
+ const g=(t,c,o=1)=>'<g transform="'+t+'" opacity="'+o+'">'+c+'</g>';
+ const at=(x,y,c,k=1)=>g('translate('+x+' '+y+') scale('+k+')',c);
+ function paint(key,colors,dir='v'){
+  const kind=dir==='r'?'radialGradient':'linearGradient',values=colors.split(' ');
+  defs+='<'+kind+' id="'+prefix+key+'" '+({v:'x2="0" y2="1"',d:'x2=".87" y2=".4"',h:'x2="1" y2="0"',r:'cx=".5" cy=".5" r=".5"'})[dir]+'>'+
+   values.map((v,i)=>'<stop offset="'+i/(values.length-1)+'" stop-color="#'+v.slice(0,6)+'" stop-opacity="'+(v.slice(6)||1)+'"/>').join('')+'</'+kind+'>';
+  return 'url(#'+prefix+key+')'
+ }
+ function clip(key,shape,c){
+  defs+='<clipPath id="'+prefix+key+'">'+shape+'</clipPath>';
+  return '<g clip-path="url(#'+prefix+key+')">'+c+'</g>'
+ }
+ const paper=paint('paper','c7a675 f4e1ba fff2d1 f3e1ba c8ad82','d'),
+  sky=paint('sky','152631 39434a 79604d dc9258 ffc174'),
+  paving=paint('paving','c28852 6f6253 354345 192831'),
+  light=paint('light','ffffdc ffc45c.75 ff952f.27 ff87360','r'),
+  steel=paint('steel','ad7549 ffe3a0 77634a 3a3d38 171d20 c68b56'),
+  blue=paint('uniform','78533a 525448 37454a 212d35 161e27','d'),
+  hat=paint('cap','697373 35424a 1e2a32 151922'),
+  skin=paint('skin','fff1b6 ffd796 f3a564 ce6d3f','d'),
+  cheek=paint('cheek','e56539.83 ff945700','r'),
+  glass=paint('glass','91684f 5e6964 25383d 101d24','d');
+ const lamp=(x,y,r)=>at(x,y,e(0,0,26,26,light)+e(0,0,4.4,4,white)+l('M-12 0H12M0-9V9',butter,.9,.92),r);
+ // Orange lamps and their broken reflections through the rain.
+ const depot=b(15,14,515,177,0,sky)+
+  times(19,i=>at(10+28*i,92+(i*73%36),b(0,0,30,78,0,'#494039')+times(6,k=>b(3+k%3*9,5+Math.floor(k/3)*14,5,7,0,(i*k+i)%3?'#d69258':'#63584d'))))+
+  b(14,164,516,96,0,paving)+
+  p('M290 151L522 127V172L290 179Z','#303632')+
+  times(6,i=>at(300+i*39,154-i*3,b(0,0,36,26+i*2,1,'#835038')+b(3,1,31,20+i*2,0,'#292a26')+b(5,3,26,3,0,butter)+b(5,8,26,2,0,'#c66f38')))+
+  l('M276 148L525 124','#362727',8)+l('M276 151L525 127',sun,2)+
+  [39,229,275,316,372,431,484].map((x,i)=>at(x,175,
+   p('M-5 0L-19 60H16L4 0Z',i%2?sun:butter,'none',1,.56)+
+   times(11,k=>l('M'+(-13+k*13%8)+' '+(k*5)+'h'+(4+(k*13+i)%18),k%3?'#5d4537':white,1.6,.7)))).join('')+
+  l('M35 194L108 179M295 228L320 181M483 228L418 181',butter,2,.58)+
+  l('M213 167V80Q213 71 224 71H241M264 155V116H281M20 58Q180 116 214 90L314 27','#372f2a',2.8)+
+  p('M223 78L230 69H241L247 78Z',ink)+lamp(235,80,1.45)+lamp(280,119,.72)+
+  [31,59,204,238,257,278,300,331,369,403,424,442,471,511].map((x,i)=>lamp(x,149+(i*17%27),.37+i%4*.12)).join('')+
+  l('M183 184Q221 180 251 148M21 33L73 149',white,1,.4);
+ const rain=times(7,k=>l(times(26,i=>'M'+(19+(i*127+k*51)%507)+' '+(21+(i*61+k*97)%181)+'l-3 '+(4+(i*k%9))),k%2?'#fff2d3':'#d3eeee',.78,.22+.05*k))+
+  times(40,i=>at(21+i*139%502,32+i*93%158,e(0,0,1.9,3.3,'#322822','none',1,.55)+l('M-1 0q0 4 2 1',white,1.1),.5+i%4*.25));
+ const dashboard=p('M13 200Q192 170 298 207L528 199V266H12Z',coal,ink,3)+
+  l('M285 208L517 202M330 213L504 209','#a16e42',2)+
+  p('M322 218L516 212V260L333 264Z','#353531',ink,3)+
+  b(357,224,62,20,2,ink)+times(6,i=>b(362+9*i,228,5,12,1,i===3?'#db793b':'#70644f'))+
+  b(440,222,68,26,4,'#261f1e',steel,2)+
+  times(5,i=>l('M446 '+(227+i*4)+'h55','#977245',1.2))+
+  l('M306 198L480 153M363 184L518 147M299 198L379 182',ink,3.7)+
+  l('M370 182L512 148','#c8ad76',.9)+
+  p('M18 19H525V35L278 25Q111 22 57 47L36 215H13Z',ink)+
+  l('M42 194L56 48Q115 22 265 26M517 26L505 188',steel,7)+
+  l('M76 52Q139 21 261 31',sun,1);
+ const badge=p('M-9-3L-4-8H4L9-3L6 4L0 7L-6 4Z','#b27935',ink,1.5)+
+  l('M-18-5L-6-2M-15-1L-6 1M-12 3L-4 4M18-5L6-2M15-1L6 1M12 3L4 4',butter,1.8)+
+  p('M0-6L2-2L6-2L3 1L4 5L0 3L-4 5L-3 1L-6-2L-2-2Z',white);
+ const face=p('M-85 78Q-81 52-26 41V28H26V41Q78 50 85 78Z',blue,ink,3)+
+  p('M-25 40L0 66L26 40L35 45L21 71H-21L-35 45Z',white,ink,2)+
+  p('M-47-21Q-56-1-45 14L-37 19H37L48 13Q54 0 48-21Z',ink,ink,2)+
+  [-1,1].map(a=>g('scale('+a+' 1)',e(46,8,9,13,'#d58052',ink,2)+l('M52 5Q47 1 46 12','#994930',2))).join('')+
+  p('M-44-24Q-50-2-43 9C-48 36-23 54 0 54C23 54 48 36 43 9Q50-2 44-24Z',skin,ink,2.6)+
+  p('M-43-16Q-40 2-39 10Q-40 43 7 51C-12 58-50 38-43 10Q-48-1-43-16Z','#a65a37','none',1,.61)+
+  [-1,1].map(a=>g('scale('+a+' 1)',
+   e(30,15,15,11,cheek)+
+   p('M10-5Q21-16 34-8Q33-14 27-15Q12-17 9-9Z','#482d23')+
+   l('M12 5Q21-6 30 4',ink,3.7)+l('M15 9Q20 12 26 9M33 2L38 0M33 6L37 7M27 20Q31 22 30 27','#b86139',1.4)+
+   p('M39-16L45-19L43 6L40 0Z','#554234'))).join('')+
+  p('M-2-2Q-2 5-7 10Q-12 16 0 17Q11 17 8 11L4 7','#ef9456','#b66238',1.7)+l('M-4 10L-2 8',butter,2.5)+
+  p('M-21 26Q0 32 21 26Q3 53-16 33Z','#65291f',ink,1.5)+
+  p('M-19 26Q0 31 19 26Q0 41-19 26Z',white)+
+  p('M0 20C-10 12-13 23-26 24Q-18 31-1 24Q15 31 26 24C14 24 11 12 0 20Z','#412d23',ink,1.3)+
+  l('M-18 25L-11 22M16 25L10 22','#af8560',1.2)+l('M-5 44Q0 46 6 44','#a45337',1.6)+
+  p('M-46-21Q-75-40-44-57Q0-80 44-57Q75-42 46-21Z',hat,ink,2.6)+
+  l('M-49-39Q-10-75 40-56','#bd9659',1.5)+
+  p('M-48-30Q0-42 48-30L46-18Q0-31-46-18Z',coal,ink,2)+
+  l('M-45-24Q0-36 45-24','#edbe67',3)+
+  p('M-46-20Q0-32 46-20Q33-8 0-16Q-35-10-46-20Z',ink)+
+  l('M-42-19Q0-28 42-19','#a87a48',1.4)+at(0,-44,badge,1.14);
+ const mirror=l('M372 17V49',ink,17)+l('M370 17V45',steel,8)+
+  at(373,101,g('rotate(3)',
+   b(-120,-69,240,144,21,ink,'#100f11',3)+
+   b(-119,-70,238,140,20,steel,ink,2)+b(-115,-66,230,132,18,coal,ink,2)+
+   clip('reflection',b(-111,-62,222,124,14,white),
+    b(-114,-65,228,130,6,glass)+
+    l('M-114-36L-51-28M115-37L53-28',butter,4)+
+    [-1,1].map(s=>g('scale('+s+' 1)',b(66,-21,11,91,3,'#161b1b')+b(83,-22,29,55,4,'#a87349')+
+     lamp(92,-7,.7)+lamp(106,19,.4)+l('M59-48L82 54','#c8945c',3))).join('')+
+    at(0,4,g('rotate(-5)',face))+
+    p('M-121 54L-55-69H-25L-88 65ZM-78 65L-12-70H-8L-73 65ZM53 65L117-61V-6L85 65Z','#fff6ce','none',1,.13))+
+   b(-111,-62,222,124,14,'none','#c49b62',1.6)+l('M-103-66H-51M25-66H99',butter,1.8)));
+ const wheel=e(217,240,79,43,'none',ink,13)+e(217,238,79,43,'none','#836348',2)+l('M215 246L293 229M208 246L195 195',ink,12)+
+  p('M244 233L252 216C250 202 252 193 259 196Q264 185 270 193Q277 189 280 199Q291 199 286 212L271 230L264 246Z',skin,ink,2.5)+
+  l('M259 197L258 206M269 194L266 205M279 199L275 209M257 214Q260 204 268 209','#955032',2)+
+  p('M230 237L247 218L275 235L264 252Z',white,ink,2);
+ const driver=p('M88 118L180 107Q164 134 176 169L155 195L91 167Z','#b26e43',ink,3)+
+  p('M107 87L194 90Q205 136 179 153L162 163L122 137Z',skin,ink,3)+
+  p('M77 87Q65 113 83 144L110 158L150 152Q160 144 169 120L189 115L191 86Z',ink,ink,3)+
+  p('M160 126C147 97 183 97 182 120C180 138 167 140 160 126Z',skin,ink,2)+
+  l('M162 116Q165 102 177 116Q166 116 171 127','#a35836',2.6)+
+  l('M145 139L155 122M148 128L152 112M138 132L143 120M90 135L83 116M101 140L96 129','#947051',2.8)+
+  p('M78 109Q34 82 68 62Q126 24 191 52Q226 65 195 88L180 102Z',hat,ink,3.6)+
+  p('M70 99Q91 86 185 78L191 96Q132 91 79 112Z',coal,ink,2)+
+  l('M85 105Q122 91 181 89','#bd8f53',2.6)+
+  p('M179 83Q206 81 224 91Q218 101 189 98Z',ink,ink,2)+e(182,90,4,4,butter,ink,1.6)+
+  l('M81 72Q156 38 193 56M69 93L83 87','#82918a',2)+
+  l('M118 45Q169 36 195 56Q212 65 206 73M197 101L197 117',butter,2.3)+
+  p('M72 156L85 139L165 151L188 174L169 193Z',white,ink,3)+
+  p('M7 231Q18 186 84 155L173 163Q222 169 232 215L242 230L265 226L280 241L267 267H8Z',blue,ink,3.5)+
+  p('M70 163L78 148L167 159L185 183Z',hat,ink,2)+
+  l('M72 165L178 185M181 191Q206 196 212 236M195 176Q218 183 225 205M247 245L261 235','#828171',2.2)+
+  p('M173 175L198 182L217 201L192 194Z',coal,ink,2)+e(184,182,3,3,butter)+
+  l('M186 170Q216 176 229 212M242 231L263 226',sun,3);
+ const seat=p('M11 268V221Q12 205 35 203L136 210Q163 210 176 265Z',hat,ink,4)+
+  l('M23 209L135 216Q155 217 162 259','#8e6d49',2.5)+
+  times(8,i=>l('M'+(20+16*i)+' 223l8 44','#162029',4));
+ const wear=times(5,i=>l(times(43,k=>{const h=107*k+431*i;return 'M'+(10+h*27%513)+' '+(10+h*37%275)+'l'+(1+k%3)+' -.4'}),i%2?white:ink,.9,.16));
+ const frame=g('rotate(-1.2 270 150)',
+  b(9,11,524,282,2,'#080a0a','none',1,.7)+b(7,8,524,282,1,paper,'#b29061',1)+
+  clip('window',b(18,18,502,243,0,white),depot+rain+dashboard+mirror+wheel+driver+seat+
+   b(18,18,502,243,0,'#ca6b25','none',1,.065))+
+  b(18,18,502,243,0,'none','#593d2b',1.5)+wear+
+  '<text x="24" y="281" fill="#77543c" font-family="Yeonmu,Batang,serif" font-weight="700" font-size="12" letter-spacing="2">연무 사진관</text>'+
+  l('M119 276H381','#96754d',.8)+
+  '<text x="513" y="281" text-anchor="end" fill="#94492f" font-family="serif" font-weight="700" font-size="13" letter-spacing="2">NO. 017</text>'+
+  p('M512 290L531 276L531 290Z','#ad8a5e')+p('M509 290L514 276H531Z','#fff1cf','#bc9f72',.9));
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" width="540" height="300" role="img" aria-label="비 내리는 차고지에 선 17번 버스의 운전석. 제복을 입은 기사님의 뒷모습과 백미러에 비친 환한 미소가 한 장에 담겼다." stroke-linejoin="round" stroke-linecap="round"><defs>'+defs+'</defs>'+frame+'</svg>'
+}
+
+;
+let knockDesk=null;
+const knName=n=>PEOPLE[BUS_STORIES[n].guests[BUS_STORIES[n].owner].id][0];
+const knNext=(rows,q,day)=>KNOCKS.findIndex((a,n)=>knReady(rows[n],day)&&q?.[n]?.done==null);
+function knockPoster(){
+ return `<aside class="knCollection">${btn('show','<span><small>새 이야기　·　V8</small><strong>두 번째 노크</strong></span>'+ico('arrow',21),'knGuide','busPoster knPoster')}${busPoster()}</aside>`
+}
+function knockGuide(){
+ const n=g?knNext(g.bus||[],g.knocks,today()):-1,box=knCount(g?.knocks)===3;
+ return `<div class="busBack knBack"><div><small>연무항　/　비 오는 저녁</small><h2>두 번째 노크</h2></div></div>
+ <div class="busBrief knBrief"><h3>“이번엔 제 말을 믿어 주실래요?”</h3>
+ <p>문틈으로 봉투가 들어온다. 어제의 손님이 다시 왔다. 장부 속 증언과 봉투 속 그림을 맞춰 보고, 세 손님이 남긴 시간으로 마지막 봉투를 열자.</p>
+ ${btn('knTrial','재방문 체험 시작　'+ico('arrow'),0,'prime wide')}<small>잘못 건넨 세 물건을 돌려주세요. 체험은 저장되지 않습니다.</small>
+ ${btn('knTrial','세 주인을 모두 맞혔다면?',1,'secondary wide')}
+ ${knCan()&&(n>=0||box)?btn('knResume','본편에서 '+(n>=0?knName(n)+' 만나기':'네 번째 봉투 보기'),n>=0?n:3,'secondary wide'):btn('show','본편 안내　·　막차의 유실물','busGuide','secondary wide')}
+ <small>본편에서는 물건을 건넨 다음 날부터 손님이 다시 옵니다. 마지막 날에는 곧바로 찾아옵니다. 결말을 고르기 전에 만나세요.</small></div>`
+}
+function knockPrompt(small=false,archive=false){
+ if(!g?.bus)return '';
+ const q=g.knocks,count=knCount(q),n=knNext(g.bus,q,today()),live=knCan();
+ if(live&&(n!==-1||count===3&&q.ending==null)){
+  const subject=n===-1?'네 번째 봉투':knName(n)+'의 재방문';
+  return btn('knVisit',`<i>${count}/3</i><span>${subject}</span><em>${n===-1?'열어 보기':q?.[n]?'계속하기':'문 열기'} ›</em>`,n===-1?3:n,'busEntry knBack'+(small?' busSlim':''))
+ }
+ if(archive&&count)return btn('knRead','두 번째 노크　·　'+(q.ending!=null?KN_END[q.ending][0]:count+'건 다시 보기'),q.ending!=null?3:KNOCKS.findIndex((a,j)=>q[j]?.done!=null),'secondary wide');
+ return ''
+}
+function knockHistory(day){
+ const q=g.knocks;if(!q)return '';
+ return KNOCKS.map((a,n)=>q[n]?.done===day?`<div class="busLog"><b>${knName(n)}　·　${g.bus[n].ok?'감사 인사':'다시 인도'}</b>　${a.title}${btn('knRead','다시 읽기',n,'bare')}</div>`:'').join('')+(q.closed===day?btn('knRead','네 번째 봉투 · '+KN_END[q.ending][0],3,'secondary wide'):'')
+}
+function knOpen(n,trial=null){
+ const rows=trial?.rows||g?.bus,q=trial?.q||g?.knocks||{},day=trial?6:today();
+ if(!rows||n<0||n>3||n!==3&&!knReady(rows[n],day)||n===3&&knCount(q)!==3)return;
+ if(!trial&&!knCan()&&(n===3?q.ending==null:q[n]?.done==null))return;
+ knockDesk={n,trial,who:-1,paper:-1,stamps:[],error:'',anim:'in'};
+ fx(n<3&&!q[n]?'knocking':'paper');show('knock')
+}
+function knockUI(k,v){
+ if(nightView)return;
+ if(k==='knTrial'&&modal==='knGuide'&&home){
+  const rows=BUS_STORIES.map((t,n)=>({n,flip:true,heard:3,done:2*n,ok:v===1,pick:v?t.owner:1-t.owner,change:v?1:-1}));
+  knOpen(0,{rows,q:{}});return
+ }
+ if(k==='knResume'&&modal==='knGuide'&&home&&knCan()){hide();react('continue','');knOpen(v);return}
+ if(['knVisit','knRead'].includes(k)&&g&&!home){knOpen(v);return}
+ if(modal!=='knock'||!knockDesk)return;
+ const d=knockDesk,{n,trial}=d,q=trial?.q||g?.knocks||{},rows=trial?.rows||g.bus,a=q[n],t=BUS_STORIES[n],b=KNOCKS[n];
+ if(k==='knNext'){knOpen(v,trial);return}
+ const save=(key,id)=>trial?knockStep(rows,q,6,key,id):record(key,id);
+ let change=false,sound='paper',stay=false;
+ d.anim='';d.error='';
+ if(k==='knTalk'&&n<3&&!a){
+  if(!save(k,n))return;change=true;d.anim='spread'
+ }else if(k==='knWitness'&&a&&!a.link&&[0,1].includes(v)){d.who=v;stay=true;sound='felt'}
+ else if(k==='knPaper'&&a&&!a.link&&[0,1,2].includes(v)){d.paper=v;stay=true;sound='snap'}
+ else if(k==='knCheck'&&a&&!a.link&&d.who>=0&&d.paper>=0){
+  if(!save('knLink',n*6+d.who*3+d.paper)){
+   d.error=d.who!==t.owner?b.witness:b.hint;stay=true;sound='reject'
+  }else{change=true;sound='charm';d.anim='matched'}
+ }else if(k==='knGive'&&a?.link&&a.done==null){
+  if(!save(k,n))return;change=true;sound='charm';d.anim='seal'
+ }else if(k==='knStamp'&&n===3&&!q.open&&[0,1,2].includes(v)){
+  const p=d.stamps.indexOf(v);
+  if(p>=0)d.stamps.splice(p,1);else d.stamps.push(v);
+  stay=true;sound='snap'
+ }else if(k==='knClear'&&n===3&&!q.open){d.stamps=[];stay=true}
+ else if(k==='knUnlock'&&n===3&&!q.open&&d.stamps.length===3){
+  if(!save(k,Number(d.stamps.map(j=>KNOCKS[j].digit).join('')))){
+   d.error='잠금쇠가 걸렸다. 물건을 받은 날짜가 아니라, 도장에 찍힌 시각을 이른 순서대로 짚어 보자.';d.stamps=[];stay=true;sound='reject'
+  }else{change=true;sound='charm';d.anim='spread'}
+ }else if(k==='knFinish'&&n===3&&q.open&&q.ending==null){
+  if(!save(k,v))return;change=true;sound='sale';d.anim='seal'
+ }else return;
+ const pos=panel.querySelector('.dialog')?.scrollTop||0;
+ fx(sound);
+ if(change&&!trial){persist();redraw()}else show('knock');
+ const wrap=panel.querySelector('.dialog');
+ if(!wrap)return;
+ wrap.classList.remove('enter');
+ if(stay){
+  wrap.scrollTop=pos;
+  const el=wrap.querySelector('[data-a="'+k+'"][data-v="'+v+'"]');
+  el?.focus({preventScroll:true});
+  (wrap.querySelector('.knError')||el)?.scrollIntoView?.({block:'nearest'})
+ }
+}
+function knSection(title,body){
+ const d=knockDesk;
+ return `<section class="knPage ${d.anim}"><header class="knBack"><small>${d.trial?'체험 중 · 저장 안 함':'재방문 대장'}　/　0${d.n+1}</small><h3>${title}</h3></header><div class="knBody" aria-live="polite">${body}</div></section>`
+}
+const knChoice=(k,id,active,html,cls)=>btn(k,html,id,cls+(active?' chosen':''),false,'aria-pressed="'+active+'"');
+function knMenu(q,n,trial){
+ const rows=trial?.rows||g.bus,next=knNext(rows,q,trial?6:today()),box=knCount(q)===3;
+ return `<div class="knRoute">${KNOCKS.map((a,i)=>i!==n&&q[i]?.done!=null?btn('knNext',knName(i),i,'secondary'):'').join('')}
+ ${n!==3&&box&&(trial||knCan()||q.ending!=null)?btn('knNext','네 번째 봉투　›',3,'prime'):next>=0&&(trial||knCan())?btn('knNext',knName(next)+' 만나기　›',next,'prime'):''}
+ ${trial?btn('show','체험 선택','knGuide','secondary'):''}${btn('dismiss',trial?'체험 마치기':'닫기',0,'secondary')}</div>`
+}
+function knBox(d,q){
+ if(!q.open){
+  const stamps=KNOCKS.map((a,j)=>{
+   const pos=d.stamps.indexOf(j);
+   return knChoice('knStamp',j,pos>=0,`<span>${pos<0?knName(j):(pos+1)+'번째'}</span><b>${a.time}</b><i>${a.digit}</i>`,'knStamp')
+  }).join('');
+  return knSection('네 번째 봉투',`<div class="knLock"><h3>연무여객 보관함　17</h3>
+   <p>“세 사람의 도장을 살펴보세요. 퇴근길, 이른 시각부터 차례로.”</p>
+   <div class="knDigits" aria-label="잠금 번호">${KNOCKS.map((_,i)=>'<b>'+(KNOCKS[d.stamps[i]]?.digit??'–')+'</b>').join('')}</div></div>
+   <div class="knPapers">${stamps}</div>
+   ${d.error?'<p class="knError" role="alert">'+d.error+'</p>':'<p class="knHelp">도장을 누르면 숫자가 들어갑니다. 다시 누르면 뺄 수 있습니다.</p>'}
+   <div class="knRoute">${btn('knClear','입력 지우기',0,'secondary',!d.stamps.length)}${btn('knUnlock','보관함 열기',0,'prime',d.stamps.length!==3)}</div>`)
+ }
+ const end=KN_END[q.ending];
+ return knSection(end?'막차가 떠난 뒤':'네 번째 봉투',`<div class="knPhoto">${knockPhoto()}<div class="knLetter ${end?'knEnd':''}"><small>연무 사진관　·　마지막 한 컷</small>
+ <h3>${end?end[0]:'거울 안의 손님'}</h3><p>${end?end[1]:'사진 모서리에 작은 글씨가 있다. “늘 카메라를 피하던 기사님이 마지막 운행 날, 거울로 웃어 주셨어요. 혼자 간직하셔도, 종점에 걸어도 좋다고 하셨는데… 사장님 생각은 어때요?”'}</p>
+ ${end?'':'<p>— 문해진 드림</p>'}</div></div>
+ ${end?knMenu(q,3,d.trial):'<div class="knRoute">'+btn('knFinish','기사님께 선물하기',0,'prime')+btn('knFinish','종점에 걸기',1,'prime')+'</div><small class="knHelp">이 선택으로 재방문 후일담이 정해집니다. 본편 결말은 따로 선택합니다.</small>'}`)
+}
+function knockPage(){
+ const d=knockDesk,{n,trial}=d,q=trial?.q||g?.knocks||{};
+ if(n===3)return knBox(d,q);
+ const rows=trial?.rows||g.bus,r=rows[n],a=q[n],t=BUS_STORIES[n],b=KNOCKS[n],name=knName(n),guest=t.guests[t.owner];
+ const say=(line,mood)=>`<div class="busRecipient knTalk">${actingPortrait(guest.id,mood,'speak',line)}<div><b>${name}</b><p>“${line}”</p></div></div>`;
+ if(!a)return knSection(b.title,`<div class="knArrival"><div class="knObject">${lastArt(n,1)}</div><div><small>첫 인도　·　${PEOPLE[t.guests[r.pick].id][0]}</small><h3>${t.item}</h3><p>${r.ok?'그날의 손님이 새 봉투를 내밀었다.':'차고지에서 돌아온 물건 위로 낯익은 그림자가 졌다.'}</p></div></div>
+ ${say(r.ok?b.welcome:b.ask,r.ok?'pleased':'upset')}
+ ${btn('knTalk','지난 증언과 '+b.kind+' 대조하기　'+ico('arrow'),n,'prime wide')}`);
+ if(a.done!=null)return knSection(b.title,`<div class="knReceipt"><div>${knockArt(n,b.paper)}</div><div><small>연무여객　·　${b.time}</small><h3>${name}　·　${b.digit}번</h3><b>${r.ok?'증언 확인':'재인도 완료'}</b></div></div>
+ ${say(r.ok?b.thanks:b.fixed,'pleased')}
+ <p class="knHelp">${trial?'체험 기록':(a.change?'평판 +'+a.change+'　·　':'')+name+' 신뢰 +'+a.trust+(a.trust<(r.ok?3:6)?' (소문과 상한 적용)':'')}　·　도장 ${knCount(q)}/3${r.ok?'':'<br>되찾은 단서　·　'+t.token}</p>
+ <details class="busRecap"><summary>대조한 기록</summary><p>${t.back}</p><p>${name}　“${guest.detail}”</p><p>${b.match}</p></details>${knMenu(q,n,trial)}`);
+ if(a.link)return knSection(b.title,`<div class="knArrival"><div>${knockArt(n,b.paper)}</div><div><small>일치한 증언　/　${name}</small><h3>${b.proof[b.paper]}</h3><p>“${guest.detail}”</p></div></div>
+ ${say(b.match,'')}${btn('knGive',r.ok?'감사를 전하고 도장 받기':'사과하고 '+t.item+' 돌려주기',n,'prime wide')}`);
+ const witnesses=t.guests.map((x,j)=>knChoice('knWitness',j,d.who===j,`<b>${PEOPLE[x.id][0]}</b><span>${x.detail}</span>`,'knWitness')).join('');
+ const papers=b.proof.map((s,j)=>knChoice('knPaper',j,d.paper===j,knockArt(n,j)+'<span>'+s+'</span>','knPaper')).join('');
+ return knSection(b.title,`<div class="knClue"><div>${lastArt(n,1)}</div><p><b>${t.item}　·　관찰 기록</b>${t.back}</p></div>
+ <h4>01　물건과 맞는 증언을 고르세요.</h4><div class="knWitnesses">${witnesses}</div>
+ <h4>02　증언과 이어지는 ${b.kind} 한 장을 고르세요.</h4>
+ <div class="knPapers">${papers}</div>
+ ${d.paper<0?'':'<details class="knEnlarge"><summary>선택한 그림 확대</summary>'+knockArt(n,d.paper)+'</details>'}
+ ${d.error?'<p class="knError" role="alert">'+d.error+'</p>':''}
+ ${btn('knCheck','두 단서 연결하기',0,'prime wide',d.who<0||d.paper<0)}`)
 }
 
 ;
@@ -7904,7 +8526,7 @@ function music(){
 function sound(){return dot('audio',enabled?'음악 끄기':'음악 켜기','',enabled?'sound':'muted')}
 function firstPage(){
  return `<main class="cover enter"><div class="topCover"><span class="emblem">${ico('scale',22)} 연무항 골동상 조합</span><div class="headBtns">${btn('show','골목의 소문'+ico('arrow',15),'laneGuide','laneStart')}${sound()}</div></div>
- ${busPoster()}<div class="titleArea"><div class="over">${selected===2?'一九九九':'一九九八'} &nbsp; · &nbsp; 연무항</div><h1>수상한<br>전당포<span class="seal">典當</span></h1>
+ ${knockPoster()}<div class="titleArea"><div class="over">${selected===2?'一九九九':'一九九八'} &nbsp; · &nbsp; 연무항</div><h1>수상한<br>전당포<span class="seal">典當</span></h1>
  <p>${selected===2?'내 가게를 철거해도 좋다고?<br>녹음기에서 내 목소리가 흘러나왔다.':selected?'어젯밤 아홉 시에 침몰했다는 배.<br>그 배에서 오늘 날짜의 전당표가 왔다.':'어떤 물건은 값을 매기는 순간,<br>영영 진실을 잃는다.'}</p>
  ${caseBar()}
  <div class="coverControls">
@@ -7913,7 +8535,7 @@ function firstPage(){
  ${midnightLink()}
  <div class="flex coverExtra">${btn('show',ico('star')+' 도전 영업','modes','ghost')}${btn('show',ico('store')+' 도감 '+(collect.found?.length||0)+'/119','museum','ghost')}</div>
  <div class="split">${btn('show',`${ico('book')} 이용 안내`,'help','bare')}${btn('show',`${ico('file')} 기록실`,'album','bare')}${btn('show',ico('gear'),'menu','bare',false,'aria-label="설정과 저장"')}</div></div></div>
- <footer>KAI STUDIO &nbsp; · &nbsp; 제7판 · 막차의 유실물 <span>결말 ${albums.reduce((v,a)=>v+(a.done?.length||0),0)} / 21</span></footer></main>`
+ <footer>KAI STUDIO &nbsp; · &nbsp; 제8판 · 두 번째 노크 <span>결말 ${albums.reduce((v,a)=>v+(a.done?.length||0),0)} / 21</span></footer></main>`
 }
 function frame(){
  return `<header class="hud"><div class="brand">${ico('scale',25)} <b>수상한 전당포</b><small>${dossier().title} · ${badgeTitle()}</small></div><div class="dayhud"><small>영업</small> ${today()+1}일 차 <span>/ 7</span></div>
@@ -8002,7 +8624,7 @@ function night(){
  <p class="infoBox">마감할 때 운영비가 빠지고 담보 상환이 결정된다. ${n<6?`내일은 <b>${GROUPS[paperDay(n+1)[3]]} 매입 시세가 20% 오른다.</b>`:'이제 마지막 기사를 준비할 시간이다.'}${g.cash<rent()?' 잔액 부족분은 외상으로 남아 다음 수입에서 먼저 빠진다.':''}</p>
  ${held?`<p class="important">진열장에 미제출 사건 물건이 ${held}점 있다. 오늘 신문에 실으려면 마감 전에 제출하자.</p>`:''}
  <div class="flex">${btn('show','진열장 · '+g.stock.length+'점','stock','secondary')}${btn('show','가게 설비','upgrade','secondary')}</div>
- ${busPrompt()}${rivalTeaser()}${linkTeaser()}${airEvening()}${reminders()}${marketCard()}
+ ${knockPrompt()}${busPrompt()}${rivalTeaser()}${linkTeaser()}${airEvening()}${reminders()}${marketCard()}
  ${letters()}
  ${dossier().links.some((r,i)=>unlockedPair(i)&&!g.pairs.includes(i))?evidenceBanner():''}
  ${btn('closeDay',n===6?'마지막 영업 마치기':'불을 끄고 내일로 '+ico('arrow'),'','wide prime')}</section>`
@@ -8014,7 +8636,7 @@ function morning(){
  <p>${g.morning[0]} ${paperDay(d)[2]}</p>
  <div class="newsSide"><b>항구 소식</b><div>${g.morning.slice(1).map(s=>`<p>${s}</p>`).join('')}<p>오늘 상인회 매입가 · ${GROUPS[paperDay(d)[3]]} 20% 상승</p></div></div>
  <div class="numbers"><span>전날 순증감 <b>${S(h.close-h.open)}</b></span><span>현재 잔액 <b>${M(g.cash)}</b></span></div>
- ${busPrompt()}${rumorNews()}${linkTeaser()}${callCard()}
+ ${knockPrompt()}${busPrompt()}${rumorNews()}${linkTeaser()}${callCard()}
  ${auctionDay()?'<div class="eveningAd"><b>부두의 밤장　·　오늘 저녁</b><p>일반 진품 한 점을 진열장에 남겨 두세요. 분실 신고품은 입장할 수 없습니다.</p></div>':''}
  ${btn('open',`${phonePlan()&&!g.calls[d]?'통화 거절하고 ':''}${d+1}일 차 영업 시작 ${ico('arrow')}`,'','wide inkBtn')}</section>`
 }
@@ -8022,7 +8644,7 @@ function projected(){return g.stock.reduce((x,i)=>x+(g.items[i].lost?giveback(i)
 function finalDesk(){
  return `<section class="story enter"><div class="folio">${g.episode===2?'1월 7일':g.episode?'12월 7일':'11월 23일'}　·　마감 이후</div><h2>인쇄기가 돌기 전에</h2>
  <div class="quote">${person(7)}<div><b>한서림　·　연무일보</b><p>“${caseNotice(6)} ${dossier().final[0]}”</p></div></div>
- <p>${dossier().final[1]}</p>
+ <p>${dossier().final[1]}</p>${knockPrompt(false,true)}
  ${progressBar()}<div class="flex">${btn('show','사건 수첩','clues','secondary')}${btn('show','진열장 · '+g.stock.length+'점','stock','secondary')}</div>
  <p class="infoBox">결말 선택 시 남은 재고는 모두 판매하고 분실물은 반환한다. 사건 원본은 지금 제출할 수 있다.<br>정리 후 예상 금액 <b>${M(projected())}</b> / 갱신 기준 140만원</p>
  ${btn('testify',eligible()?'내 이름으로 증언하기':'증언에 필요한 단서나 물증이 부족하다','','prime wide',!eligible())}
@@ -8042,7 +8664,7 @@ function ending(){
  ${win&&g.proof.length===7?'<blockquote>'+z.allProof+'</blockquote>':''}
  <div class="numbers"><span>정리 후 <b>${M(g.cash)}</b></span><span>가게 갱신 <b>${g.cash>=140?'성공':'실패'}</b></span><span>평판 <b>${g.rep}/10</b></span></div>
  <div class="infoBox">단서 ${g.clues.length}/7　·　제출 ${g.proof.length}/7　·　감정 적중 ${g.correct}/${g.tried}　·　반환 ${g.good}점<br>남은 물건 정리 ${S(g.liquid)} ${e===3?'· 침묵의 대가 +100만원':''}<br>거래 번호 <b>${g.seed}</b>　·　${g.classic?'제1판 거래는 아래 같은 조건 재도전으로 재현한다.':'같은 번호라면 손님과 진위가 같다.'}</div>
- ${busPostscript()}${districtEpilogue()}${rivalCabinet()}${airEpilogue()}${modeSummary()}${bonds()}${endTrail()}<div class="award">이번 점수 <b>${runScore()}점</b>　·　최고 <b>${collect.best||0}점</b><small>이번 영업의 훈장　${medals(g).filter(m=>m[2]).map(m=>m[0]).join(' · ')||'없음'}</small></div>
+ ${knockPrompt(false,true)}${busPostscript()}${districtEpilogue()}${rivalCabinet()}${airEpilogue()}${modeSummary()}${bonds()}${endTrail()}<div class="award">이번 점수 <b>${runScore()}점</b>　·　최고 <b>${collect.best||0}점</b><small>이번 영업의 훈장　${medals(g).filter(m=>m[2]).map(m=>m[0]).join(' · ')||'없음'}</small></div>
  <div class="flex">${btn('show','결말 수집첩','album','secondary')}${btn('show','거래 장부','accounts','secondary')}</div>
  ${[0,1,2].filter(n=>n!==g.episode).map((n,i)=>btn('otherCase',dossier(n).title+' · '+(slots[n]?'기록 열기':'다른 사건 시작'),n,i?'wide secondary':'wide prime')).join('')}
  ${btn('again','같은 조건으로 다시 도전',g.seed,'wide secondary')}
@@ -8061,7 +8683,7 @@ function redraw(up=false){
  if(modal)show(modal);
 }
 
-const modalNames={bus:'막차의 유실물',busGuide:'연무여객　·　17번 종점',laneGuide:'제6판 · 골목의 소문',laneConfirm:'사건 03을 다시 시작할까요?',district:'골목 사람들',rooms:'가게 확장',rival:'특별 경매 · 만조 전당포',links:'골목의 사연',gifts:'손님들의 선물함',givePrompt:'이 선물을 건넬까요?',tuner:'야간 수신실',airChoice:'오늘 밤의 방송',midReview:'상점 기록 대조',midShare:'같은 사건에 도전하기',midReveal:'해설을 열까요?',midConfirm:'새 사건을 열까요?',...panelTitles,repair:'복원 공방',cancelHold:'보관 약속을 취소할까요?',puzzle:'단서 연결판',market:'부두의 밤장',menu:'영업 관리',help:'가게 이용 안내',clues:'사건 수첩',accounts:'거래 장부',stock:'진열장',album:'기록실',loan:'담보 대출 계약',upgrade:'가게 설비',view:'확대 감상',detail:'감정 표본',confirm:'새 영업 시작',sale:'이 물건을 팔까요?',finish:'마지막 선택',import:'기록 불러오기',export:'기록 내보내기',study:'개발 기록',seed:'거래 번호로 시작'};
+const modalNames={knGuide:'재방문 사건　·　17번 종점',knock:'두 번째 노크',bus:'막차의 유실물',busGuide:'연무여객　·　17번 종점',laneGuide:'제6판 · 골목의 소문',laneConfirm:'사건 03을 다시 시작할까요?',district:'골목 사람들',rooms:'가게 확장',rival:'특별 경매 · 만조 전당포',links:'골목의 사연',gifts:'손님들의 선물함',givePrompt:'이 선물을 건넬까요?',tuner:'야간 수신실',airChoice:'오늘 밤의 방송',midReview:'상점 기록 대조',midShare:'같은 사건에 도전하기',midReveal:'해설을 열까요?',midConfirm:'새 사건을 열까요?',...panelTitles,repair:'복원 공방',cancelHold:'보관 약속을 취소할까요?',puzzle:'단서 연결판',market:'부두의 밤장',menu:'영업 관리',help:'가게 이용 안내',clues:'사건 수첩',accounts:'거래 장부',stock:'진열장',album:'기록실',loan:'담보 대출 계약',upgrade:'가게 설비',view:'확대 감상',detail:'감정 표본',confirm:'새 영업 시작',sale:'이 물건을 팔까요?',finish:'마지막 선택',import:'기록 불러오기',export:'기록 내보내기',study:'개발 기록',seed:'거래 번호로 시작'};
 function book(){
  return progressBar()+airShelf()+evidenceBanner()+`<p>매일 하나씩 찾아오는 사건 물품에 맞는 도구를 쓰면 단서가 남는다. 확보한 실물은 신문사에 제출해야 물증으로 인정된다.</p>`+dossier().cases.map((a,d)=>{
    let r=g.records.find((r,i)=>g.items[i].case&&g.items[i].id===d),known=g.clues.includes(d),pr=g.proof.includes(d),seen=known||r||(!home&&g.stage==='desk'&&cur().case&&d===today());
@@ -8078,7 +8700,7 @@ function inventory(){
  loans.map(r=>`<article class="piece"><b>${g.items[r.i].name}　·　담보 보관</b><p>오늘 마감에 원리금 ${M(r.paid+fee(r.paid))}을 받거나 물건을 넘겨받는다.</p></article>`).join('')
 }
 function accounts(){return `<div class="numbers"><span>종잣돈 <b>${M(startCash())}</b></span><span>운영비 누적 <b>${M(g.history.length*rent())}</b></span><span>설비·확장 <b>${M(g.ups.reduce((s,x)=>s+UP[x][2],0)+ROOMS.reduce((s,row,j)=>s+(hasRoom(j)?row[1]:0),0))}</b></span></div><p>각 거래의 순증감에는 감정료와 회수한 대금이 포함된다. 보유 중인 물건은 판매한 날에 원래 거래의 수치를 갱신한다.</p>`+
- ((g.records.length||g.rooms||g.links||g.bus)?Array.from({length:today()+1},(_,j)=>j).reverse().map(d=>`<div class="part"><h3>${date(d)} &nbsp; ${g.history[d]?'· 마감 잔액 '+M(g.history[d].close):'· 영업 중'}</h3>${busHistory(d)}${districtHistory(d)}${rivalHistory(d)}${airHistory(d)}${auctionStatus(d)}${repairStatus(d)}${promiseStatus(d)}${g.fees.filter(row=>row[0]===d).map(row=>'<p>단서 연결 '+(row[1]+1)+' · 취재비 +5만원</p>').join('')}${g.post[d]?`<p>비밀 편지 · ${g.post[d].name}　${S(g.post[d].cash)}</p>`:''}${g.calls[d]?`<p>개점 전 전화 · ${g.calls[d].label}　${S(g.calls[d].cash)}</p>`:''}${g.records.slice(d*3,d*3+3).map(tradeLine).join('')}${g.history[d]?`<details><summary>마감 소식</summary>${g.history[d].notices.map(a=>`<p>${a}</p>`).join('')}</details>`:''}</div>`).join(''):'<p>아직 거래한 물건이 없다.</p>')+
+ ((g.records.length||g.rooms||g.links||g.bus)?Array.from({length:today()+1},(_,j)=>j).reverse().map(d=>`<div class="part"><h3>${date(d)} &nbsp; ${g.history[d]?'· 마감 잔액 '+M(g.history[d].close):'· 영업 중'}</h3>${knockHistory(d)}${busHistory(d)}${districtHistory(d)}${rivalHistory(d)}${airHistory(d)}${auctionStatus(d)}${repairStatus(d)}${promiseStatus(d)}${g.fees.filter(row=>row[0]===d).map(row=>'<p>단서 연결 '+(row[1]+1)+' · 취재비 +5만원</p>').join('')}${g.post[d]?`<p>비밀 편지 · ${g.post[d].name}　${S(g.post[d].cash)}</p>`:''}${g.calls[d]?`<p>개점 전 전화 · ${g.calls[d].label}　${S(g.calls[d].cash)}</p>`:''}${g.records.slice(d*3,d*3+3).map(tradeLine).join('')}${g.history[d]?`<details><summary>마감 소식</summary>${g.history[d].notices.map(a=>`<p>${a}</p>`).join('')}</details>`:''}</div>`).join(''):'<p>아직 거래한 물건이 없다.</p>')+
  (g.route==='silence'?'<p>'+dossier().final[2]+'의 봉투 +100만원</p>':'')+`<p>현재 쓸 수 있는 돈 <b>${M(g.cash)}</b></p>`}
 function help(){
  return `<p class="infoBox">7일 동안 세 번씩, 총 21번 손님을 맞는다. 갱신금 140만원과 사건을 풀 단서를 함께 모으자. 정해진 시간 제한은 없다.</p>`+
@@ -8118,6 +8740,8 @@ const modalTitles=['누명을 벗기고 가게를 지킨다','누명을 벗겼�
 let saleIdx=-1,pending='',returnTo='';
 function inner(key){
  switch(key){
+ case 'knGuide':return knockGuide();
+ case 'knock':return knockPage();
  case 'busGuide':return busGuide();
  case 'bus':return busPage();
  case 'laneGuide':return laneGuide();
@@ -8182,6 +8806,7 @@ function begin(seed,mode=0,classic=false){hide();fresh(seed||100000+Math.floor(M
 function react(k,v){
  let n=Number(v)||0;
  if(midnightAction(k,v))return;
+ if(k.startsWith('kn')){knockUI(k,n);return}
  if(k.startsWith('bus')){busUI(k,n);return}
  if(k==='storySwitch'){storyMode=!storyMode;write('ym.story',storyMode);redraw();toast(storyMode?'장면 대화를 켰습니다.':'장면 대화를 끄고 바로 거래합니다.');return}
  if(g&&!home){

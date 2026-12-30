@@ -2,6 +2,24 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V8　두 번째 노크　2026.12.30
+
+“그날 우산 아래엔 아이가 몇 명이었을까요?” 문해진이 낡은 사진 세 장을 내밉니다. 수첩에는 그날 두 사람이 했던 말이 고스란히 남아 있습니다.
+
+- **바로 체험하기**　제목 화면에서 **두 번째 노크 → 재방문 체험 시작**을 선택하세요. 잘못 건넨 물건 세 점을 되찾는 이야기입니다. **세 주인을 모두 맞혔다면?**을 누르면 다른 대화를 볼 수 있습니다. 두 체험 모두 본편을 저장하거나 바꾸지 않습니다.
+- **영업 중 만나기**　본편 세 사건에서 **막차의 유실물**을 건넨 다음 날부터 손님이 다시 옵니다. 마지막 날 건넨 물건은 즉시 재방문할 수 있습니다. 아침 신문, 영업대, 밤 마감, 최종 선택 직전까지 진행하세요. 이미 결말을 본 장부는 그대로 유지합니다.
+- **증언 대조하기**　관찰 기록을 읽고 증언 두 개 중 하나, 그림 세 장 중 하나를 고릅니다. 선택한 사진, 승차권, 밑판 도안을 확대할 수 있습니다. 연결이 잘못되면 힌트를 읽고 다시 고르세요. 틀려도 손해는 없습니다.
+- **신뢰 회복**　사과하고 물건을 돌려주면 원주인 신뢰에 6을 더합니다. 처음에 평판을 잃었다면 1을 회복합니다. 되찾은 사진과 차표는 다음 물건을 건네기 전 단서로 보여 줄 수 있습니다. 처음부터 주인을 맞혔다면 감사 인사와 함께 신뢰에 3을 더합니다. 영수증에는 소문과 수치 제한까지 적용한 실제 증가량이 표시됩니다.
+- **네 번째 봉투**　세 도장의 시각을 살펴 보관함을 열고 마지막 사진을 어디에 둘지 정하세요. 후일담 두 편은 본편 결말 21종과 별개입니다. 거래 장부에는 첫 인도와 재방문 기록이 함께 남습니다.
+- **저장과 이어하기**　공식 사이트의 기존 주소와 세 사건의 저장 칸, 자정의 전당표를 유지합니다. 같은 브라우저에서는 이전 장부를 읽고 V8 본편 장부를 별도로 저장합니다. 다른 기기나 파일판으로 옮길 때는 게임 메뉴의 **저장 기록 내보내기**와 **저장 기록 불러오기**를 사용하세요. 포털 백업은 같은 키의 기록만 교체합니다. V8을 시작한 뒤 이전 판 장부로 돌아갈 때는 게임 안에서 불러오세요.
+
+
+### V8　The Second Knock
+
+Choose **두 번째 노크 → 재방문 체험 시작** on the title screen for a no-save trial. In the campaign, a passenger returns the day after a handoff, or immediately on day 7. Compare the old testimony with a photograph, ticket or sketch. A corrected handoff restores lost reputation and helps rebuild trust. Use the three timestamps to open the fourth envelope and choose one of two epilogues. The original 21 endings remain available. The game itself is in Korean.
+
+[이전 V7 공개본 기록](https://github.com/superedbull/Kai_Studio/commit/f589c47e93ec2aba56b7b07c2979c02352a45b60)
+
 ## V7　막차의 유실물　2026.12.30
 
 막차가 두고 간 우산 하나를 찾으러 두 사람이 왔다. 손잡이 안쪽의 표시를 아는 사람은 누구일까?
