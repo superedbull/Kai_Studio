@@ -152,7 +152,7 @@ button.secondary,.ghost{background:#111d1e88;border:1px solid #b8aca061}
 .titleArea{padding:30px 0;margin:auto 0 auto 5vw;align-self:flex-start;text-shadow:0 3px 24px #000b}
 .over{color:var(--gold);letter-spacing:.42em;font-weight:bold;font-size:14px;margin-left:5px}
 h1{font-size:clamp(70px,min(8.2vw,12vh),117px);color:#fff1d2;line-height:1.15;letter-spacing:-.065em;margin:.16em 0 .24em -.05em}
-.seal{font-size:.2em;writing-mode:vertical-rl;vertical-align:middle;display:inline-block;letter-spacing:.14em;margin-left:.65em;line-height:1.42;border-radius:3px;background:#983d2b;border:2px solid #c46044;box-shadow:0 0 0 2px #772716;padding:.15em 0 .05em;color:#ffe5b7;text-shadow:none;transform:rotate(5deg)}
+.titleArea .seal{font-size:.2em;writing-mode:vertical-rl;vertical-align:middle;display:inline-block;letter-spacing:.14em;margin-left:.65em;line-height:1.42;border-radius:3px;background:#983d2b;border:2px solid #c46044;box-shadow:0 0 0 2px #772716;padding:.15em 0 .05em;color:#ffe5b7;text-shadow:none;transform:rotate(5deg)}
 .chapter{color:#f8ce91;display:flex;gap:12px;align-items:center;letter-spacing:.14em;font-size:clamp(16px,1.55vw,22px)}
 .chapter i{width:31px;background:#daab6d;height:1px}
 .titleArea>p{font-size:16px;margin:clamp(18px,3.5vh,35px) 0;color:#dfd8c6;letter-spacing:.02em}
@@ -1779,7 +1779,7 @@ button.moodGauge{gap:4px;flex-wrap:wrap;justify-content:space-between;min-height
 .dialog:is([data-page=knGuide],[data-page=knock]) .modalhead{background:#0b191b;z-index:3;padding:7px 17px}
 .dialog:is([data-page=knGuide],[data-page=knock]) .modalhead h2{font-size:1.17rem}
 .knBrief small{color:#cfc6b5}
-.knPage>header{text-align:left;background-position:56% 39%;padding:13px 24px;border-bottom:1px solid #caac7377}
+.knPage>header{text-align:left;background-position:56% 22%;padding:13px 24px;border-bottom:1px solid #caac7377}
 .knPage>header small,.knLetter small,.knArrival small,.knReceipt small{letter-spacing:.08em;color:#f4ce90}
 .knPage h3{font-size:1.55rem;line-height:1.35;margin:4px 0}
 .knBody{padding:18px 24px 24px;background:radial-gradient(ellipse at left top,#35524b77,transparent 70%)}
@@ -1831,7 +1831,7 @@ button.moodGauge{gap:4px;flex-wrap:wrap;justify-content:space-between;min-height
  body[data-motion=full] .knPage.spread :is(.knPaper,.knPhoto),body[data-motion=full] .knPage.matched .knArrival>div:first-child{animation:knDrop .34s ease-out backwards}
  body[data-motion=full] .knPage.spread .knPaper:nth-child(2){animation-delay:.09s}
  body[data-motion=full] .knPage.spread .knPaper:nth-child(3){animation-delay:.18s}
- body[data-motion=full] .knPage.seal :is(.knReceipt b,.knEnd){animation:knMark .28s ease-out backwards}
+ body[data-motion=full] .knPage.knSeal :is(.knReceipt b,.knEnd){animation:knMark .28s ease-out backwards}
 }
 @media(max-width:880px){
  .knCollection{position:static;width:min(415px,100%);margin:12px 0 0 3vw;grid-template-columns:1.1fr 1fr;gap:6px}
@@ -8390,7 +8390,7 @@ function knockUI(k,v){
    d.error=d.who!==t.owner?b.witness:b.hint;stay=true;sound='reject'
   }else{change=true;sound='charm';d.anim='matched'}
  }else if(k==='knGive'&&a?.link&&a.done==null){
-  if(!save(k,n))return;change=true;sound='charm';d.anim='seal'
+  if(!save(k,n))return;change=true;sound='charm';d.anim='knSeal'
  }else if(k==='knStamp'&&n===3&&!q.open&&[0,1,2].includes(v)){
   const p=d.stamps.indexOf(v);
   if(p>=0)d.stamps.splice(p,1);else d.stamps.push(v);
@@ -8401,7 +8401,7 @@ function knockUI(k,v){
    d.error='잠금쇠가 걸렸다. 물건을 받은 날짜가 아니라, 도장에 찍힌 시각을 이른 순서대로 짚어 보자.';d.stamps=[];stay=true;sound='reject'
   }else{change=true;sound='charm';d.anim='spread'}
  }else if(k==='knFinish'&&n===3&&q.open&&q.ending==null){
-  if(!save(k,v))return;change=true;sound='sale';d.anim='seal'
+  if(!save(k,v))return;change=true;sound='sale';d.anim='knSeal'
  }else return;
  const pos=panel.querySelector('.dialog')?.scrollTop||0;
  fx(sound);

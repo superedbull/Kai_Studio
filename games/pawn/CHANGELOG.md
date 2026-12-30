@@ -14,6 +14,10 @@
 - **저장과 이어하기**　공식 사이트의 기존 주소와 세 사건의 저장 칸, 자정의 전당표를 유지합니다. 같은 브라우저에서는 이전 장부를 읽고 V8 본편 장부를 별도로 저장합니다. 다른 기기나 파일판으로 옮길 때는 게임 메뉴의 **저장 기록 내보내기**와 **저장 기록 불러오기**를 사용하세요. 포털 백업은 같은 키의 기록만 교체합니다. V8을 시작한 뒤 이전 판 장부로 돌아갈 때는 게임 안에서 불러오세요.
 
 
+### V8 화면 수정
+
+재방문 도장을 받거나 마지막 사진의 행선지를 고르면 대사와 그림이 세로로 돌아가던 문제를 고쳤습니다. 제목의 도장 장식과 결과 화면의 효과를 분리했습니다. 기존 장부는 그대로 사용하세요.
+
 ### V8　The Second Knock
 
 Choose **두 번째 노크 → 재방문 체험 시작** on the title screen for a no-save trial. In the campaign, a passenger returns the day after a handoff, or immediately on day 7. Compare the old testimony with a photograph, ticket or sketch. A corrected handoff restores lost reputation and helps rebuild trust. Use the three timestamps to open the fourth envelope and choose one of two epilogues. The original 21 endings remain available. The game itself is in Korean.
