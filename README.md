@@ -1,8 +1,8 @@
 # KAI Studio · 카이스튜디오
 
-**주사위의 어느 면을 바꿀까. 누구의 전당표를 믿을까. 마지막 전화는 누구에게 걸까.**
+**주사위의 어느 면을 바꿀까. 누구의 전당표를 믿을까. 마지막 전화는 누구에게 걸까. 이름 없는 떡은 어디로 보낼까.**
 
-카이스튜디오는 플레이어의 선택이 다음 장면을 바꾸는 게임을 만듭니다. 대장간에서 맞물리는 주사위 두 개, 비 내리는 항구에서 마주한 손님의 한마디, 통신이 끊긴 익산에서 남은 한 번의 통화가 각기 다른 이야기의 출발점입니다.
+카이스튜디오는 플레이어의 선택이 다음 장면을 바꾸는 게임을 만듭니다. 대장간에서 맞물리는 주사위 두 개, 비 내리는 항구에서 마주한 손님의 한마디, 통신이 끊긴 익산에서 남은 한 번의 통화, 달목골의 떡 한 시루가 각기 다른 이야기의 출발점입니다.
 
 [**게임 라이브러리 열기**](https://superedbull.github.io/Kai_Studio/)　·　[업데이트](https://superedbull.github.io/Kai_Studio/#updates)　·　[의견 및 오류 제보](https://github.com/superedbull/Kai_Studio/issues)
 
@@ -12,7 +12,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
 <p>전략 로그라이트 · v5.4</p>
@@ -20,20 +20,29 @@
 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#showcase">전투 시연</a> · <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>
-<td width="33%" valign="top">
-<a href="https://superedbull.github.io/Kai_Studio/games/pawn/"><img src="games/pawn/media/haggle.webp" alt="전당포 감정대 위의 손목시계"></a>
+<td width="50%" valign="top">
+<a href="https://superedbull.github.io/Kai_Studio/games/pawn/"><img src="games/pawn/media/pier.webp" alt="연무항의 전당포"></a>
 <h3>수상한 전당포</h3>
-<p>미스터리 · 경영 시뮬레이션 · v11</p>
-<p>수리한 적 없다던 손목시계에 공구 자국이 남아 있습니다. 손님에게 무엇을 보여 주시겠어요? 시계와 카메라, 만년필을 감정하고 손님의 대답을 들은 뒤 매입가를 제안하세요.</p>
-<a href="games/pawn/CHANGELOG.md">값을 묻는 밤과 이전 버전 안내</a><br>
+<p>미스터리 · 경영 시뮬레이션 · v19</p>
+<p>단골은 지난 거래를 기억합니다. 무한 경영에서 희귀판 120종을 포함한 물건 400종을 감정하고, 직원 세 명을 고용해 가게를 키우세요. 부두의 장물 조직과 경찰이 얽힌 ‘검은 파도’ 연작 사건 7편에는 35가지 결말이 기다립니다.</p>
+<a href="games/pawn/CHANGELOG.md">꺼지지 않는 등불과 이전 버전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/pawn/"><strong>가게 문 열기</strong></a>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/iksan/"><img src="art/iksan.jpg" alt="익산 거리를 걷는 가족"></a>
 <h3>한반도 72시간 · 익산</h3>
 <p>전쟁 생존 어드벤처 · v3.0</p>
 <p>새벽 4시 17분. 부재중 전화가 세 통입니다. 익산 지도를 따라 가족을 찾고, 사흘을 살아남은 뒤 ‘네 번째 아침’에서 일 년을 함께할 사람을 고르세요.</p>
 <a href="https://superedbull.github.io/Kai_Studio/games/iksan/"><strong>익산에서 시작하기</strong></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://superedbull.github.io/Kai_Studio/games/dalbam/"><img src="art/dalbam.webp" alt="보름달 아래 배달길에 나선 범솔과 설비, 두리"></a>
+<h3>달밤무림</h3>
+<p>턴제 무협 RPG · v1.0.1</p>
+<p>첫 배달을 마친 범솔의 이름에서 한 획이 사라졌습니다. 설비와 두리의 발자국이 곁을 지킵니다. 열 마당에 걸쳐 편지의 주인을 찾아가세요. 누구를 도왔느냐에 따라 네 가지 결말이 기다립니다.</p>
+<a href="https://superedbull.github.io/Kai_Studio/games/dalbam/"><strong>첫 배달 떠나기</strong></a>
 </td>
 </tr>
 </table>
@@ -41,9 +50,10 @@
 ## 처음이라면
 
 - **한 판으로 전투를 익히려면** 주사위 대장장이에서 조합표(B)를 열고 ‘지금 가능’을 누르세요. 충돌 비교(Q)로 공격 후 적과 내 체력이 얼마나 남는지 확인할 수 있습니다.
-- **흥정을 연습하려면** 수상한 전당포 제목 화면에서 ‘값을 묻는 밤’의 ‘흥정 체험’을 누르세요. 본편의 저장 기록을 바꾸지 않고 물건에 남은 흔적을 짚어 가며 값을 흥정할 수 있습니다.
+- **무한 경영을 시작하려면** 수상한 전당포 제목 화면에서 ‘무한 경영 시작’을 누르세요. 하루에 손님 세 명을 맞고 장부를 마감합니다. 본편은 별도로 보존되며 ‘경영 체험’은 저장되지 않습니다.
 - **추리 사건부터 풀고 싶다면** 수상한 전당포의 ‘자정의 전당표’에서 견습을 고르고 사건 번호 `199812`를 입력하세요.
 - **막차가 떠난 다음 날이 궁금하다면** 한반도 72시간의 ‘장면 체험’에서 ‘네 번째 아침’을 고르세요. 저장 없이 골목을 탐색하고 주민과 거점을 꾸릴 수 있습니다. 정식 장기 생존은 별도로 자동 저장하며, 홈페이지 백업에는 두 여정이 모두 포함됩니다.
+- **달밤무림에서 첫 배달을 맡으려면** 집 안에서 배달패를 조사하고 광장 북쪽 달토끼 떡집을 찾아가세요. 금빛 표식을 누르거나 Q를 누르면 목표까지 걸어갑니다. v1.0.1부터는 떡집 입구 중앙에서 좌우 두 칸까지 빗겨서 걸어도 들어갈 수 있습니다.
 
 ## 라이브러리와 저장 기록
 
@@ -52,11 +62,11 @@
 | 항목 | 저장 방식 |
 | --- | --- |
 | 즐겨찾기 · 보기 설정 · 실행 기록 | 현재 기기의 브라우저에 저장됩니다. |
-| 전당포 · 한반도 72시간 | 오른쪽 위 설정의 **저장 기록 관리**에서 백업 파일을 받고 다른 기기에서 불러올 수 있습니다. |
+| 전당포 · 한반도 72시간 · 달밤무림 | 오른쪽 위 설정의 **저장 기록 관리**에서 백업 파일을 받고 다른 기기에서 불러올 수 있습니다. |
 | 주사위 대장장이 | [기존 사이트](https://dice-smith.nearbyclove128.chatgpt.site/)를 새 탭으로 열어 같은 브라우저의 진행 기록을 유지합니다. 여정의 서에서 싱글 모드별로 두 여정까지 보관하며 마을과 장비를 공유합니다. 포털에서는 실행 횟수만 기록합니다. |
 | 개인 게임 추가 · 버전 테스트 | 설정에서 실행 주소를 등록할 수 있습니다. 바꾼 주소는 해당 브라우저에만 적용되며 기본 주소로 복구할 수 있습니다. |
 
-기존에 내려받은 파일이나 다른 사이트에서 플레이한 기록은 자동으로 옮겨지지 않습니다. 브라우저 데이터를 지우거나 기기를 바꾸기 전에 먼저 백업해 주세요.
+기존에 내려받은 파일이나 다른 사이트에서 플레이한 기록은 자동으로 옮겨지지 않습니다. 브라우저 데이터를 지우거나 기기를 바꾸기 전에 먼저 백업해 주세요. 달밤무림 단독 실행본에서 내려받은 저장 파일은 게임 첫 화면의 **불러오기 → 파일 가져오기**를 이용하세요.
 
 ## 공개 배포본
 
