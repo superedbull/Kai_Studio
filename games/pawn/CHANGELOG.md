@@ -2,6 +2,18 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V29　사흘 뒤의 약속　2026.12.30
+
+무한 경영에서 손님과의 거래를 마치면 영수증에서 부탁을 받을 수 있습니다. 물건을 거절하거나 흥정이 결렬돼도 괜찮습니다. 비밀을 지킬지 증인을 부를지 약속하세요.
+
+다음 날 도착한 봉투에서 선로를 잇거나 사진을 맞추거나 활자를 찍어 행선지를 찾습니다. 사흘 뒤 손님이 돌아오면 약속을 지키거나 제보료를 고를 수 있습니다. 물건을 갖고 있다면 원금을 받고 돌려줄 수도 있습니다. 결정한 날부터 사흘 뒤 답장을 확인하세요. 뒤늦게 돌아와도 편지로 이어집니다.
+
+단골 아홉 명의 답장 27편을 모을 수 있습니다. 제목의 **사흘 뒤의 약속 → 바로 체험**에서는 영업일을 건너뛰며 결말을 볼 수 있습니다. 체험은 장부에 기록되지 않습니다.
+
+### The Three-Day Promise
+
+Make a promise after a sale, refusal or failed negotiation. Piece together a letter the next morning. When the customer returns three days later, keep your word, return the original item or take a tip for breaking your promise. A reply arrives three days after your decision. Discover 27 letters from nine customers. The title-screen trial skips ahead without touching your save.
+
 ## V28　연무항의 내일　2026.12.30
 
 당신이 돌려준 물건 하나가 항구의 내일을 바꾼다. 세 구역이 선택에 따라 바뀌고 항구의 결말이 열립니다. 결말을 본 뒤에도 같은 가게에서 영업을 이어 가세요.
