@@ -33,8 +33,8 @@
 <td width="50%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/iksan/"><img src="art/iksan.jpg" alt="익산 거리를 걷는 가족"></a>
 <h3>한반도 72시간 · 익산</h3>
-<p>전쟁 생존 어드벤처 · v3.1</p>
-<p>새벽 4시 17분. 부재중 전화가 세 통입니다. 익산 지도를 따라 가족을 찾고, 사흘을 살아남은 뒤 ‘네 번째 아침’에서 일 년을 함께할 사람을 고르세요.</p>
+<p>전쟁 생존 어드벤처 · v3.2</p>
+<p>익산에서 가족을 찾고 사흘을 살아남으세요. ‘네 번째 아침’에서는 이웃과 가게를 열고 도시락을 배달합니다. 교문에서 기다리는 남매에게도 한 끼를 내어 줄 수 있을까요?</p>
 <a href="https://superedbull.github.io/Kai_Studio/games/iksan/"><strong>익산에서 시작하기</strong></a>
 </td>
 <td width="50%" valign="top">
