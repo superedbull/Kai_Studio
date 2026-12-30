@@ -2,6 +2,16 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V26　복원 공방　2026.12.30
+
+고장 난 물건 안에 누군가의 기억이 남았다. 물건을 분해하고 부품을 조합해 숨은 가치를 찾는 복원 공방을 열었습니다.
+
+진열장 물건을 고르고 잠금쇠 두 개를 순서대로 푸세요. 두 조각을 조합해 복원하면 수집가 판매나 전시를 노릴 수 있습니다. 제목 화면의 체험은 장부에 저장되지 않습니다. 실제 가게에서는 **무한 경영**에서 이용하세요.
+
+### Hidden Compartments
+
+There is a second story inside every piece. Open your stock, restore it with matching parts and discover a new buyer. Undo the clasps in sequence and combine two inlays to unlock a collector or exhibition sale. The practice mode is separate from the shop ledger. Gameplay is in Korean.
+
 ## V25　심야 검문　2026.12.30
 
 문밖의 손님은 형사일까, 거짓말쟁이일까? 사기꾼과 도둑, 경찰과 잠입 수사관이 매주 다른 순서로 찾아옵니다.
