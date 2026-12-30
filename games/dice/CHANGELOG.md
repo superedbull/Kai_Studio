@@ -1,5 +1,16 @@
 # KAI STUDIO · 주사위 대장장이
 
+## 직업 필살기 · v5.7
+
+[필살기 시연](https://dice-smith.nearbyclove128.chatgpt.site/#ultimates) · [영웅 수련](https://dice-smith.nearbyclove128.chatgpt.site/#drills) · [새벽 원정](https://dice-smith.nearbyclove128.chatgpt.site/)
+
+**지금 쓸까요, 한 턴 더 기다릴까요?** 새벽 원정에서 숙련도 Lv.3부터 전직하면 영웅 기술에 직업별 필살기가 더해집니다. 한 전투에 한 번, 기술을 누르고 주사위 한 쌍을 골라 전투를 실행하세요. 실행 전에는 선택을 취소할 수 있습니다.
+
+- 세라핀의 월식삼연은 관통을 3 올리고 2연쇄부터 6을 더합니다. 은월날개는 방어를 5 올리고 충돌하는 두 눈에 방어 또는 회복이 있으면 체력도 4 회복합니다.
+- 영웅 이름을 눌러 추가 효과가 발동하는지 확인하세요. 전투 후에는 기록에서 발동한 효과를 다시 볼 수 있습니다.
+- 직업마다 얼굴과 문장, 달려가는 자세와 무기 동작, 타격 효과가 달라집니다. 보스를 필살기로 끝내면 왕관이 갈라집니다. 빠른 전투와 움직임 줄이기 설정은 그대로 적용됩니다.
+- 첫 화면의 ‘필살기’에서 영웅 10명의 직업 20개를 전직 전에도 볼 수 있습니다. Lv.3·5·7·10을 바꿔 가며 두 직업을 비교하고 ‘마무리’를 누르면 마지막 일격부터 볼 수 있습니다. 시연은 원정 진행이나 보상을 바꾸지 않습니다.
+
 ## 영웅 수련 · v5.6
 
 [영웅 수련 열기](https://dice-smith.nearbyclove128.chatgpt.site/#drills) · [영웅 전직](https://dice-smith.nearbyclove128.chatgpt.site/#classes) · [새벽 원정](https://dice-smith.nearbyclove128.chatgpt.site/)
