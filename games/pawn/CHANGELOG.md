@@ -2,6 +2,21 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V11　값을 묻는 밤　2026.12.30
+
+**제목 화면 → 값을 묻는 밤 → 흥정 체험**으로 손목시계를 먼저 살펴보세요. 확대 그림에서 보이는 내용과 손님의 말을 대조하세요. 체험은 별도 자금 120만 원으로 시작하고 본편 장부에 남지 않습니다.
+
+- **특별 감정 3건**　손목시계, 카메라, 만년필을 각각 세 곳씩 검사할 수 있습니다. 손님의 대답을 듣고 다음 근거를 보여 주거나 원하는 금액을 제안하세요. 근거 없이 단정하면 평판과 손님의 인내심이 내려갑니다. 인내심을 모두 잃으면 손님이 떠납니다.
+- **본편 영업**　세 사건 모두 첫날부터 거래 화면의 ‘특별 감정’에서 각 의뢰를 한 번씩 진행할 수 있습니다. 매입한 물건은 지정된 가게에 즉시 판매합니다. 실제 잔액에서 매입가를 지불할 수 있어야 합니다. 거래 장부에서 매입가, 판매가, 순익과 손님의 반응을 다시 확인할 수 있습니다.
+- **기존 손님과 흥정**　거래 중 검사한 뒤 ‘근거 제시하기’를 누르세요. 도감, 분실 기록, 수사 메모를 관찰 결과와 대조합니다. 한 손님에게 한 번만 제시할 수 있고 맞으면 요구가와 최저 수락가가 내려갑니다. 틀리면 남은 제안 기회와 평판이 한 칸씩 줄어듭니다.
+- **기록 보존**　제10판까지의 본편 기록을 읽습니다. 새 진행은 `ym.files.v11`에 저장하고 기존 저장 키와 자정의 전당표 기록을 유지합니다. 기기나 오프라인 파일을 옮길 때에는 이전 판에서 저장 기록을 내보내 새 판에서 불러오세요.
+
+### V11　Name Your Price
+
+Inspect the watch, camera and fountain pen. Compare each seller’s story with three close-up views, present your evidence and make an offer. A purchase is immediately resold to a named buyer. The title-screen practice uses a separate balance. Campaign transactions and changes to reputation persist. Regular customers also accept one evidence-based argument per visit. Play is in Korean.
+
+[제10판 소스와 복구 기준](https://github.com/superedbull/Kai_Studio/tree/1d14491617c3ecce404df3b5106e40104ff3c939/games/pawn) · 복구 전에는 제11판 기록을 별도로 내보내세요. 이전 판은 제11판에서 추가된 거래 내역을 읽지 못합니다.
+
 ## V10　수취인 불명　2026.12.30
 
 **제목 화면 → 수취인 불명 → 배달 체험 시작**을 누르세요. 본편 장부를 바꾸지 않고 세 통을 모두 전할 수 있습니다. 본편에서는 세 사건 모두 첫날부터 마지막 선택 직전까지 원하는 때에 배달할 수 있습니다.

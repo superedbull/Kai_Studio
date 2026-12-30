@@ -21,11 +21,11 @@
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>
 <td width="33%" valign="top">
-<a href="https://superedbull.github.io/Kai_Studio/games/pawn/"><img src="games/pawn/media/parcel.webp" alt="연무항으로 돌아온 편지"></a>
+<a href="https://superedbull.github.io/Kai_Studio/games/pawn/"><img src="games/pawn/media/haggle.webp" alt="전당포 감정대 위의 손목시계"></a>
 <h3>수상한 전당포</h3>
-<p>미스터리 · 경영 시뮬레이션 · v10</p>
-<p>편지 세 통이 반송됐습니다. 소인과 옛 지도를 대조해 사라진 주소를 찾으세요. 누구에게 먼저 편지를 주느냐에 따라 다음 손님의 증언이 달라집니다.</p>
-<a href="games/pawn/CHANGELOG.md">수취인 불명과 이전 버전 안내</a><br>
+<p>미스터리 · 경영 시뮬레이션 · v11</p>
+<p>수리한 적 없다던 손목시계에 공구 자국이 남아 있습니다. 손님에게 무엇을 보여 주시겠어요? 시계와 카메라, 만년필을 감정하고 손님의 대답을 들은 뒤 매입가를 제안하세요.</p>
+<a href="games/pawn/CHANGELOG.md">값을 묻는 밤과 이전 버전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/pawn/"><strong>가게 문 열기</strong></a>
 </td>
 <td width="33%" valign="top">
@@ -41,7 +41,7 @@
 ## 처음이라면
 
 - **한 판으로 전투를 익히려면** 주사위 대장장이에서 조합표(B)를 열고 ‘지금 가능’을 누르세요. 충돌 비교(Q)로 공격 후 적과 내 체력이 얼마나 남는지 확인할 수 있습니다.
-- **편지를 배달해 보려면** 수상한 전당포 제목 화면에서 ‘수취인 불명’ → ‘배달 체험 시작’을 누르세요. 연무항의 옛 지도와 새 지도를 대조해 편지의 주인을 찾으세요. 본편 기록을 바꾸지 않고 여섯 가지 순서로 배달해 볼 수 있습니다.
+- **흥정을 연습하려면** 수상한 전당포 제목 화면에서 ‘값을 묻는 밤’의 ‘흥정 체험’을 누르세요. 본편의 저장 기록을 바꾸지 않고 물건에 남은 흔적을 짚어 가며 값을 흥정할 수 있습니다.
 - **추리 사건부터 풀고 싶다면** 수상한 전당포의 ‘자정의 전당표’에서 견습을 고르고 사건 번호 `199812`를 입력하세요.
 - **선택의 결과가 궁금하다면** 한반도 72시간의 ‘장면 체험’에서 ‘빨간 자전거 벨’을 고르세요. 버스 안의 짐을 옮기고 마지막 자리를 부탁해 보세요. 약속을 어긴 날로 바꿔 같은 부탁을 하면 상대의 대답이 달라집니다.
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101b1a">
-<title>수상한 전당포 · 수취인 불명 | KAI STUDIO</title>
+<title>수상한 전당포 · 값을 묻는 밤 | KAI STUDIO</title>
 <!--
 Yeonmu, a subset of Noto Serif CJK KR Bold
 © 2017-2024 Adobe (http://www.adobe.com/).
@@ -104,8 +104,8 @@ Copyright 2010-2012 Google Corporation
 
 -->
 <style>
-@font-face{font-family:Yeonmu;src:url("./media/yeonmu.woff?v=3eddcb3814c1") format("woff");font-weight:700;font-display:swap}
-:root{--parcel:url("./media/parcel.webp?v=fb46697091ca");--darkroom:url("./media/darkroom.webp?v=4a7211fb5d18");--knock:url("./media/knock.webp?v=6a5cf08ad9e8");--terminus:url("./media/terminus.webp?v=4b87f13dfb8c");--keeper:url("./media/keeper.webp?v=8493f5878e28");--entrance:url("./media/entrance.webp?v=858adc027a4d");--studio:url("./media/studio.webp?v=5a0c6b3313de");--midnight:url("./media/midnight.webp?v=8f30cc916ad8");--harbor:url("./media/harbor.webp?v=750f693f628b");--shop:url("./media/shop.webp?v=b4e7c3ab60a3");--people:url("./media/people.webp?v=1a21712dc84f");--angry:url("./media/angry.webp?v=dae227bffef0");--happy:url("./media/happy.webp?v=56e661f62dcd")}
+@font-face{font-family:Yeonmu;src:url("./media/yeonmu.woff?v=88f0ce5124a9") format("woff");font-weight:700;font-display:swap}
+:root{--haggle:url("./media/haggle.webp?v=fdf85d553e9e");--parcel:url("./media/parcel.webp?v=fb46697091ca");--darkroom:url("./media/darkroom.webp?v=4a7211fb5d18");--knock:url("./media/knock.webp?v=6a5cf08ad9e8");--terminus:url("./media/terminus.webp?v=4b87f13dfb8c");--keeper:url("./media/keeper.webp?v=8493f5878e28");--entrance:url("./media/entrance.webp?v=858adc027a4d");--studio:url("./media/studio.webp?v=5a0c6b3313de");--midnight:url("./media/midnight.webp?v=8f30cc916ad8");--harbor:url("./media/harbor.webp?v=750f693f628b");--shop:url("./media/shop.webp?v=b4e7c3ab60a3");--people:url("./media/people.webp?v=1a21712dc84f");--angry:url("./media/angry.webp?v=dae227bffef0");--happy:url("./media/happy.webp?v=56e661f62dcd")}
 :root{
  --gold:#f0c47e;--ink:#14201f;--line:#c9b17e43;--wheat:#eee4d4;--dust:#bfb9aa;--teal:#8ad0b3;
  --serif:Yeonmu,"Nanum Myeongjo",Batang,serif;--round:9px;--frame:min(1150px,94vw);
@@ -2173,6 +2173,126 @@ body:not([data-motion=low]) .pstNote strong{animation:pstSeal .35s ease-out both
  .pstSite .pstMark{width:36px;height:36px}
 }
 
+
+/* Brass workbench and paper ledger */
+.cover .knCollection{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cover .knCollection .pstPoster:not(.hagPoster){grid-column:auto;aspect-ratio:auto;min-height:54px;padding:7px;justify-content:center;box-shadow:inset 0 0 0 200px #081a1c59}
+.cover .knCollection .pstPoster:not(.hagPoster) :is(em,small){display:none}
+.cover .knCollection .pstPoster:not(.hagPoster) strong{font-size:1.02rem;margin:0}
+.cover .knCollection :is(.busPoster,.busPoster.knPoster,.drkPoster){min-height:54px}
+.cover .knCollection .drkPoster span br{display:none}
+.cover .knCollection .drkPoster span strong{white-space:normal}
+.cover .knCollection .hagPoster,.hgBanner{min-height:94px;background:linear-gradient(90deg,#061011bd,#10171922 75%),var(--haggle) 54% 55%/cover;color:#ffe6b4}
+.cover .knCollection .hagPoster em{display:flex}
+.hgDesk,.hgTabs,.hgIndex{display:grid;gap:7px;grid-template-columns:1.2fr 1fr}
+.hgDesk{margin-top:10px}
+.hgDesk button{padding:5px 2px;font-size:.84rem;min-height:44px}
+.hgDesk button+button{color:#ffda9f;background:linear-gradient(90deg,#0a1919eb,#131918b8),var(--haggle) 60% 60%/cover}
+.hgRecord{font-size:.84rem;color:#e3bd81;margin-top:6px;line-height:1.6}
+.dialog[data-page=haggle]{width:min(980px,100%);max-height:96dvh;background:#122625}
+.dialog[data-page=haggle] .modalBody{padding:0;color:#ebdfce;line-height:1.55}
+.dialog[data-page=haggle] .modalhead{background:#0b1919;z-index:7;padding:5px 20px}
+.dialog[data-page=haggle] .modalhead h2{font-size:1.1rem}
+:is(.hgPage,.hgSingle,.hgLedger){word-break:keep-all;overflow-wrap:anywhere}
+:is(.hgPage,.hgSingle,.hgLedger) button{min-height:44px;white-space:normal;font-size:.94rem;line-height:1.48}
+.hgTop,.hgBar,.hgPrices{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.hgTop,.hgBanner{padding:15px 24px;border-bottom:1px solid #bfa57b63}
+.hgTop{background:linear-gradient(90deg,#122626,#14242558 70%,#0c1919e8),var(--haggle) center 52%/cover}
+.hgTop button{color:#ffe4b7;background:#10211ee8}
+:is(.hgPage,.hgSingle,.hgLedger) h3{margin:3px 0;font:700 1.53rem/1.36 var(--serif);color:#ffe8c4;letter-spacing:-.045em}
+:is(.hgPage,.hgSingle,.hgLedger) small{display:block;font-size:.84rem;color:#cfcbbe;line-height:1.6}
+.hgTop small,.hgBanner small{color:#e3bd83}
+.hgSplit{display:grid;grid-template-columns:1.06fr 1fr;gap:22px;padding:20px 24px}
+.hgSplit>div{min-width:0}
+.hgArt{position:relative;border:1px solid #a89067a8;border-radius:6px;overflow:hidden;background:#081716}
+.hgArt svg,.hgIndex svg{display:block;width:100%;height:auto}
+.hgArt>span{position:absolute;left:0;bottom:0;padding:5px 10px;background:#081413d6;color:#e8c68c;font-size:.79rem;letter-spacing:.05em}
+.hgTabs{margin:10px 0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hgTabs button{padding:7px 2px;color:#dfd5be}
+.hgTabs .picked{background:#d5b780;color:#162524;border-color:#ebd1a2;font-weight:700}
+.hgFind{font-size:1rem;line-height:1.55;color:#fff1d9;margin:10px 0}
+.hgPoint,.hgArg{display:block;width:100%;padding:10px 15px;border:1px solid #e5c08593;background:#48382173;text-align:left;color:#ffedc5}
+.hgPoint:hover:not(:disabled){background:#5f4928ab}
+.hgPoint small{color:#f1c07c;font-weight:700;margin-bottom:3px}
+.hgMemo{font-size:.87rem;color:#c0cfc1;padding:10px 0;line-height:1.6}
+.hgMemo b{color:#afdbbf}
+.hgGuest>*+*,.hgSingle>*+*{margin-top:12px}
+.hgGuest .drkTalk small,.hgSingle .drkTalk small{display:inline}
+.hgPrices{padding:0 4px;line-height:1.5}
+.hgPrices>div+div{text-align:right}
+.hgPrices strong{font:700 1.5rem var(--serif);color:#ffd292}
+.hgPrices s{color:#bcb6a9;font-size:.9rem}
+.hgPrices>div+div strong{color:#c1e7cc}
+.hgPat{font-size:.86rem;padding:8px 2px;border-block:1px solid #bfa57b50}
+.hgPat i{display:inline-block;background:#3c514e;width:12px;height:9px;margin:0 2px 0 0;border-radius:2px}
+.hgPat i.on{background:#dfb36e}
+.hgSaid,.hgBid{background:#08191996;padding:14px;border-radius:5px}
+.hgRange{display:flex;align-items:center;gap:12px;margin:10px 0 14px}
+.hgRange button{min-width:44px;min-height:44px;padding:0;font-size:1.4rem}
+.hgRange input{flex:1 1 auto;min-width:0;accent-color:#e2be88;height:36px;margin:0}
+.hgBar .prime{flex:1}
+#hgGain{color:#e9d7b8}
+.hgGuest details summary{cursor:pointer;font-size:.91rem;padding:9px 0;color:#e5c992}
+.hgGuest details p{margin:0 0 10px;font-size:.92rem}
+.hgSlip{font:700 1rem/1.65 var(--serif);padding:18px 22px;background:linear-gradient(115deg,#f0e1c6,#e4ceab);color:#2e2d26;border-radius:3px;box-shadow:0 5px 14px #060b0c54}
+.hgSlip>b{display:inline-block;border:2px solid currentColor;padding:2px 13px;color:#8d3925;transform:rotate(-4deg);margin-bottom:10px}
+.hgSlip p+ p{border-block:1px dashed #7055329c;margin:7px 0;padding:7px 0}
+.hgSlip strong{font-size:1.3rem}
+.hgSlip small{color:#615338;margin-top:5px}
+.hgPad{padding:23px}
+.hgIndex{margin:18px 0;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hgIndex button{padding:0;display:block;text-align:left;overflow:hidden}
+.hgIndex span{padding:12px 15px;display:block;color:#cdc5b4;font-size:.9rem}
+.hgIndex b{display:block;color:#f7d49d;font:700 1.2rem/1.6 var(--serif)}
+.hgBanner{padding-block:32px}
+.hgBanner h3{font-size:1.95rem;margin:8px 0}
+@media(max-width:920px),(max-height:590px){
+ .cover .knCollection .hagPoster{min-height:92px;padding:9px 15px}
+ .cover .knCollection .hagPoster :is(small,em){font-size:.8rem}
+ .cover .knCollection .pstPoster:not(.hagPoster) strong,.cover .knCollection .drkPoster span strong,.cover .knCollection .busPoster.knPoster strong,.cover .knCollection .busPoster:not(.knPoster) strong{font-size:.88rem}
+ .cover .knCollection :is(.busPoster,.busPoster.knPoster,.drkPoster,.pstPoster:not(.hagPoster)){min-height:46px}
+ .hgSplit{gap:14px;padding:15px}
+}
+@media(max-width:720px){
+ .hgSplit{grid-template-columns:minmax(0,1fr);padding:11px 13px}
+ .dialog[data-page=haggle] .modalhead{padding:3px 12px}
+ .hgTop,.hgPad{padding:10px 13px}
+ .hgTop h3,.hgSingle h3{font-size:1.24rem}
+ .hgTop button,.hgPage .hgTabs button{font-size:.85rem;padding:5px}
+ .hgObject .hgMemo{padding-bottom:0}
+ .hgIndex{grid-template-columns:1fr;gap:10px}
+ .hgIndex button{display:grid;grid-template-columns:42% auto;align-items:center;background:#0a1817}
+ .hgIndex span{padding:8px 6px 8px 10px;font-size:.8rem}
+ .hgIndex b{font-size:1rem}
+ .hgPat{font-size:.8rem}
+ .hgBanner{padding:20px 15px}
+ .hgGuest .drkTalk{position:relative}
+ .hgArt svg{max-height:235px}
+ .hgGuest>*+*{margin-top:10px}
+ .hgBid{padding:10px}
+ .hgPoint,.hgSaid{padding:9px 12px}
+ .hgArt>span{font-size:.72rem;padding:2px 6px}
+ .hgDesk button{font-size:.79rem}
+}
+@media(max-width:360px){
+ .hgSplit,.hgPad{padding:10px}
+ .hgTop{padding:9px}
+ .hgTop :is(small,button),.hgPage .hgTabs button{font-size:.78rem}
+ .hgTop h3{font-size:1.08rem}
+ .hgPrices strong{font-size:1.15rem}
+ .hgPrices s{font-size:.8rem}
+ .hgRange{gap:6px}
+ .hgIndex b{font-size:.88rem}
+ .hgGuest .drkTalk{display:block}
+ .hgGuest .drkTalk .por{float:left;margin:0 10px 4px 0}
+ .hgGuest .drkTalk::after{content:'';display:block;clear:both}
+}
+
+@media(max-width:720px){
+ .hgStart .hgGuest{display:contents}
+ .hgStart .hgGuest .drkTalk{order:-1}
+ .hgStart .hgGuest>*+*{margin:0}
+}
 
 </style></head>
 <body>
@@ -4407,7 +4527,11 @@ function greet(){g.checked=[];g.talk=-1;g.bond=false;g.cert=-1;g.validCert=false
 function rep(n){g.rep=lo(g.rep+n,0,10)}
 function budget(){return Number(g.corrected?.[today()]===2)+(g.mode===2?4:5)+(g.ups.includes(0)?2:0)+g.gift+(g.calls[today()]?.focus||0)+(g.broadcasts?.[today()-1]?.focus||0)}
 function tries(){return who(cur())[4]+Number(g.ups.includes(1))+Number(g.bond)+Number(trusted(cur().who))+Number(!!g.keeps?.[g.index])+Number(g.courtesy?.[g.index]===1)}
-function floorPrice(t){return Math.min(g.counter,Math.max(1,R(t.ask*(who(t)[3]+(g.bond?-.105:g.talk>=0?.045:0)-g.rep*.009-(g.courtesy?.[g.index]===0?.06:0)-(g.keeps?.[g.index]?(g.keeps[g.index].match?.10:.04):0)-(!t.case&&!t.real&&g.checked.includes(t.target)?.34:0)))))}
+function floorPrice(t){
+ const floor=R(t.ask*(who(t)[3]+(g.bond?-.105:g.talk>=0?.045:0)-g.rep*.009-(g.courtesy?.[g.index]===0?.06:0)-(g.keeps?.[g.index]?(g.keeps[g.index].match?.10:.04):0)-(!t.case&&!t.real&&g.checked.includes(t.target)?.34:0)));
+ const cut=g.haggles?.[g.index]?.cut||0;
+ return Math.min(g.counter,Math.max(1,floor-cut))
+}
 function loanAmount(){return Math.ceil(cur().ask*.60)}
 function fee(a){return Math.max(3,R(a*.22))}
 function price(i){
@@ -4495,6 +4619,7 @@ function eligible(){return g.proof.length>=3&&g.clues.length>=4}
 function move(k,v=0){
  const t=cur(),i=g.index,s=g.stage;
  if(!Number.isInteger(v)||g.stage==='end')return false;
+ if(k.startsWith('hag'))return hagMove(k,v);
  if(k.startsWith('pst'))return postMove(k,v);
  if(k.startsWith('drk'))return darkMove(k,v);
  if(k.startsWith('kn'))return knockMove(k,v);
@@ -4568,12 +4693,12 @@ function record(k,v=0){
  }else g.log.push([k,v]);
  return true
 }
-function pack(){return {version:10,episode:g.episode,mode:g.mode,classic:g.classic,seed:g.seed,bid:g.stage==='desk'?g.bid:null,log:g.log.map(pair=>pair.slice())}}
+function pack(){return {version:11,episode:g.episode,mode:g.mode,classic:g.classic,seed:g.seed,bid:g.stage==='desk'?g.bid:null,log:g.log.map(pair=>pair.slice())}}
 function replay(b){
  const old=g;
  try{
   const {version,episode,mode,classic,seed,log,bid}=b;
-  if(!Number.isInteger(version)||version<1||version>10||
+  if(!Number.isInteger(version)||version<1||version>11||
      !Number.isInteger(seed)||seed<100000||seed>999999||
      !Array.isArray(log)||log.length>2000)throw Error();
   if(version>=2&&(![0,1,2].includes(mode)||typeof classic!=='boolean'))throw Error();
@@ -4583,7 +4708,8 @@ function replay(b){
    if(!Array.isArray(pair)||pair.length!==2||typeof pair[0]!=='string'||!Number.isInteger(pair[1]))throw Error();
    const [cmd,value]=pair;
    // A valid action in the current game can still be foreign to an older log.
-   if((version<10&&cmd.startsWith('pst'))||
+   if((version<11&&cmd.startsWith('hag'))||
+      (version<10&&cmd.startsWith('pst'))||
       (version<9&&cmd.startsWith('drk'))||
       (version<8&&cmd.startsWith('kn'))||
       (version<7&&cmd.startsWith('bus'))||
@@ -5615,10 +5741,18 @@ const STUDIES=[
  ['별이의 편지','Lake','https://store.steampowered.com/app/1118240/','주소에 도착한 다음에는 봉투에 남은 호칭으로 사람을 찾는다. 잘못 짚은 이름은 장부에 남지 않는다.'],
  ['배달 순서','Lake','https://store.steampowered.com/app/1118240/','먼저 만난 사람의 말이 다음 증언을 바꾼다. 같은 세 통에서도 여섯 가지 동선과 다른 기억이 나온다.'],
  ['다시 만날 곳','Carto','https://store.steampowered.com/app/1172450/','첫 배달 때 약속한 지물을 기억하면 세 사람이 만날 장소를 찾을 수 있다. 앞선 대화도 다시 확인할 수 있다.'],
- ['녹음기의 뒷면','Lake','https://store.steampowered.com/app/1118240/','마지막 인사를 누구와 함께 들을지는 플레이어가 정한다. 본편의 영업 결말과 이웃들의 후일담을 따로 기록한다.']
+ ['녹음기의 뒷면','Lake','https://store.steampowered.com/app/1118240/','마지막 인사를 누구와 함께 들을지는 플레이어가 정한다. 본편의 영업 결말과 이웃들의 후일담을 따로 기록한다.'],
+ ['고쳐 쓴 시계','Papers, Please','https://store.steampowered.com/app/239030/','시계 몸체와 태엽의 연도를 나란히 보여 준다. 두 숫자만으로 수리 이력을 따져 볼 수 있다.'],
+ ['증거의 범위','Papers, Please','https://store.steampowered.com/app/239030/','일련번호가 일치하는 물건도 부품을 바꿀 수 있다. 번호를 맞춰 보는 일과 수리 확인을 구분했다.'],
+ ['빛이 새는 곳','Papers, Please','https://store.steampowered.com/app/239030/','수리 전표에 적힌 범위와 셔터막에 실제로 난 구멍이 서로 다른 근거가 된다.'],
+ ['손에 묻은 잉크','Papers, Please','https://store.steampowered.com/app/239030/','펜촉의 재질, 몸통의 균열, 뚜껑의 각인이 가격에 미치는 영향을 분리했다.'],
+ ['첫마디의 무게','Dealer’s Life 2','https://store.steampowered.com/app/1343670/','근거 없는 단정에는 인내심과 평판이 줄어든다. 손님이 화난 이유를 직접 말한다.'],
+ ['손님의 한계','Dealer’s Life 2','https://store.steampowered.com/app/1343670/','손님마다 제안을 받아 주는 횟수가 다르다. 지나치게 낮게 부르면 두 번의 기회를 잃는다.'],
+ ['거래 직전','Dealer’s Life 2','https://store.steampowered.com/app/1343670/','가격을 1만 원씩 바꿔 가며 손익을 비교할 수 있다. 다음 가게에 넘기는 금액은 거래 전에 공개한다.'],
+ ['가게의 하루','Dealer’s Life 2','https://store.steampowered.com/app/1343670/','본편에서는 이미 조사한 흔적을 골라 근거를 제시한다. 손님이 수긍하면 요구가와 수락 하한이 함께 내려간다.']
 ];
 function studies(){
- return '<p class="infoBox">제10판　·　수취인 불명<br>게임은 인터넷 연결 없이 실행된다. 참고 글은 인터넷이 필요하며 Windows 패키지에서는 외부 페이지가 열리지 않는다.</p>'+STUDIES.map(([n,title,url,desc],i)=>sect(String(i+2).padStart(2,'0')+'　'+n,`<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a><p>${desc}</p>`)).join('')+'<hr>'
+ return '<p class="infoBox">제11판　·　값을 묻는 밤<br>게임은 인터넷 연결 없이 실행된다. 참고 글은 인터넷이 필요하며 Windows 패키지에서는 외부 페이지가 열리지 않는다.</p>'+STUDIES.map(([n,title,url,desc],i)=>sect(String(i+2).padStart(2,'0')+'　'+n,`<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a><p>${desc}</p>`)).join('')+'<hr>'
 }
 
 
@@ -5762,7 +5896,7 @@ function threshold(){
 
 ;
 // One independent running game per case. Older snapshots are left untouched.
-const SERIES='ym.files.v10';
+const SERIES='ym.files.v11';
 let selected=2,slots=[null,null,null],albums=[{},{},{}];
 function activeSlot(){return g?.episode??selected}
 function allCases(){return [...CASES,...HARBOR.cases,...RADIO.cases]}
@@ -5787,7 +5921,7 @@ function loadFiles(){
  // Skip broken containers without overwriting them. A valid newer set of
  // slots wins as a unit, even if one of the older campaigns was erased.
  let data;
- for(const key of [SERIES,'ym.files.v9','ym.files.v8','ym.files.v7','ym.files.v6','ym.files.v5','ym.files.v4','ym.files.v3']){
+ for(const key of [SERIES,'ym.files.v10','ym.files.v9','ym.files.v8','ym.files.v7','ym.files.v6','ym.files.v5','ym.files.v4','ym.files.v3']){
   const d=read(key,null);
   if(!d||!Array.isArray(d.slots)||![2,3].includes(d.slots.length))continue;
   if(!Number.isInteger(d.selected)||d.selected<0||d.selected>=d.slots.length)continue;
@@ -5854,7 +5988,7 @@ function restoreFiles(x){
   if(v5){
    if(![0,1,2].includes(active)||!data.third||!data.other||!(active===2?data.third.b:data.b))throw Error();
    const version=(active===2?data.third:data).b.version;
-   if(![5,6,7,8,9,10].includes(version))throw Error();
+   if(![5,6,7,8,9,10,11].includes(version))throw Error();
    for(const row of [data,data.other,data.third]){
     if(row.b!==null&&row.b?.version!==version)throw Error();
     if(version>=7){
@@ -6568,7 +6702,7 @@ function nightRefocus(k,v){
 }
 function nightShareText(){
  const p=nightPuzzle,r=midnightState.run;
- const desc='수상한 전당포 제10판 · 자정의 전당표\n'+p.title+' / '+Midnight.levels[p.level]+' / '+p.seed;
+ const desc='수상한 전당포 제11판 · 자정의 전당표\n'+p.title+' / '+Midnight.levels[p.level]+' / '+p.seed;
  const score=r.phase==='solved'?'\n내 기록 '+Midnight.points(p,r.hints,r.retries)+'점　·　추가 기록 '+r.hints+'건　·　오답 '+r.retries+'회':'';
  return '<p>난도와 번호만으로 같은 사건을 열 수 있어요. 아래 내용에는 정답과 보관 중인 장부가 들어 있지 않습니다.</p><textarea id="backup" readonly rows="4">'+desc+score+'\n외전에서 난도를 고르고 여섯 자리를 입력하세요.</textarea>'+btn('copy','사건 번호와 안내 복사','','prime wide')
 }
@@ -6707,6 +6841,7 @@ function airAction(k,v){
 // The user can leave or skip at any frame without making a choice.
 let storyMode=true,filmAuto=true,film=null,filmTimer=0,typeTimer=0,filmWithItem=false;
 function guestLine(t){
+ if(g.haggles?.[g.index]?.reply===g.mood&&g.mood)return g.mood;
  const h=handoffAt();
  if(g.mood==='그 마음은 잘 받았습니다. 한 번 더 이야기해 보죠.'||g.mood==='고마워요. 조금 더 얘기해 볼까요?')return h?giftReply(h.kind,t.who,h.reason):g.mood;
  if(g.mood&&g.talk>=0&&g.mood===(g.bond?TALK[g.talk][2]:['급하다고 헐값에 넘길 생각은 없어요.','사람을 숫자로만 보시는군요.','사연을 팔러 온 건 아닌데요.'][g.talk]))return talkReply(t,g.talk,g.bond);
@@ -8667,7 +8802,7 @@ let knockDesk=null;
 const knName=n=>PEOPLE[BUS_STORIES[n].guests[BUS_STORIES[n].owner].id][0];
 const knNext=(rows,q,day)=>KNOCKS.findIndex((a,n)=>knReady(rows[n],day)&&q?.[n]?.done==null);
 function knockPoster(){
- return `<aside class="knCollection">${postPoster()}${darkPoster()}${btn('show','<span><small>재방문 사건</small><strong>두 번째 노크</strong></span>'+ico('arrow',21),'knGuide','busPoster knPoster')}${busPoster()}</aside>`
+ return `<aside class="knCollection">${hagPoster()}${postPoster()}${darkPoster()}${btn('show','<span><small>재방문 사건</small><strong>두 번째 노크</strong></span>'+ico('arrow',21),'knGuide','busPoster knPoster')}${busPoster()}</aside>`
 }
 function knockGuide(){
  const n=g?knNext(g.bus||[],g.knocks,today()):-1,box=knCount(g?.knocks)===3;
@@ -9728,6 +9863,405 @@ function postPage(){
 }
 
 ;
+// All price fields are integer 만원. Each collector pays immediately on handover.
+// The same state transition runs the isolated title exercise and saved commissions.
+const HAG_LOTS=[
+ {name:'은하 손목시계',tag:'1988　/　W-218',id:6,ask:80,rate:62,low:72,pat:3,buyer:'태엽길 수리점',claim:'한 번도 수리한 적 없는 시계예요. 80만 원은 받아야죠.',
+  hint:'순정품은 몸체와 태엽 장치의 제작 연도가 같습니다. 보증서 번호는 몸체에만 찍힙니다.',
+  views:[
+   ['뒷판 나사','나사 홈에서 바깥으로 공구가 미끄러진 자국이 두 줄 있다.','이 흠집을 보세요. 시계가 가짜군요.','나사 몇 번 건드린 게 가짜란 증거예요? 아버지가 물려주신 시계라고요.',0],
+   ['태엽 장치','몸체 각인은 1988년, 안쪽 태엽 장치는 1996년산이다.','두 각인이 8년 차이예요. 태엽을 바꾸셨죠?','…맞아요. 물에 빠뜨린 뒤에 속을 한 번 갈았어요. 55만 원이면 될까요?',55,50],
+   ['보증서','보증서와 몸체는 모두 W-218이다. 내부 부품 번호는 적혀 있지 않다.','몸체 번호는 맞네요. 속도 그대로인가요?','몸체는 제 겁니다. 속까지는 장담 못 해요. 4만 원쯤은 빼드릴게요.',76,68]
+  ],thanks:'아버지 이름이 새겨진 뒷판은 그대로 두겠다고 약속해 줘요.',leave:'됐어요. 아버지 시계는 제가 차는 게 낫겠네요.'},
+ {name:'해무 35 카메라',tag:'35 MM　/　F2.8',id:0,ask:65,rate:49,low:57,pat:2,buyer:'부두 사진상회',claim:'지난주에 전부 손봤어요. 빛이 샐 리가 없죠. 65만 원에 가져가세요.',
+  hint:'빛을 막는 건 필름 앞의 셔터막입니다. 수리 전표에 적힌 작업 범위도 살펴보세요.',
+  views:[
+   ['렌즈','렌즈가 맑다. 비스듬히 비춘 불빛에도 흠집이 없다.','렌즈가 너무 깨끗한데요. 싸구려로 바꿨죠?','닦아 왔더니 가짜라니요. 그런 식이면 거래 못 해요.',0],
+   ['셔터막','필름을 빼고 빛을 비추자 닫힌 셔터막 한쪽에서 바늘구멍만 한 빛이 샌다.','셔터막이 뚫렸어요. 교체 비용을 빼주세요.','이런, 밤바다 사진에 찍힌 흰 점이 저거였군요. 43만 원에 드릴게요.',43,40],
+   ['수리 전표','일주일 전 전표에는 렌즈 청소 한 줄뿐이다. 셔터막 검사는 없다.','전표에는 렌즈만 있어요. 본체 보증은 어렵겠네요.','맞아요. 렌즈만 맡겼는데 제가 말을 잘못했네요. 59만 원은 어때요?',59,52]
+  ],thanks:'셔터막을 갈고 나면 밤바다를 한 장 찍어 주세요. 이번엔 별만 나오겠죠.',leave:'그만하죠. 사진관 문 열 시간이에요.'},
+ {name:'흑단 만년필',tag:'14 K　/　J.H.',id:4,ask:42,rate:32,low:37,pat:3,buyer:'중앙로 문구점',claim:'원고를 몇 장씩 써도 손에 잉크가 안 묻어요. 42만 원이면 이번 달 방세가 돼요.',
+  hint:'펜촉의 금 함량과 잉크가 새는 문제를 따로 보세요. 이름을 새긴 뚜껑은 되팔기 어렵습니다.',
+  views:[
+   ['펜촉','펜촉에 정품 표본과 같은 14K 각인이 선명하다.','14K라니 순금도 아닌 모조품이네요.','처음부터 14금 펜촉이었어요. 저한테 가짜를 팔았다고 하시는 거예요?',0],
+   ['몸통','나사산 아래의 실금 끝에 푸른 잉크가 다시 맺힌다.','몸통에 금이 가서 잉크가 새요. 수리비를 빼죠.','소매를 물들인 게 이거였네요. 몸통을 바꿔야 하면 28만 원에 드릴게요.',28,25],
+   ['뚜껑','금도금한 뚜껑에 이니셜 J.H.가 깊이 새겨졌다.','이름이 새겨져 있어 다음 주인을 찾기 어렵겠어요.','제 이름을 지우는 값은 빼야겠죠. 36만 원에 드릴게요.',36,31]
+  ],thanks:'첫 원고료 받으면 다시 사러 올게요. 그때까지 제 이름이 남아 있을까요?',leave:'이럴 줄 알았으면 학교 앞에서 팔 걸 그랬어요.'}
+];
+function hagFresh(i){
+ const t=HAG_LOTS[i];
+ return {seen:[],points:[],counter:t.ask,low:t.low,left:t.pat,line:t.claim,mood:'',offers:[],outcome:'',profit:0,change:0}
+}
+function hagStep(w,i,k,v,day){
+ if(!Number.isInteger(i)||!HAG_LOTS[i]||!Number.isInteger(v))return false;
+ const t=HAG_LOTS[i],s=w.lots?.[i]||hagFresh(i);
+ if(s.outcome)return false;
+ if(k==='hagInspect'){
+  if(!t.views[v]||s.seen.includes(v))return false;
+  s.seen.push(v)
+ }else if(k==='hagPoint'){
+  if(!s.seen.includes(v)||s.points.includes(v))return false;
+  const [,,,line,price,low]=t.views[v];
+  if(price&&price>=s.counter)return false;
+  s.points.push(v);s.line=line;
+  if(price){
+   s.counter=price;s.low=low;s.mood='pleased'
+  }else{s.mood='upset';s.left--;s.change=lo(w.rep-1,0,10)-w.rep;w.rep+=s.change}
+ }else if(k==='hagOffer'){
+  if(v<1||v>s.counter||v>w.cash||!s.seen.length)return false;
+  s.offers.push(v);
+  if(v>=s.low){
+   s.outcome='deal';s.paid=v;s.profit=t.rate-v;w.cash+=s.profit;s.line=t.thanks;s.mood='pleased'
+  }else{
+   const push=v*2<s.low;
+   s.left=Math.max(0,s.left-(push?2:1));
+   s.counter=Math.max(s.low,Math.floor((s.counter+s.low)/2));
+   s.mood=push?'upset':'';s.line=(push?'지나치게 낮아요. ':'조금만 더 주세요. ')+M(s.counter)+'까지 맞춰 드리죠.'
+  }
+ }else if(k==='hagPass'&&v===0){
+  s.outcome='pass';s.line='이번엔 거래하지 않기로 했다. 손님이 물건을 조심스레 챙겼다.';s.mood=''
+ }else return false;
+ if(!s.left){s.outcome='walk';s.mood='upset';s.line=t.leave}
+ if(s.outcome)s.day=day;
+ (w.lots??={})[i]=s;
+ return true
+}
+// For a regular desk item, the player chooses an inspected tool and an
+// interpretation. A correct observation must actually support that claim.
+function hagReason(t,tool){
+ if(tool===t.target)return t.case?0:t.real?1:2;
+ if(!t.case&&tool===t.riskTool&&t.lost)return 3;
+ return -1
+}
+const HAG_ARGUMENTS=['수사 메모와 연결되는 흔적입니다. 조사에 협조해 주세요.','도감의 진품 특징과 맞아요. 바로 매입한다면 얼마까지 될까요?','도감과 다른 모조품입니다. 정품 가격은 어렵습니다.','분실 신고 번호가 같아요. 반환 비용을 감안해 주세요.'];
+function hagMove(k,v){
+ if(g.stage!=='desk'||!Number.isInteger(v)||v<0)return false;
+ if(k==='hagAsk'){
+  if(g.haggles?.[g.index])return false;
+  const t=cur(),tool=Math.floor(v/4),arg=v%4;
+  if(!g.checked.includes(tool)||(t.case?arg!==0:arg===0))return false;
+  const ok=arg===hagReason(t,tool),cut=ok?Math.min(g.counter-1,Math.max(1,R(t.ask*[.12,.07,.18,.15][arg]))):0;
+  const r={tool,arg,cut,ok,from:g.counter,change:g.rep};
+  (g.haggles??={})[g.index]=r;
+  if(ok){
+   g.counter-=cut;g.bid=Math.min(g.counter,g.bid);
+   g.mood=['그날 일이라면 저도 돕고 싶어요.','제대로 알아봐 주시네요.','여기 모양이 달랐군요. 인정할게요.','주인에게 돌아가도록 부탁해요.'][arg]+' '+M(g.counter)+'까지 내릴게요.'
+  }else{
+   rep(-1);g.round++;g.mood='그 흔적만으로 어떻게 그렇게 단정하세요?'
+  }
+  r.change=g.rep-r.change;r.reply=g.mood;r.to=g.counter;
+  if(g.round>=tries())finishDeal('walk');
+  return true
+ }
+ const i=Math.floor(v/100);
+ return hagStep(g,i,k,v%100,today())
+}
+
+;
+// Close-up plates for the three commissions. Kept inline for clean scaling off-line.
+let hagPlateNumber=0;
+function hagArt(i,view=-1){
+ const label=[
+  ['가죽줄을 단 은빛 손목시계','뒷판 나사 홈 밖으로 공구가 미끄러진 자국 두 줄이 보인다.','시계 몸체에 1988, 기계 장치에 1996이 찍혀 있다.','보증서와 시계 뒷면의 번호가 W-218로 같다.'],
+  ['검은 가죽을 두른 은색 필름 카메라','렌즈 표면은 맑고 흠이 없다.','셔터막 한쪽에 작은 구멍이 있어 빛이 샌다.','정비 전표에 렌즈만 손봤다는 메모가 있다.'],
+  ['금색 장식이 있는 검은 만년필','펜촉 중앙에 14K 각인이 선명하다.','몸통의 가느다란 금을 따라 푸른 잉크가 배어 나온다.','금도금 뚜껑에 J.H.가 새겨져 있다.']
+ ][i]?.[view+1];
+ if(!label)return '';
+ const key='ym-hag-'+(++hagPlateNumber)+'-';
+ const repeat=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join('');
+ const props=(fill,stroke='none',weight=1,alpha=1)=>` fill="${fill}" stroke="${stroke}" stroke-width="${weight}" opacity="${alpha}"`;
+ const disc=(x,y,r,...a)=>`<circle cx="${x}" cy="${y}" r="${r}"${props(...a)}/>`;
+ const box=(x,y,w,h,r,...a)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"${props(...a)}/>`;
+ const shape=(d,...a)=>`<path d="${d}"${props(...a)}/>`;
+ const line=(d,...a)=>shape(d,'none',...a);
+ const at=(x,y,s,angle=0,k=1)=>`<g transform="translate(${x} ${y}) rotate(${angle}) scale(${k})">${s}</g>`;
+ const turn=(a,s)=>a?`<g transform="rotate(${a})">${s}</g>`:s;
+ const type=(x,y,str,sz,c,face='Georgia,serif',tracking=1)=>`<text x="${x}" y="${y}" fill="${c}" text-anchor="middle" font-size="${sz}" font-family="${face}" font-weight="bold" letter-spacing="${tracking}">${str}</text>`;
+ const mono='Courier New,monospace';
+ const steel='#efeee1 #737b76 #414643 #bbb9aa #fff9df #9da9a0 #565b5a #222826 #9aa39a';
+ const gold='#ffeac1 #a26225 #fac873 #fff8c9 #dfa249 #994f17 #5e310f #ba813e #fbd992';
+ const lacquer='#585a50 #1c2724 #46534f #101b1b #0c1717 #02090b #020809 #1c3231 #080e11';
+ const pale='#fff3ce',black='#091317',ink='#2d251e',copper='#ee7041',ivory='#e8d5a6';
+ const url=id=>'url(#'+key+id+')';
+ let defs='';
+ function paint(id,colors,dir='x2="0" y2="1"',radial=false){
+  const kind=radial?'radialGradient':'linearGradient';
+  defs+=`<${kind} id="${key}${id}" ${dir}>`+colors.split(' ').map((c,j,a)=>`<stop offset="${j/(a.length-1)}" stop-color="${c}"/>`).join('')+`</${kind}>`;
+  return url(id)
+ }
+ const diag='x2=".8" y2=".6"',side='x2="1" y2="0"';
+ const metal=paint('silver',steel,diag),rim=paint('rim',steel),brass=paint('gold',gold),gilt=paint('gilt',gold,side);
+ const ebony=paint('black',lacquer),paper=paint('paper','#f7ebbd #e1c591 #bf965a',diag);
+ const felt=paint('felt','#505748 #283d36 #162a27 #0a1414','cx=".36" cy=".34" r=".73"',true);
+ const vignette=paint('shade','#00110e00 #02090900 #03070485','r=".68"',true);
+ const pool=paint('pool','#000908e0 #000908c0 #00090800','r=".5"',true);
+ const glow=paint('halo','#ffffcc #ffe89355 #ffd17700','r=".5"',true);
+ const shadow=(x,y,w,h,a=0)=>at(x,y,box(-w,-h,w*2,h*2,0,pool),a);
+ const glint=(x,y,k=1)=>at(x,y,disc(0,0,22,glow)+shape('M0-16L1-1 21 0 1 1 0 16 -1 1 -21 0 -1-1Z','#fffcd9'),12,k);
+ const focus=(x,y,w,h)=>at(x-w/2,y-h/2,repeat(2,j=>at(w*j,h*j,line(`M0 13V0H13M${w-13} 0h13v13`,black,6,.38)+line(`M0 13V0H13M${w-13} 0h13v13`,'#ffd98a',2.7),180*j)));
+ const screw=(x,y,a=30,k=1)=>at(x,y,disc(0,1,12,'#131916','#f1e6be',.8)+disc(0,-1,10,metal,'#131916',1.5)+box(-10,-2.8,20,3.6,.8,'#151f21')+line('M-9 1H9','#fff6d9',.8),a,k);
+ const wheel=(x,y,k=1)=>at(x,y,disc(1,3,28,black)+disc(0,0,27,brass,ink)+disc(0,0,21,black,'#7d4b23',2)+repeat(6,j=>turn(j*60,box(-2.5,-23,5,23,1,'#bf813c',pale,.4)))+repeat(32,j=>turn(j*11.25,line('M0-26V-29','#e1b569',3)))+disc(0,0,10,brass,ink)+disc(0,0,5,'#923934',ink)+disc(-1.5,-1.5,1.8,pale),0,k);
+ const loupe=(x,y,a,k)=>at(x,y,shadow(12,22,94,88)+box(-14,62,28,130,9,ebony,black,2)+box(-17,66,34,19,4,brass,black)+disc(0,6,68,black,'#b68948',2)+disc(0,0,66,gilt,ink,2)+disc(0,0,59,black,'#e5ca89',2)+disc(0,0,55,'#386467','#6d8071',2)+disc(6,6,47,'#142a2b')+shape('M-44-17Q-19-58 23-40L-4-9Q-24-12-39 8Z','#e0f1ce','none',1,.32)+line('M-46-18Q-32-46-9-47M48 11Q44 29 26 41',pale,2,.74)+glint(-43,-49),a,k);
+ // Canvas and workshop fittings sit outside the object, never on the source of evidence.
+ defs+=`<pattern id="${key}grain" patternUnits="userSpaceOnUse" width="37" height="33">`+repeat(34,j=>line(`M${(j*43)%37} ${(j*j*97)%33}l-1 1`,j%2?pale:black,1,.08))+'</pattern>';
+ const mat=box(0,0,600,330,0,felt)+box(0,0,600,330,0,url('grain'));
+ const rule=at(12,-30,box(0,0,46,440,4,gilt,ink,2)+repeat(80,j=>line(`M46 ${5*j}h-${j%10===0?30:j%5===0?18:10}`,ink,j%5===0?1.8:1)), -8);
+ const tools=rule+loupe(529,69,-32,.86)+wheel(142,38,.8)+screw(142,91,18,.68)+screw(98,47,65,.58);
+ const bench=mat+(view===-1?tools:'');
+ const etch=(x,y,str,sz)=>type(x,y+1.6,str,sz,pale,mono)+type(x,y,str,sz,'#29231e',mono);
+ const rings=(r,c=metal)=>disc(0,5,r+3,black)+disc(0,0,r,c,black,2)+disc(0,0,r-4,'none',pale,1,.5)+disc(0,0,r-13,'#101918',black,2)+disc(0,0,r-18,rim,pale,1);
+ let art='';
+ if(i===0){
+  const strap=paint('hide','#1c0f0b #6d4229 #40241a #2c1410 #603520 #1b0c08',side);
+  const face=paint('dial','#436361 #183032 #061316','cx=".34" cy=".3" r=".7"',true);
+  const lugs=repeat(2,j=>turn(180*j,box(-62,27,124,119,7,metal,black,2)+box(-50,106,100,226,5,strap,ink,3)+repeat(17,n=>line(`M-42 ${121+13*n}v7M42 ${121+13*n}v7`,ivory,1.4,.7))+line('M-48 128H48M-48 131H48','#b08454',1,.5)));
+  const crown=box(108,-12,28,24,5,rim,black,2)+repeat(8,n=>line(`M117 ${n*3-10}h17`,black,1,.67));
+  const outer=shadow(9,14,160,162)+lugs+crown+rings(119);
+  const dial=disc(0,0,99,face,'#a67a40',2)+disc(0,0,80,'none','#b0976b',.9)+repeat(60,n=>turn(6*n,n%5===0?box(-2.7,-94,5.4,18,1,gilt,ivory,.5):line('M0-94v5',ivory,1.3)))+
+   shape('M-11-55L0-66 11-55 0-58Z',ivory)+type(0,-41,'EUNHA',10,ivory)+type(0,56,'17 JEWELS',8,'#ccb88a')+
+   box(49,-10,24,20,1,ivory,brass,1.5)+type(61,5,'18',15,black,mono,0)+
+   turn(-56,shape('M0-61L6-2 0 11 -6-2Z',gilt,pale,1.1))+turn(68,shape('M0-86L4 0 0 16 -4 0Z',gilt,pale,1))+
+   turn(162,line('M0 28V-89',copper,2)+disc(0,29,3,copper))+disc(0,0,6,brass,ink)+disc(0,0,2,black)+
+   shape('M-92-34A98 98 0 0 1 32-92L-70 68A97 97 0 0 1-92-34','#fff5d3','none',1,.08)+line('M-98-14A99 99 0 0 1-45-88',pale,1.8,.6);
+  const rear=disc(0,0,100,rim,ink,2)+disc(0,0,84,metal,ink,1.5)+disc(0,0,78,'none',pale,1.3,.75)+
+   repeat(4,j=>turn(j*90,screw(0,-92,35*j,.56)))+shape('M-19-41L0-57 19-41 0-47Z',ink)+type(0,-23,'EUNHA',13,ink)+line('M-55-11H55M-55 33H55',ink,1.4)+etch(0,21,'W-218',35)+type(0,51,'STEEL',11,ink);
+  if(view===-1)art=shadow(282,175,88,390,22)+at(276,163,outer+dial+glint(-88,-77,1.2),22,1.14)+wheel(465,279,1.32)+screw(523,251,42,.91);
+  if(view===0){
+   // The screwdriver slipped across the slot and left displaced metal beside the head.
+   const cuts='M301 134L391 65M315 150L406 119';
+   art=at(650,523,disc(0,0,602,metal,ink,3)+disc(0,0,568,rim,ink,6)+disc(0,0,554,'none',pale,3)+disc(0,0,525,'none',ink,3)+disc(0,0,426,'none',ink,4)+disc(0,0,414,rim,pale,5)+disc(0,0,401,metal,ink,4))+
+    screw(274,163,-37,5.6)+at(1,3,line(cuts,'#fff6d2',3.3,.96))+line(cuts,'#291f1b',3.3,.88)+line('M317 125l30-24M320 154l32-13','#655442',1.35)+focus(344,112,172,121);
+  }
+  if(view===1){
+   const inner=disc(0,0,182,'#101916',ink,3)+disc(0,0,173,'#483c2b','#af8c58',2)+
+    wheel(-59,-132,1.22)+wheel(31,-104,2.05)+wheel(107,-64,.9)+wheel(114,36,1.92)+wheel(72,108,1.1)+wheel(6,113,1.58)+wheel(-78,82,1.5)+
+    shape('M-22-148Q-124-142-165-34L-161 54Q-130 153-36 164L-18 121Q-95 12-57-61Z',metal,ink,3)+
+    wheel(-59,-21,2.44)+wheel(-121,72,1.33)+
+    shape('M-15-56Q-11-74 21-75L147-44Q169 7 151 55L52 83Q16 81 4 56Z',brass,ink,3)+
+    screw(-117,-88,3,1.2)+screw(26,-48,20)+screw(127,43,75)+screw(-63,140,15)+etch(79,12,'1996',45)+
+    repeat(4,j=>turn(j*90,screw(184,0,45,1.2)));
+   art=at(383,173,disc(0,0,331,black)+disc(0,0,326,metal,ink,2)+disc(0,0,310,rim,ink,3)+disc(0,0,303,metal,pale,2)+disc(0,0,219,'#2c302a',ink,4)+disc(0,0,207,metal,ink,2)+inner+at(-259,0,etch(0,13,'1988',43),-90)+screw(-223,-134,72,1.4)+screw(-223,134,6,1.4))+focus(124,172,64,143)+focus(462,171,134,67);
+  }
+  if(view===2){
+   const card=box(-140,-103,280,206,3,paper,ink,2)+box(-131,-94,262,188,1,'none','#644831',2)+box(-126,-89,252,178,0,'none','#785c40',.8)+
+    type(0,-56,'EUNHA',23,ink)+type(0,-28,'G U A R A N T E E',13,ink)+line('M-107-15H107M-107 50H107','#785c40',1.6)+type(-80,11,'No.',14,ink,mono)+type(13,31,'W-218',45,'#6a2815',mono)+
+    line('M-103 69H0m13 0h87','#614729',1)+at(81,59,disc(0,0,24,'none','#b23f2b',3)+disc(0,0,20,'none','#b23f2b',1)+type(0,5,'E',21,'#b23f2b'),-15);
+   art=shadow(166,184,206,152)+at(160,157,card,-5)+at(449,168,outer+rear,7,1.15);
+  }
+ }
+ if(i===1){
+  const glass=paint('glass','#78bebe #2e7c84 #132c45 #160f28 #23323b #386762 #090f19','cx=".57" cy=".55" r=".53"',true);
+  const lens=rings(105,ebony)+disc(0,0,98,'#111516','#534f43',1.8)+disc(0,0,91,'#161c1c','#938975',1.1)+
+   repeat(72,j=>turn(j*5,line('M0-98v4',j%3===0?ivory:'#415050',1.7)))+
+   repeat(2,j=>turn(j*180,repeat(3,n=>turn(-75+n*75,screw(0,-83,41*n,.29)))))+
+   at(0,0,turn(180,type(0,-77,'1:2.8  f=50',9,pale,mono)))+type(0,-77,'COATED',9,pale,mono)+
+   disc(0,0,73,ebony,'#080c0b',2)+disc(0,0,69,glass,'#697f76',1)+disc(0,0,43,'none','#7ac2ae',1,.35)+disc(0,0,35,'#0f2229','#21152a',2)+
+   repeat(8,j=>turn(45*j,shape('M-17-30L23-13 7-19-2-26Z','#29535a')))+disc(0,0,19,'#030a12')+disc(0,0,12,'#101322')+
+   shape('M-56-27Q-33-72 15-58L-3-21Q-35-22-56-7Z','#d4edef','none',1,.32)+shape('M-56-27Q-44-52-25-55L-37-24 -56-18Z','#fffbdd','none',1,.58)+
+   shape('M15 58Q46 55 55 11L38 21Q31 37 20 38Z','#9fd6d3','none',1,.3)+disc(-13,-14,5,'#d3fff5','none',1,.56)+disc(18,21,4,'#c57768')+
+   line('M-51-42Q-28-70 6-66M62 25Q58 38 49 46',pale,1.6,.85)+glint(-39,-52,.6);
+  const dial=(x,y,w)=>at(x,y,box(-w/2,0,w,26,5,metal,black,2)+repeat(15,j=>line(`M${(j-7)*w/16} 4v16`,black,1,.84)));
+  const body=shadow(6,33,290,153)+dial(-164,-117,56)+dial(152,-113,69)+dial(94,-109,30)+
+   box(-219,-95,438,221,15,metal,black,3)+box(-216,-27,432,135,6,'#121817',black,2)+box(-216,-27,432,135,6,url('grain'))+
+   box(-214,111,428,12,4,rim,ink)+
+   box(-194,-83,65,39,5,ebony,ink)+box(-188,-78,53,29,3,'#354f51',black)+line('M-180-60l12-12m1 7 7-7','#abc9c3',3,.74)+
+   box(-94,-101,188,73,6,metal,black,1.7)+type(0,-81,'HAEMU',17,ink)+type(147,-52,'35',25,ink)+
+   screw(-205,-60,19,.5)+screw(200,-60,52,.5)+screw(0,118,44,.42);
+  if(view===-1)art=at(299,160,body+disc(-143,26,22,rim,black,2)+disc(-143,26,14,'#880e0c',black)+line('M-151 21q4-6 12-4',pale,1.8)+
+   box(137,-5,41,99,12,ebony,black,2)+repeat(7,j=>line(`M146 ${j*11+10}h22`,'#8a8978',1,.55))+at(0,28,lens,0,.95)+glint(-179,-93),-7,1.02);
+  if(view===0)art=at(300,164,body+at(0,0,lens),-9,2.12);
+  if(view===1){
+   const curtain=paint('cloth','#151717 #343636 #202527 #0b0e10 #131819',side);
+   const sidewalls=repeat(2,n=>at(229*n*2-229,0,box(-56,-145,112,290,5,ebony,black,3)+box(-39,-106,78,212,12,metal,black,3)+box(-28,-115,56,230,3,ebony,black,3)+repeat(9,j=>box(-24,-108+j*26,48,7,3,'#0e1110',black))));
+   art=at(300,165,box(-362,-170,724,340,12,metal,ink,3)+box(-317,-148,634,296,8,'#161c1a',black,3)+sidewalls+
+    repeat(2,j=>at(0,j*258-129,box(-171,-15,342,30,3,rim,ink,2)+screw(-151,0,29,.76)+screw(151,0,70,.76)))+
+    box(-170,-110,340,220,3,curtain,black,6)+repeat(41,j=>line(`M-163 ${5*j-100}h326`,'#769695',.75,.15))+line('M-72-105v210',black,9)+line('M-68-105v210','#6b6960',1)+
+    box(-164,-104,328,208,0,url('grain'))+disc(64,-20,47,glow)+glint(64,-20,1.65)+disc(64,-20,5,'#ffffde')+focus(64,-20,89,86),-4);
+  }
+  if(view===2){
+   const receipt=box(-177,-136,354,272,2,paper,ink,2)+repeat(12,j=>disc(-164,21*j-115,4,ink)+disc(164,21*j-115,4,ink))+
+    type(0,-94,'SERVICE',28,ink)+type(0,-68,'No.  0374',17,ink,mono)+line('M-146-54H146M-146-50H146M-146-4H146M-146 72H146','#967551',1.5)+
+    type(0,-19,'HAEMU   35mm',21,ink,mono)+
+    at(-131,23,line('M6-13L0 16 17 15M41-13H25L22 16 39 15M24 0H35M46 16L50-12 60 16 66-12M91-10Q79-18 73-8C67 0 92 3 86 12Q80 21 69 13M128-12C111-11 107 23 123 16C133 12 139-16 128-12M141 16L146-12 156 16 162-12M172-13L168 16 186 15M192-13L197 2 194 16M197 2L211-13M2 27Q105 19 208 26','#233d64',3.1),-4,1.25)+
+    line('M-144 108H32M53 108H144','#71533d',1.4)+at(79,96,box(-51,-21,102,42,1,'none','#a6412e',3)+type(0,8,'PAID',24,'#a6412e',mono),-11);
+   art=at(16,100,lens,20,1.38)+at(566,257,lens,19,1.3)+shadow(301,184,267,193)+at(294,162,receipt,5);
+  }
+ }
+ if(i===2){
+  const nib=shape('M-67 100Q-54 44-68 1Q-31-36-3-124L0-130 4-124Q31-36 68 1Q54 44 67 100Z',gilt,ink,2.4)+
+   repeat(2,j=>`<g transform="scale(${j?-1:1} 1)">`+line('M15-67Q35-20 59 3Q44 56 52 82M10-21Q30 4 49 10Q43 27 43 44M19-30Q40-1 53 0M33 54Q42 41 31 32M25 16Q34 23 42 15','#834719',2.2)+
+    line('M14-62Q35-17 56 4M13-14Q29 4 44 11M48 18Q43 43 47 72M12 57L28 46M6 62L29 55',pale,1.8)+'</g>')+
+   line('M0-125V-18',ink,2.75)+disc(0,-15,8,black,'#ffecb8',1.6)+disc(0,-125,4.5,metal,black)+
+   line('M-28 15L0 5 28 15M-28 50L0 60 28 50M-30 9L0-1 30 9',ink,1.6)+
+   type(0,44,'14K',31,ink)+shape('M-5 69L0 63 5 69 0 75Z',ink);
+  const barrel=box(-30,-23,370,46,22,ebony,black,1.5)+box(277,-23,5,46,1,brass,ink)+box(286,-23,2,46,1,brass,ink)+
+   box(-36,-25,40,50,6,ebony,black)+repeat(7,j=>line(`M${-30+5*j}-24v48`,j%2?'#41362e':'#bda266',2))+
+   box(-144,-20,110,40,10,ebony,black,1.5)+box(-49,-22,12,44,2,brass,ink)+box(-144,-21,8,42,2,brass,ink)+
+   line('M14-15H239M-127-14H-68','#9bbaa9',1.2,.52);
+  const cap=box(-107,-27,214,54,22,brass,ink,1.6)+repeat(6,j=>line(`M-99 ${6*j-15}H98`,ink,.45,.45))+
+   box(-117,-27,46,54,9,ebony,black,1.4)+box(-88,-27,9,54,1,brass,ink)+box(-74,-27,4,54,1,brass,ink)+
+   box(76,-27,16,54,1,ebony,black)+box(80,-27,6,54,1,brass,ink)+box(-52,-17,102,34,16,brass,ink,1)+
+   type(0,10,'J.H.',25,'#ffeeb0')+type(0,9,'J.H.',25,'#472209')+
+   shape('M74-25Q83-35 79-40L-40-39Q-63-42-65-28L-54-24Q-41-32-24-31L68-32Z',brass,ink,1.4)+line('M-47-37H72',pale,1.3);
+  if(view===-1){
+   const pen=at(-169,0,nib,-90,.3)+barrel;
+   art=shadow(302,209,337,59,-21)+at(254,212,pen,-21,.86)+shadow(256,120,148,47,-21)+at(247,94,cap,-21,1)+glint(161,96)+glint(88,275,.6)+
+    at(508,277,box(-40,-43,85,83,12,ebony,black,3)+disc(0,-5,37,metal,black,2)+disc(0,-5,31,'#152a5c',black,4)+disc(0,-5,24,'#0a1236')+line('M-25-10Q-24-23-9-25','#71a5e5',3));
+  }
+  if(view===0)art=rule+loupe(536,87,-12,1.11)+at(267,172,shadow(14,28,109,161)+nib+box(-74,82,148,70,8,ebony,black,2)+box(-74,82,148,13,2,brass,ink,2)+glint(-46,-27),-22,1.41)+at(285,211,focus(0,0,120,77),-22);
+  if(view===1){
+   const tear='M223 143L268 165 296 144 309 186 332 180 355 231 379 237 399 253M309 186L297 201 290 220';
+   const droplet=paint('ink','#255fc4 #0a2f74 #0b224d #020b23','cx=".39" cy=".34" r=".58"',true);
+   art=at(214,168,barrel,6,4.4)+at(1.6,-2.5,line(tear,'#bfbab3',3.6,.9))+line(tear,'#000307',5.5)+
+    line('M332 180L355 231 379 237 399 253','#1b4c9b',4.6)+disc(404,259,19,droplet,black,1.6)+line('M392 253Q394 247 401 247','#bdeefa',3)+
+    disc(421,294,10,droplet,black)+disc(418,290,2.6,pale)+disc(442,304,4,droplet)+focus(320,199,232,157);
+  }
+  if(view===2)art=rule+shadow(312,196,341,126,-10)+at(304,171,cap,-10,2.67)+glint(481,36);
+ }
+ return `<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 330" role="img" aria-label="${label}" stroke-linecap="round" stroke-linejoin="round"><title>${label}</title><defs>${defs}</defs>${bench}${art}${box(0,0,600,330,0,vignette)}</svg>`
+}
+
+;
+let hagDesk=null;
+const hagStatus=s=>({deal:'매입 완료',walk:'손님이 떠남',pass:'거절'}[s?.outcome]||(s?'협상 중':'새 의뢰'));
+function hagPoster(){
+ return btn('hagTrial',`<span><small>V11　/　특별 감정</small><strong>값을 묻는 밤</strong><em>흥정 체험 ${ico('arrow',16)}</em></span>`,0,'pstPoster hagPoster')
+}
+function hagCount(w){return HAG_LOTS.filter((t,i)=>w.lots?.[i]?.outcome).length}
+function hagHistory(d){
+ return HAG_LOTS.map((t,i)=>{
+  const s=g.lots?.[i];
+  return s?.day===d?`<div class="busLog"><b>특별 감정　·　${t.name}</b>　${hagStatus(s)}　${S(s.profit)} ${btn('hagRead','거래 내역',i,'bare')}</div>`:''
+ }).join('')
+}
+function hagTools(){
+ const r=g.haggles?.[g.index];
+ return `<div class="hgDesk">${btn('hagTalk',r?(r.ok?'근거 인정 · −'+M(r.cut):'이의 제기 실패')+' ›':g.checked.length?'근거 제시하기 ›':'근거 제시 · 조사 필요',0,'secondary',!g.checked.length)}
+ ${btn('hagList','특별 감정 '+hagCount(g)+'/3',0,'secondary')}</div>`
+}
+function hagNote(i){
+ const r=g.haggles?.[i];
+ return !r?'':`<div class="hgRecord">${TOOLS[r.tool]}　·　${r.ok?'요구가 '+M(r.from)+' → '+M(r.to):'근거 부족　·　제안 −1'+(r.change?'　·　평판 −1':'')}</div>`
+}
+function hagRegular(){
+ const t=cur(),r=g.haggles?.[g.index],n=r?.tool??hagDesk.view;
+ return `<section class="hgSingle"><h3>${t.name}</h3>${darkAsk(t.who,r?r.reply:t.quote,r?r.ok?'pleased':'upset':'')}
+ <div class="hgMemo">${t.ref}</div><div class="hgTabs">${g.checked.map(x=>btn('hagTool',TOOLS[x],x,x===n?'picked':'secondary',!!r&&r.tool!==x)).join('')}</div>
+ <div class="hgFind">${t.findings[n]}</div>${r?`<div class="hgSaid">“${HAG_ARGUMENTS[r.arg]}”</div>${hagNote(g.index)}${btn('dismiss','가격 정하기',0,'prime wide')}`:
+ `<small>한 손님에게 한 번만 제시합니다. 틀리면 제안 기회와 평판이 1씩 줄어듭니다. 마지막 기회라면 손님이 떠납니다.</small>
+ ${(t.case?[0]:[1,2,3]).map(a=>btn('hagAsk',HAG_ARGUMENTS[a],4*n+a,'hgArg secondary')).join('')}${btn('dismiss','조금 더 살펴보기',0,'bare wide')}`}</section>`
+}
+function hagListPage(w){
+ const sum=HAG_LOTS.reduce((a,t,i)=>a+(w.lots?.[i]?.profit||0),0);
+ return `<section class="hgLedger"><div class="hgBanner"><small>연무항 전당포　/　${hagDesk.trial?'저장되지 않는 체험':'본편 거래'}</small><h3>값을 묻는 밤</h3>
+ <p>특별 감정 ${hagCount(w)} / 3　·　순익 ${S(sum)}</p></div><div class="hgPad">
+ <p>${hagCount(w)===3?'세 손님과의 흥정이 끝났습니다. 물건을 선택하면 제시한 근거와 손님의 대답, 거래 결과를 다시 볼 수 있습니다.':'세 손님이 맡긴 물건입니다. 물건을 살펴보고 손님의 말과 맞지 않는 부분을 짚어 보세요. 매입과 동시에 지정된 가게에 넘겨 차액을 받습니다.'}</p>
+ <div class="hgIndex">${HAG_LOTS.map((t,i)=>{
+  const s=w.lots?.[i];return btn('hagPick',hagArt(i,-1)+`<span>${hagStatus(s)}<b>${t.name}</b>${s?.outcome?'순익 '+S(s.profit):'요구가 '+M(s?.counter??t.ask)}</span>`,i,'secondary')
+ }).join('')}</div><div class="hgBar"><span>잔액 ${M(w.cash)}　·　평판 ${w.rep}</span>${hagDesk.trial?btn('hagTrial','체험 초기화',0,'bare'):''}${btn('dismiss',hagDesk.trial?'체험 종료':'가게로',0,'secondary')}</div></div></section>`
+}
+function hagReceipt(t,s){
+ return `<section class="hgSlip"><b>${hagStatus(s)}</b><p>최초 요구가　${M(t.ask)}　→　${M(s.counter)}</p>
+ ${s.outcome==='deal'?`<p>매입　−${M(s.paid)}<br>${t.buyer}　+${M(t.rate)}</p><strong>거래 순익　${S(s.profit)}</strong>`:'<strong>거래 금액　0만원</strong>'}
+ <small>평판 ${s.change===0?'변동 없음':'−1'}${s.offers.length?'　·　내 제안 '+s.offers.join(' → ')+'만원':''}</small></section>`
+}
+function hagBid(d,t,s,w){
+ if(d.pass)return `<div class="hgSaid">이 손님과의 거래를 끝낼까요? 같은 영업 중에는 다시 받을 수 없습니다.</div><div class="hgBar">${btn('hagStay','계속 흥정',0,'secondary')}${btn('hagPass','거래 끝내기',0,'prime')}</div>`;
+ const v=d.bid;
+ return `<div class="hgBid"><div class="hgBar"><b>내 매입가</b><span id="hgGain">예상 순익 ${S(t.rate-v)}</span></div>
+ <div class="hgRange">${btn('hagShift','−',-1,'secondary',v<=1,'aria-label="매입가 1만원 낮추기"')}<input id="hgSlider" aria-label="특별 감정 제안 금액" type="range" value="${v}" min="1" max="${s.counter}" step="1">${btn('hagShift','+',1,'secondary',v>=s.counter,'aria-label="매입가 1만원 올리기"')}</div>
+ <div class="hgBar">${btn('hagDecline','거절',0,'bare')}${btn('hagOffer',v>w.cash?'잔액 부족':M(v)+' 제안하기',v,'prime',v>w.cash)}</div></div>`
+}
+function hagPage(){
+ const d=hagDesk,w=d.trial||g;
+ if(d.i<0)return hagListPage(w);
+ const i=d.i,t=HAG_LOTS[i],s=w.lots?.[i]||hagFresh(i),n=d.view,view=t.views[n],done=s.outcome,read=d.read;
+ const spent=view&&(s.points.includes(n)||view[4]&&s.counter<=view[4]);
+ const next=HAG_LOTS.findIndex((_,j)=>!w.lots?.[j]?.outcome);
+ return `<section class="hgPage">
+ <div class="hgTop"><div><small>${d.trial?'체험 · 저장 안 됨':read?'거래 장부':'본편 · 자동 저장'}　/　0${i+1}</small><h3>${t.name}</h3></div>
+ ${read?btn('show','장부로','accounts','secondary'):done&&next<0?'<small>세 의뢰 완료</small>':btn('hagList','의뢰 목록　'+hagCount(w)+'/3',0,'secondary')}</div>
+ <div class="hgSplit ${!s.points.length&&!s.offers.length&&!done&&!d.pass?'hgStart':''}"><div class="hgObject">
+ <div class="hgArt">${hagArt(i,n)}<span>${n<0?t.tag:('× 4　/　'+view[0])}</span></div>
+ <div class="hgTabs">${[[0,1,2],[1,2,0],[2,0,1]][i].map(x=>btn('hagInspect',(s.seen.includes(x)?'✓ ':'')+t.views[x][0],x,n===x?'picked':'secondary',!!done&&!s.seen.includes(x))).join('')}</div>
+ <div class="hgFind">${view?view[1]:'세 부위를 눌러 자세히 살펴보세요. 손님의 말과 어긋나는 흔적이 있나요?'}</div>
+ ${!done&&view&&!d.pass?btn('hagPoint',`<small>${s.points.includes(n)?'제시한 근거':spent?'이미 더 낮은 가격입니다':'이렇게 말하기　›'}</small>“${view[2]}”`,n,'hgPoint',!!spent):''}
+ <div class="hgMemo"><b>감정 수첩</b>　${t.hint}</div></div>
+ <div class="hgGuest" aria-live="polite">${darkAsk(t.id,s.line,s.mood)}
+ ${done?hagReceipt(t,s):`<div class="hgPrices"><div><small>손님 요구가</small>${s.counter!==t.ask?'<s>'+M(t.ask)+'</s> ':''}<strong>${M(s.counter)}</strong></div><div><small>즉시 판매가</small><strong>${M(t.rate)}</strong></div></div>
+ <div class="hgBar hgPat"><span>인내심　${Array.from({length:t.pat},(_,x)=>'<i class="'+(s.left>x?'on':'')+'"></i>').join('')} ${s.left}/${t.pat}</span><span>평판 ${w.rep}　·　잔액 ${M(w.cash)}</span></div>
+ ${s.seen.length||d.pass?hagBid(d,t,s,w):`<div class="hgSaid">한 곳 이상 살펴보면 금액을 제안할 수 있습니다.</div>${btn('hagDecline','거래 거절',0,'bare wide')}`}
+ <small>매입 즉시 ${t.buyer}에 판매합니다. 무리한 단정은 평판과 인내심을 깎고, 지나치게 낮은 가격은 인내심을 두 칸 깎습니다. 0이 되면 손님이 떠납니다.</small>`}
+ ${done&&!read?btn(next<0?'hagList':'hagPick',next<0?'세 거래 정산 보기':'다음 의뢰　·　'+HAG_LOTS[next].name,next,'prime wide'):''}
+ ${s.points.length||s.offers.length?`<details><summary>흥정 기록</summary><p>“${t.claim}”</p>${s.points.map(x=>`<p>${t.views[x][0]}　·　${t.views[x][2]}<br>“${t.views[x][3]}”</p>`).join('')}${s.offers.length?'내 제안　'+s.offers.join(' → ')+'만원':''}</details>`:''}
+ </div></div></section>`
+}
+function hagSelect(i){
+ const d=hagDesk,s=(d.trial||g).lots?.[i]||hagFresh(i);
+ Object.assign(d,{i,pass:false,view:s.seen.at(-1)??-1,bid:s.counter});
+ show('haggle')
+}
+function hagAdjust(v){
+ const d=hagDesk,w=d.trial||g,t=HAG_LOTS[d.i],el=$('hgSlider');
+ if(!el)return;
+ const amt=d.bid=lo(R(v),1,+el.max);
+ el.value=amt;
+ const b=panel.querySelector('[data-a=hagOffer]');
+ b.textContent=amt>w.cash?'잔액 부족':M(amt)+' 제안하기';b.dataset.v=amt;b.disabled=amt>w.cash;
+ $('hgGain').textContent='예상 순익 '+S(t.rate-amt);
+ panel.querySelectorAll('[data-a=hagShift]').forEach(x=>{x.disabled=+x.dataset.v<0?amt<=1:amt>=+el.max})
+}
+document.addEventListener('input',e=>{if(modal==='haggle'&&e.target.id==='hgSlider')hagAdjust(+e.target.value)});
+function hagUI(k,v){
+ if(nightView)return;
+ if(k==='hagTrial'&&home){hagDesk={trial:{cash:120,rep:3}};fx('felt');hagSelect(0);return}
+ if(k==='hagRead'&&!home&&g?.lots?.[v]?.outcome){hagDesk={read:true};hagSelect(v);return}
+ if(k==='hagTalk'&&!home&&g?.stage==='desk'&&g.checked.length){hagDesk={view:g.inspect};show('hagTalk');return}
+ if(modal==='hagTalk'&&g?.stage==='desk'&&!home){
+  if(k==='hagTool'&&g.checked.includes(v)){hagDesk.view=v;show('hagTalk');return}
+  if(k==='hagAsk'&&record(k,v)){
+   const walk=g.stage==='receipt';
+   fx(g.haggles[g.index].ok?'charm':'reject');
+   if(walk)hide();
+   persist();redraw(walk);
+   if(walk)toast('손님이 자리를 떴습니다.')
+  }
+  return
+ }
+ if(k==='hagList'&&(!home&&g?.stage==='desk'||home&&modal==='haggle'&&hagDesk?.trial)){
+  if(!home)hagDesk={};hagDesk.i=-1;show('haggle');return
+ }
+ if(modal!=='haggle'||!hagDesk)return;
+ const d=hagDesk,i=d.i,w=d.trial||g;
+ if(!d.read&&k==='hagPick'&&HAG_LOTS[v]){fx('felt');hagSelect(v);return}
+ if(!HAG_LOTS[i])return;
+ const old=panel.querySelector('.dialog')?.scrollTop||0;
+ const s=w.lots?.[i]||hagFresh(i);
+ let changed=false,sound='paper',focus='';
+ if(k==='hagInspect'&&HAG_LOTS[i].views[v]&&s.seen.includes(v)){d.view=v;d.pass=false;sound='snap'}
+ else if(d.read||s.outcome)return;
+ else if(k==='hagShift'){hagAdjust(d.bid+v);return}
+ else if(k==='hagDecline'||k==='hagStay'){d.pass=k==='hagDecline'}
+ else if(['hagInspect','hagPoint','hagOffer','hagPass'].includes(k)&&v>=0&&v<100){
+  if(k==='hagPass'&&!d.pass)return;
+  if(!(d.trial?hagStep(w,i,k,v,0):record(k,100*i+v)))return;
+  const now=w.lots[i];changed=true;d.pass=false;
+  if(k==='hagInspect'){d.view=v;sound='snap'}
+  else{
+   d.bid=now.counter;focus='.hgGuest';
+   sound=now.outcome==='deal'?'sale':now.outcome==='pass'?'paper':now.mood==='upset'?'reject':k==='hagPoint'?'charm':'coin'
+  }
+ }else return;
+ fx(sound);
+ if(changed&&!d.trial){persist();redraw()}else show('haggle');
+ const el=panel.querySelector('.dialog');
+ el.classList.remove('enter');el.scrollTop=old;
+ if(focus&&window.innerWidth<=720){
+  const guest=panel.querySelector(focus);el.scrollTop=guest.offsetTop-56
+ }
+}
+
+;
 const $=s=>document.getElementById(s),app=$('app'),panel=$('modal'),audio=$('audio');
 let modal='',home=true,enabled=true,collect={},alarm,svgId=0,storageOK=true,painted='';
 const ICO={
@@ -9791,7 +10325,7 @@ function firstPage(){
  ${midnightLink()}
  <div class="flex coverExtra">${btn('show',ico('star')+' 도전 영업','modes','ghost')}${btn('show',ico('store')+' 도감 '+(collect.found?.length||0)+'/119','museum','ghost')}</div>
  <div class="split">${btn('show',`${ico('book')} 이용 안내`,'help','bare')}${btn('show',`${ico('file')} 기록실`,'album','bare')}${btn('show',ico('gear'),'menu','bare',false,'aria-label="설정과 저장"')}</div></div></div>
- <footer>KAI STUDIO &nbsp; · &nbsp; 제10판 · 수취인 불명 <span>결말 ${albums.reduce((v,a)=>v+(a.done?.length||0),0)} / 21</span></footer></main>`
+ <footer>KAI STUDIO &nbsp; · &nbsp; 제11판 · 값을 묻는 밤 <span>결말 ${albums.reduce((v,a)=>v+(a.done?.length||0),0)} / 21</span></footer></main>`
 }
 function frame(){
  return `<header class="hud"><div class="brand">${ico('scale',25)} <b>수상한 전당포</b><small>${dossier().title} · ${badgeTitle()}</small></div><div class="dayhud"><small>영업</small> ${today()+1}일 차 <span>/ 7</span></div>
@@ -9835,6 +10369,7 @@ function desk(){
  </section>
  <section class="bidding panel"><div class="quoteprice"><span>손님 요구가<strong>${M(g.counter)}</strong></span><span>${t.case?'수집가 제안':'정품 기준가'}<strong>${M(t.base)}</strong></span></div>
  ${t.case?`<div class="tip"><b>${ico('file',16)} 사건 기록</b> ${secret?'단서를 찾았다. 물건을 사면 신문사에 원본을 맡길 수 있다.':'매입 후 신문사에 맡기면 물증이 된다. 조사할 단서를 먼저 찾아보자.'}</div>`:`<div class="guess"><div class="lineText"><b>감정 의견</b><small>적중 시 +2만원 · 평판 +1</small></div><div class="flex">${btn('judge','진품',1,g.verdict===1?'picked':'',!!handoffAt()?.result)}${btn('judge','모조품',0,g.verdict===0?'picked':'',!!handoffAt()?.result)}</div><small>${handoffAt()?.result?'재협상 중 · 최초 감정 결과 유지':'오판 시 평판 −1 · 선택 없이 거래 가능'}</small></div>`}
+ ${hagTools()}
  <div class="bid"><div class="lineText"><b>내 매입가</b><small>남은 제안 ${tries()-g.round}회</small></div>
  <div class="bidbox">${btn('shift','−',-1,'pm',false,'aria-label="1만원 낮추기"')}<strong id="amount">${M(g.bid)}</strong>${btn('shift','+',1,'pm',false,'aria-label="1만원 올리기"')}</div>
  <input id="slider" type="range" min="1" max="${g.counter}" value="${g.bid}" step="1" aria-label="매입 제안 금액">
@@ -9860,9 +10395,9 @@ function receipt(){
  return `<section class="story receipt enter"><div class="folio">${date(today())}　 /　전당표 No. ${1001+i}</div>
  <div class="ticket"><div class="receiptArt">${art(t)}</div><div><div class="tag">${t.case?'사건 물품':k==='loan'?'상환 기한 · 오늘 마감':(t.real?'진품':'모조품')+(t.lost?' · 분실 신고':'')}</div><h2>${t.name}</h2><b class="badge">${kinds[k]}</b></div></div>
  <div class="quote">${person(t.who,'mug '+expression())}<div><b>${who(t)[0]}</b><p>“${handoffAt()?.reason==='mend'?giftReply(handoffAt().kind,t.who,'mend'):['stock','loan','no','walk'].includes(k)?bargainingReply(t,k):({vip:'이렇게 빨리 전시에 오를 줄이야.',backroom:'어디로 간 거죠? 영수증에 이름이 없네요.',sold:'벌써 새 주인을 찾았군요.',no:'그럼, 이 동네 어딘가에 다시 내놓을게요.',walk:'이만 가 보겠습니다. 문 닫기 전에 다른 데도 가 봐야죠.',loan:'꼭 찾으러 올게요. 이 전당표만 있으면 되죠?',proof:g.episode===2?AIR_REPLIES[t.id]:g.episode?['이걸 보고 누군가 연락해 오면 좋겠어요.','이 표가 그 사람들을 집에 데려다줄 수 있겠지?','실밥 뜯어 본 건 잘한 일이었네.','항로가 신문에 실리면 선사도 답을 하겠죠.','이젠 저쪽에서도 대답이 와야 할 텐데요.','진짜 이름은 그렇게 쉽게 지울 수 없지.','거래는 끝났소. 이제 나도 저 신문을 사 봐야겠군.'][t.id]:'아버님 이야기도 함께 실렸으면 좋겠어요.',return:'이제야 제자리로 가는군요.'})[k]}”</p></div></div>
- ${!t.case&&k!=='loan'?`<div class="infoBox">${t.findings[t.target]}<br>${report?`<b>${report}</b>`:'감정 의견을 내지 않아 평판 변동이 없습니다.'}</div>`:t.case?`<div class="infoBox">${g.clues.includes(t.id)?'수첩에 단서를 기록했다.':'이번 물건의 조사 단서를 놓쳤다.'} ${k==='proof'?'신문사 금고에 원본을 맡겼다.':decl?'원본은 손님이 가져갔다.':k==='sold'?'팔아버린 원본은 다시 찾을 수 없다.':'조사 기록과 제출한 원본은 별개다.'}</div>`:`<div class="infoBox">오늘 영업이 끝날 때 손님이 ${M(r.paid+fee(r.paid))}을 갚으면 물건을 돌려준다. 안 갚으면 진열장으로 넘어온다. 감정 결과도 그때 정산한다.</div>`}
+ ${!t.case&&k!=='loan'?`<div class="infoBox">${t.findings[t.target]}<br>${report?`<b>${report}</b>`:'진위 판정은 보류했습니다.'}</div>`:t.case?`<div class="infoBox">${g.clues.includes(t.id)?'수첩에 단서를 기록했다.':'이번 물건의 조사 단서를 놓쳤다.'} ${k==='proof'?'신문사 금고에 원본을 맡겼다.':decl?'원본은 손님이 가져갔다.':k==='sold'?'팔아버린 원본은 다시 찾을 수 없다.':'조사 기록과 제출한 원본은 별개다.'}</div>`:`<div class="infoBox">오늘 영업이 끝날 때 손님이 ${M(r.paid+fee(r.paid))}을 갚으면 물건을 돌려준다. 안 갚으면 진열장으로 넘어온다. 감정 결과도 그때 정산한다.</div>`}
  <div class="numbers"><span>${r.paid?(k==='loan'?'대출금':'매입가'):'거래 금액'} <b>${M(r.paid)}</b></span>${r.out?`<span>받은 돈 <b>${M(r.out)}</b></span>`:''}<span>잔액 <b>${M(g.cash)}</b></span></div>
- ${tokenReceipt()}${moodButton(t.who,true)}
+ ${hagNote(i)}${tokenReceipt()}${moodButton(t.who,true)}
  ${options(i)}
  ${g.episode===2&&k==='proof'?airEntry(t.id):''}
  ${keep&&!onHold(i)&&!t.case&&t.real&&!t.lost&&auctionDay()&&!g.venues[today()]?'<p class="nightHint">진열장에 두면 오늘 마감 전 밤장에 출품할 수 있다.</p>':''}
@@ -9870,12 +10405,12 @@ function receipt(){
 }
 function tradeLine(r){
  let t=g.items[r.i],cash=r.out-r.paid+(r.tip===2?2:0);
- return `<div class="trade"><div>${art(t)}</div><span><b>${t.name}</b><small>${who(t)[0]} · ${kinds[r.kind]}${r.counted?' · 감정 '+(r.tip===2?'적중':'실패'):''}</small></span><strong class="${cash<0?'neg':'pos'}">${S(cash)}</strong></div>`
+ return `<div class="trade"><div>${art(t)}</div><span><b>${t.name}</b><small>${who(t)[0]} · ${kinds[r.kind]}${r.counted?' · 감정 '+(r.tip===2?'적중':'실패'):''}</small>${hagNote(r.i)}</span><strong class="${cash<0?'neg':'pos'}">${S(cash)}</strong></div>`
 }
 function night(){
  const n=today(),list=g.records.slice(-3),held=g.stock.filter(i=>g.items[i].case).length;
  return `<section class="story enter"><div class="folio">${date(n)}　·　${n+1}일 차 결산 전</div><h2>오늘의 마지막 장부</h2>
- <div class="sheet">${list.map(tradeLine).join('')}</div>
+ <div class="sheet">${list.map(tradeLine).join('')}${hagHistory(n)}</div>
  <div class="numbers"><span>현재 잔액 <b>${M(g.cash)}</b></span><span>운영비 <b>−${M(rent())}</b></span></div>
  <p class="infoBox">마감할 때 운영비가 빠지고 담보 상환이 결정된다. ${n<6?`내일은 <b>${GROUPS[paperDay(n+1)[3]]} 매입 시세가 20% 오른다.</b>`:'이제 마지막 기사를 준비할 시간이다.'}${g.cash<rent()?' 잔액 부족분은 외상으로 남아 다음 수입에서 먼저 빠진다.':''}</p>
  ${held?`<p class="important">진열장에 미제출 사건 물건이 ${held}점 있다. 오늘 신문에 실으려면 마감 전에 제출하자.</p>`:''}
@@ -9939,7 +10474,7 @@ function redraw(up=false){
  if(modal)show(modal);
 }
 
-const modalNames={postGuide:'연무항　·　반송 우편',post:'수취인 불명',darkGuide:'연무 사진관　·　암실',dark:'사진관의 불 꺼진 밤',knGuide:'재방문 사건　·　17번 종점',knock:'두 번째 노크',bus:'막차의 유실물',busGuide:'연무여객　·　17번 종점',laneGuide:'제6판 · 골목의 소문',laneConfirm:'사건 03을 다시 시작할까요?',district:'골목 사람들',rooms:'가게 확장',rival:'특별 경매 · 만조 전당포',links:'골목의 사연',gifts:'손님들의 선물함',givePrompt:'이 선물을 건넬까요?',tuner:'야간 수신실',airChoice:'오늘 밤의 방송',midReview:'상점 기록 대조',midShare:'같은 사건에 도전하기',midReveal:'해설을 열까요?',midConfirm:'새 사건을 열까요?',...panelTitles,repair:'복원 공방',cancelHold:'보관 약속을 취소할까요?',puzzle:'단서 연결판',market:'부두의 밤장',menu:'영업 관리',help:'가게 이용 안내',clues:'사건 수첩',accounts:'거래 장부',stock:'진열장',album:'기록실',loan:'담보 대출 계약',upgrade:'가게 설비',view:'확대 감상',detail:'감정 표본',confirm:'새 영업 시작',sale:'이 물건을 팔까요?',finish:'마지막 선택',import:'기록 불러오기',export:'기록 내보내기',study:'개발 기록',seed:'거래 번호로 시작'};
+const modalNames={haggle:'특별 감정　·　값을 묻는 밤',hagTalk:'근거 제시',postGuide:'연무항　·　반송 우편',post:'수취인 불명',darkGuide:'연무 사진관　·　암실',dark:'사진관의 불 꺼진 밤',knGuide:'재방문 사건　·　17번 종점',knock:'두 번째 노크',bus:'막차의 유실물',busGuide:'연무여객　·　17번 종점',laneGuide:'제6판 · 골목의 소문',laneConfirm:'사건 03을 다시 시작할까요?',district:'골목 사람들',rooms:'가게 확장',rival:'특별 경매 · 만조 전당포',links:'골목의 사연',gifts:'손님들의 선물함',givePrompt:'이 선물을 건넬까요?',tuner:'야간 수신실',airChoice:'오늘 밤의 방송',midReview:'상점 기록 대조',midShare:'같은 사건에 도전하기',midReveal:'해설을 열까요?',midConfirm:'새 사건을 열까요?',...panelTitles,repair:'복원 공방',cancelHold:'보관 약속을 취소할까요?',puzzle:'단서 연결판',market:'부두의 밤장',menu:'영업 관리',help:'가게 이용 안내',clues:'사건 수첩',accounts:'거래 장부',stock:'진열장',album:'기록실',loan:'담보 대출 계약',upgrade:'가게 설비',view:'확대 감상',detail:'감정 표본',confirm:'새 영업 시작',sale:'이 물건을 팔까요?',finish:'마지막 선택',import:'기록 불러오기',export:'기록 내보내기',study:'개발 기록',seed:'거래 번호로 시작'};
 function book(){
  return progressBar()+airShelf()+evidenceBanner()+`<p>매일 하나씩 찾아오는 사건 물품에 맞는 도구를 쓰면 단서가 남는다. 확보한 실물은 신문사에 제출해야 물증으로 인정된다.</p>`+dossier().cases.map((a,d)=>{
    let r=g.records.find((r,i)=>g.items[i].case&&g.items[i].id===d),known=g.clues.includes(d),pr=g.proof.includes(d),seen=known||r||(!home&&g.stage==='desk'&&cur().case&&d===today());
@@ -9956,12 +10491,14 @@ function inventory(){
  loans.map(r=>`<article class="piece"><b>${g.items[r.i].name}　·　담보 보관</b><p>오늘 마감에 원리금 ${M(r.paid+fee(r.paid))}을 받거나 물건을 넘겨받는다.</p></article>`).join('')
 }
 function accounts(){return `<div class="numbers"><span>종잣돈 <b>${M(startCash())}</b></span><span>운영비 누적 <b>${M(g.history.length*rent())}</b></span><span>설비·확장 <b>${M(g.ups.reduce((s,x)=>s+UP[x][2],0)+ROOMS.reduce((s,row,j)=>s+(hasRoom(j)?row[1]:0),0))}</b></span></div><p>각 거래의 순증감에는 감정료와 회수한 대금이 포함된다. 보유 중인 물건은 판매한 날에 원래 거래의 수치를 갱신한다.</p>`+
- ((g.records.length||g.rooms||g.links||g.bus||g.dark||g.parcel)?Array.from({length:today()+1},(_,j)=>j).reverse().map(d=>`<div class="part"><h3>${date(d)} &nbsp; ${g.history[d]?'· 마감 잔액 '+M(g.history[d].close):'· 영업 중'}</h3>${postHistory(d)}${darkHistory(d)}${knockHistory(d)}${busHistory(d)}${districtHistory(d)}${rivalHistory(d)}${airHistory(d)}${auctionStatus(d)}${repairStatus(d)}${promiseStatus(d)}${g.fees.filter(row=>row[0]===d).map(row=>'<p>단서 연결 '+(row[1]+1)+' · 취재비 +5만원</p>').join('')}${g.post[d]?`<p>비밀 편지 · ${g.post[d].name}　${S(g.post[d].cash)}</p>`:''}${g.calls[d]?`<p>개점 전 전화 · ${g.calls[d].label}　${S(g.calls[d].cash)}</p>`:''}${g.records.slice(d*3,d*3+3).map(tradeLine).join('')}${g.history[d]?`<details><summary>마감 소식</summary>${g.history[d].notices.map(a=>`<p>${a}</p>`).join('')}</details>`:''}</div>`).join(''):'<p>아직 거래한 물건이 없다.</p>')+
+ ((g.records.length||g.rooms||g.links||g.bus||g.dark||g.parcel||g.lots)?Array.from({length:today()+1},(_,j)=>j).reverse().map(d=>`<div class="part"><h3>${date(d)} &nbsp; ${g.history[d]?'· 마감 잔액 '+M(g.history[d].close):'· 영업 중'}</h3>${hagHistory(d)}${postHistory(d)}${darkHistory(d)}${knockHistory(d)}${busHistory(d)}${districtHistory(d)}${rivalHistory(d)}${airHistory(d)}${auctionStatus(d)}${repairStatus(d)}${promiseStatus(d)}${g.fees.filter(row=>row[0]===d).map(row=>'<p>단서 연결 '+(row[1]+1)+' · 취재비 +5만원</p>').join('')}${g.post[d]?`<p>비밀 편지 · ${g.post[d].name}　${S(g.post[d].cash)}</p>`:''}${g.calls[d]?`<p>개점 전 전화 · ${g.calls[d].label}　${S(g.calls[d].cash)}</p>`:''}${g.records.slice(d*3,d*3+3).map(tradeLine).join('')}${g.history[d]?`<details><summary>마감 소식</summary>${g.history[d].notices.map(a=>`<p>${a}</p>`).join('')}</details>`:''}</div>`).join(''):'<p>아직 거래한 물건이 없다.</p>')+
  (g.route==='silence'?'<p>'+dossier().final[2]+'의 봉투 +100만원</p>':'')+`<p>현재 쓸 수 있는 돈 <b>${M(g.cash)}</b></p>`}
 function help(){
  return `<p class="infoBox">7일 동안 세 번씩, 총 21번 손님을 맞는다. 갱신금 140만원과 사건을 풀 단서를 함께 모으자. 정해진 시간 제한은 없다.</p>`+
  sect('01　물건에 맞는 도구를 고르기','각인과 표면은 확대경, 숨은 빛과 잉크는 자외선, 뚜껑 안쪽과 틈은 분해핀을 쓴다. 도감과 도구별 관찰 문구를 비교하자. 진위를 밝힐 도구를 쓰면 금테 표본이 나타난다. 누르면 실제 관찰 결과와 도감 설명을 크게 비교할 수 있다. 물건을 누르면 확대해 볼 수 있다. 일반 영업은 하루 5번, 이미 쓴 도구를 다시 보는 건 무료다.')+
  sect('새로운 감정대','도구를 누르면 감정대가 열린다. 먼지를 닦거나 빛을 비추고 나사를 푼다. 저울과 자석 사용은 무료다. 빠른 검사도 같은 횟수를 쓴다. 일반품은 보증서를 대조하면 추가 조사 기회를 얻는다.')+
+ sect('값을 묻는 밤','특별 감정은 첫날부터 세 번의 정규 거래와 별도로 진행할 수 있다. 부위를 고르고 손님에게 보여 줄 근거를 선택하자. 제안을 받아들이면 즉시 되팔아 차액이 잔액에 반영된다. 협상 중에 문을 닫아도 조사한 내용과 가격은 장부에 남는다.')+
+ sect('근거 제시하기','정규 거래에서는 검사한 부위와 맞는 설명을 손님에게 한 번만 제시할 수 있다. 수긍하면 요구가와 최저 수락가가 함께 내려간다. 틀리면 평판과 제안 기회가 줄어든다. 진위 판정과는 따로 기록한다.')+
  sect('막차의 유실물','세 본편 모두 1·3·5일 차부터 유실물이 한 점씩 도착한다. 영업 중이나 아침 신문, 밤 장부에서 막차를 선택하자. 물건을 뒤집고 두 손님의 기억을 들은 뒤 한 사람에게 돌려준다. 맞히면 평판 +1, 원주인 신뢰 +10. 틀리면 평판 −1, 원주인 신뢰 −6. 7일 차 마감 전까지 밀린 물건도 차례로 확인할 수 있다. 제목 화면의 연속 체험은 본편에 영향을 주지 않는다.')+
  sect('골목의 소문','손님 이름 아래의 호감·신뢰·분노를 누르면 특별 대화를 고를 수 있다. 서운함이 남은 채 손님을 보내면 내일 다른 손님들의 신뢰가 일시적으로 떨어진다. 거절 직후 선물을 건네거나 다음 날 골목에서 해명하자.')+
  sect('골목의 사연','영업 중, 아침 신문과 마감 장부에서 방문 소식을 열어 본다. 특별 방문은 하루 세 거래와 별개다. 한 사람이 놓고 간 물건을 다른 사람에게 보여 주자. 지난 선택으로 새로운 만남과 조합이 열린다.')+
@@ -9996,6 +10533,8 @@ const modalTitles=['누명을 벗기고 가게를 지킨다','누명을 벗겼�
 let saleIdx=-1,pending='',returnTo='';
 function inner(key){
  switch(key){
+ case 'haggle':return hagPage();
+ case 'hagTalk':return hagRegular();
  case 'postGuide':return postGuide();
  case 'post':return postPage();
  case 'darkGuide':return darkGuide();
@@ -10067,6 +10606,7 @@ function begin(seed,mode=0,classic=false){hide();fresh(seed||100000+Math.floor(M
 function react(k,v){
  let n=Number(v)||0;
  if(midnightAction(k,v))return;
+ if(k.startsWith('hag')){hagUI(k,n);return}
  if(k.startsWith('pst')){postUI(k,n);return}
  if(k.startsWith('drk')){darkUI(k,n);return}
  if(k.startsWith('kn')){knockUI(k,n);return}
