@@ -1,5 +1,16 @@
 # KAI STUDIO · 주사위 대장장이
 
+## 보스의 각성 · v5.8
+
+[보스 수련](https://dice-smith.nearbyclove128.chatgpt.site/#bosses) · [새벽 원정](https://dice-smith.nearbyclove128.chatgpt.site/) · [직업 필살기](https://dice-smith.nearbyclove128.chatgpt.site/#ultimates)
+
+**다음 턴에 용암 골렘이 화산 붕괴를 씁니다.** 방어 또는 바람 눈이 포함된 두 주사위를 부딪치세요. 두 속성이 모두 없어도 첫 필살기는 3·4번 쌍으로 막을 수 있습니다.
+
+- 새벽 원정의 보스 25종이 각기 다른 필살기를 사용합니다. 기본형은 2턴부터 3턴마다 공격력이 6 더 오릅니다. 턴 시작 시 체력이 절반 이하면 각성형으로 바뀌고 짝수 턴마다 공격력이 9 더 오릅니다.
+- 필살기를 쓰는 턴에 표시된 속성 중 하나로 충돌하거나 예고된 위치의 쌍을 선택하면 적 공격을 막습니다. 반격으로 기본형에는 관통 10, 각성형에는 관통 15를 더합니다. 위치는 다음 발동 때 바뀌므로 전투 중 예고를 확인하세요.
+- 예고를 누르면 네 가지 쌍의 예상 피해, 차단 여부와 남은 체력을 비교할 수 있습니다. 기존 부위 파괴와 영웅 필살기도 함께 사용할 수 있습니다.
+- 첫 화면에서 ‘보스전’을 누르면 기본형과 각성형을 골라 한 턴씩 연습할 수 있습니다. ‘마무리 시연’으로 보스별 처치 연출을 보세요. 수련은 원정과 보상에 영향을 주지 않습니다.
+
 ## 직업 필살기 · v5.7
 
 [필살기 시연](https://dice-smith.nearbyclove128.chatgpt.site/#ultimates) · [영웅 수련](https://dice-smith.nearbyclove128.chatgpt.site/#drills) · [새벽 원정](https://dice-smith.nearbyclove128.chatgpt.site/)
