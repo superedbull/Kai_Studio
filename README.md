@@ -15,8 +15,8 @@
 <td width="50%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v5.4</p>
-<p>주사위 두 개를 고르고 매 턴 옆 쌍으로 옮겨 영웅을 초각성시키세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#training">연쇄 수련</a>을 마쳤다면 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#stars">별의 투기장</a>에서 오늘의 보스 셋에게 도전하세요. 같은 대진을 친구에게 보낼 수 있습니다.</p>
+<p>전략 로그라이트 · v5.5</p>
+<p>세라핀을 월식 검무사로 키울까요, 은월 호위대장으로 키울까요? <a href="https://dice-smith.nearbyclove128.chatgpt.site/#classes">영웅 전직</a>에서 20개 직업을 시연해 보세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#training">연쇄 수련</a>으로 익힌 4연쇄를 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#stars">별의 투기장</a>에서 시험할 수 있습니다.</p>
 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#showcase">전투 시연</a> · <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>
