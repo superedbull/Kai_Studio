@@ -99,6 +99,7 @@ function updates(){
  const g=getGame(id);return `<article><button class="media" data-action="info:${id}" aria-label="${pick(g.title)}"><img src="${g.cover}" alt=""></button><div><div class="meta">${pick(g.title)}<span class="version">v${g.version}</span></div><h3>${pick(g.note)}</h3><p>${pick(g.update)}</p></div>${playBtn(g,true)}</article>`
  }).join('')}</section>`
 }
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName==='IMG'&&i.getAttribute('src')!=='art/harbor.webp')i.src='art/harbor.webp'},true);
 function render(){
  document.documentElement.lang=t('ko','en');
  document.title='KAI Studio · '+t('게임 라이브러리','Games');
@@ -111,7 +112,7 @@ function render(){
  slide();let start;const h=$('.hero');h.ontouchstart=e=>{start=e.touches[0]};h.ontouchend=e=>{if(!start)return;let p=e.changedTouches[0],dx=p.clientX-start.clientX;if(Math.abs(dx)>52&&Math.abs(dx)>1.7*Math.abs(p.clientY-start.clientY))slide(dx<0?1:-1);start=null};
  }else clearTimeout(autotime)
 }
-let playing=null,tick=0,exitArmed=0;
+let playing=null,tick=0;
 function logTime(){
  if(!playing||!tick)return;
  const now=Date.now();state.visits[playing].ms+=Math.min(45000,now-tick);tick=document.hidden?0:now;save()
@@ -120,11 +121,12 @@ setInterval(logTime,20000);
 document.addEventListener('visibilitychange',()=>{if(playing){if(document.hidden)logTime();else tick=Date.now()}});
 window.addEventListener('pagehide',logTime);
 function openGame(g,event){
+ if(!isOutside(g)&&(event.ctrlKey||event.metaKey||event.shiftKey))return;
  let v=state.visits[g.id]||{runs:0,ms:0};v.runs++;v.last=Date.now();state.visits[g.id]=v;save();
  if(panel.open)panel.close();
  if(isOutside(g))return;
  event.preventDefault();
- playing=g.id;tick=Date.now();exitArmed=0;
+ playing=g.id;tick=Date.now();
  history.pushState({kaiGame:g.id},'',location.pathname+location.search+location.hash);
  const link=linkOf(g);
  $('#playerbar').innerHTML=button('leave','left',t('게임 목록','Library'),'plain')+'<strong>'+esc(pick(g.title))+'</strong>'+button('help','info',t('게임 도움말','Game help'))+(document.fullscreenEnabled?button('full','full',t('전체 화면','Fullscreen')):'');
