@@ -15,8 +15,8 @@
 <td width="33%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v4.5</p>
-<p>다섯 주사위 중 둘을 맞부딪쳐 연쇄를 만드세요. 세라핀의 회전 베기와 카밀라의 쌍검 연타로 보스를 쓰러뜨리고, 영웅마다 다른 승리 동작을 만나 보세요. 영웅 10명과 몬스터 50종을 골라 전투를 미리 볼 수 있습니다.</p>
+<p>전략 로그라이트 · v4.6</p>
+<p>세라핀과 화룡이 마주 보는 순간부터 첫 수를 준비하세요. 원하는 눈을 잠그면 다음 턴까지 남습니다. 새벽 원정에서 무기를 +5까지 벼리고, 숙련 Lv.5를 달성한 영웅의 각성 모습을 만나 보세요.</p>
 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#showcase">전투 시연</a> · <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>

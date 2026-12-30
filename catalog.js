@@ -1,10 +1,10 @@
 // This list is also the default library order. Each pair contains Korean and English.
 const games=[
- {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.5',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
- line:["두 주사위를 맞부딪쳐 연쇄를 만드세요. 눈발이 휘날리는 광산에서 방패로 공격을 막고, 화룡의 둥지에서 회전 베기를 펼치세요.","Chain dice clashes to strike again. Block a blow in the snowy mines and land a spinning slash in the fire dragon’s nest."],
- guide:["영웅 선택에서 상대를 고르고 시연을 누르세요. 직접 하려면 연습 전투를 누르고 조합표(B)와 충돌 비교(Q)로 두 주사위를 고르세요. 필살기를 쓰거나 바로 옆 쌍을 이어 고르면 연속 공격이 나옵니다.","Pick a hero and opponent, then tap 시연 to watch or 연습 전투 to practice. Open the combo guide (B), compare pairs (Q) and tap 전투 실행 to strike. Use a skill or shift one pair over on the next turn for a flurry."],
- note:["살아있는 전장","The Living Battlefield"],
- update:["영웅 10명이 숨을 고르고 연속 공격과 방어, 회피, 승리 동작을 펼칩니다. 지역 20곳에 날씨와 지면 효과를 추가했습니다. 전투 시연을 멈추고 원하는 장면으로 이동할 수 있습니다.","Ten heroes now breathe, chain attacks, block or dodge, and salute after a boss falls. Watch the weather change across 20 lands. Pause a battle preview and scrub to any moment."]},
+ {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.6',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
+ line:["마음에 드는 눈을 잠가 다음 턴까지 가져가세요. 무기를 벼리고 영웅을 각성시켜 화룡의 둥지에 도전하세요.","Lock the dice you want to keep for your next turn. Temper a weapon, awaken your hero and challenge the fire dragon."],
+ guide:["주사위를 눌러 고정하고 R로 나머지를 굴리세요. 같은 상대와 싸울 때는 다시 누를 때까지 잠금이 유지됩니다. 조합표(B)를 보고 이웃한 두 개를 골라 전투를 실행하세요.","Tap dice to lock them, then press R to reroll the others. A lock lasts until you tap again or face a new foe. Check the combo guide (B), select a pair and tap 전투 실행 to attack."],
+ note:["영웅의 각성","Hero Awakening"],
+ update:["영웅 10명과 상대 50종이 전투 전 화면 양쪽에서 등장합니다. 새벽 원정의 숙련 Lv.5 각성, 무기 25종의 강화 효과와 전설 무기 필살기, 보물 상자 개봉을 추가했습니다. 공격 후에도 잠근 눈이 유지됩니다.","Meet 10 heroes and 50 opponents in a split-screen intro. See each hero awaken at mastery level 5 in the Dawn campaign, upgrade 25 weapons, unleash legendary finishers and open treasure chests. Locked dice now carry over between turns."]},
  {id:'pawn',title:['수상한 전당포','Midnight Pawnshop'],version:'10',genre:['미스터리 · 경영','Mystery · Management'],cover:'games/pawn/media/parcel.webp?v=fb46697091ca',hero:'art/pawn.jpg',url:'games/pawn/index.html?v=10',
  line:['반송된 편지 세 통, 사라진 골목 이름.\n누구에게 먼저 건네야 진실을 들을 수 있을까?','Three returned letters. Street names erased from the map.\nWho should hear from you first?'],
  guide:['제목 화면에서 ‘수취인 불명’ → ‘배달 체험 시작’을 누르세요. 편지의 소인과 옛 주소를 살펴보고 두 지도를 대조해 배달할 곳을 찾으세요. 편지의 주인을 짚고 누구에게 먼저 건넬지 정하세요. 체험은 본편 저장 기록을 바꾸지 않습니다.','Choose 수취인 불명 (Return to Sender), then 배달 체험 시작 to try the case without changing your save. Check each postmark and the old address, compare the two maps, then choose where to deliver the letter and who should receive it. The game is in Korean.'],
