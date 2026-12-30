@@ -1,0 +1,24 @@
+# Public site and approved release assets only.
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.map
+*.zip
+*.7z
+*.bak
+*.log
+*.ts
+*.tsx
+*.psd
+AGENTS.md
+node_modules/
+src/
+tools/
+private/
+tests/
+dist/
+releases/
+.vscode/
+.DS_Store
