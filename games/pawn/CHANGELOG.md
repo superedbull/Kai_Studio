@@ -2,6 +2,21 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V30　두 손님, 하나의 거짓말　2026.12.31
+
+사진관 주인과 대학생이 같은 물건을 두고 다툽니다. 졸업사진 한 귀퉁이는 누가 오려 냈을까요? 무한 경영의 영수증에서 **소유권 대질**을 누르세요. 물건을 사지 않은 날에도 손님의 이야기를 들을 수 있습니다. 새 사건은 영업일마다 한 건씩 맡을 수 있습니다.
+
+- 단골 아홉 명의 사연에서 서로 다른 전당표 번호, 필름 속 시각, 봉인 문양을 가려내세요. 같은 사연이라도 증거와 거짓말한 사람이 달라집니다.
+- 찢긴 전당표를 잇거나, 암실에서 필름을 현상하거나, 밀랍 인장을 복원하세요. 복원된 기록과 맞지 않는 손님을 지목한 뒤 판정을 확정하세요.
+- 진짜 주인을 찾으면 해결 수당과 신뢰를 얻습니다. 물건을 보관하고 있다면 매입 원금을 돌려받고 주인에게 반환할 수도 있습니다.
+- 오판하면 두 거래 뒤 손님의 항의가 도착합니다. 세 장의 사본에서 원본을 찾으면 평판과 신뢰를 일부 회복할 수 있습니다.
+
+제목 화면에서 **두 손님, 하나의 거짓말 → 바로 체험**으로 연습하세요. 체험은 내 가게에 저장되지 않습니다. 하단 메뉴에서 이전 체험도 고를 수 있습니다.
+
+### Two Claimants, One Lie
+
+Investigate nine ownership disputes after a purchase, a refusal or a failed negotiation. Compare the statements, restore a torn receipt, develop a negative or reconstruct a wax seal. Identify the liar and choose whether to return the item. A wrongful accusation triggers an appeal after two more transactions. Pick the genuine record to make amends. The title-screen trial uses a separate practice ledger.
+
 ## V29　사흘 뒤의 약속　2026.12.30
 
 무한 경영에서 손님과의 거래를 마치면 영수증에서 부탁을 받을 수 있습니다. 물건을 거절하거나 흥정이 결렬돼도 괜찮습니다. 비밀을 지킬지 증인을 부를지 약속하세요.
