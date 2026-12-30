@@ -2,6 +2,16 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V24　붉은 실　2026.12.30
+
+방금 나간 손님의 물건을 다음 손님이 알아봤다. 손님 셋을 잇는 여섯 사건과 공개, 비밀 유지, 물건 반환의 선택을 추가했습니다.
+
+영업대에서 첫 거래 후 쪽지를 열고 다음 손님과 전표 번호를 대조하세요. 물건을 보관했다면 돌려줄 수도 있습니다. 제목 화면의 체험은 장부에 저장되지 않습니다. 실제 가게에서는 **무한 경영**에서 이용하세요.
+
+### The Red Thread
+
+A stranger recognizes the last visitor’s belongings. Six linked cases. Reveal the ledger, protect a secret or give the item back. Open a note after the first trade. Match its number with a witness and decide what to do when the messenger arrives. The practice mode is separate from the shop ledger. Gameplay is in Korean.
+
 ## V23　손끝의 감정　2026.12.30
 
 **105만원으로 네 점 중 무엇을 살까요?** 제목 화면에서 **봉인 경매**를 누르세요. 첫 물건에 저울추를 올려 균형을 맞추고, 무게가 기준 범위 안에 드는지 확인하세요. 경쟁자에게 넘기면 다음 물건에 쓸 돈을 아낄 수 있습니다.
