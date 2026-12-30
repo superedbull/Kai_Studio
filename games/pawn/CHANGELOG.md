@@ -2,6 +2,16 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V28　연무항의 내일　2026.12.30
+
+당신이 돌려준 물건 하나가 항구의 내일을 바꾼다. 세 구역이 선택에 따라 바뀌고 항구의 결말이 열립니다. 결말을 본 뒤에도 같은 가게에서 영업을 이어 가세요.
+
+제목의 연무항의 내일 체험에서 세 구역의 미래를 고르세요. 무한 경영의 항구 지도에서 사건, 검문, 공방과 경쟁에 참여할 수 있습니다. 제목 화면의 체험은 장부에 저장되지 않습니다. 실제 가게에서는 **무한 경영**에서 이용하세요.
+
+### A New Dawn for Yeonmu
+
+A single object can change the future of a port. Shape three districts and unlock the port’s endings. Your shop stays open after the credits. Try the city on the title screen. Open 항구 지도 in endless mode for linked cases, identity checks, restoration, rival offers and the city. The practice mode is separate from the shop ledger. Gameplay is in Korean.
+
 ## V27　간판 대결　2026.12.30
 
 맞은편 청류당이 이 손님을 노리고 있다. 어느 가게가 물건을 가져갔는지에 따라 해당 품목의 시세가 달라집니다.
