@@ -2,6 +2,26 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V21　일곱 날의 장부　2026.12.30
+
+**115만 원어치를 팔고 나면 얼마가 남을까요?** 제목에서 **주간 결산 → 체험**을 선택하면 첫 야시장 직전의 가게가 열립니다. **재고 평가**에서 라디오, 녹음기, 자명종의 판매 조건을 비교해 보세요. 세 물건의 원가는 71만 원이고 지금 바로 팔면 100만 원입니다.
+
+1. **주간 결산 → 세 점 판매 준비**를 누르면 야시장에서 확실하게 팔리는 가격표가 붙습니다. 매출 예상액은 115만 원입니다.
+2. **마감하고 다음 날로 → 주간 결산 보기**에서 이번 주 영업이익 3만 원을 확인하세요. 매매차익 44만 원에 감정 수당 6만 원을 더하고, 운영비 35만 원과 도난 손실 12만 원을 뺀 값입니다. 150만 원으로 시작한 가게의 잔액은 153만 원입니다.
+3. **7일** 막대를 누르면 그날의 영업이익 27만 원과 한 주 전체의 차이를 확인할 수 있습니다. 체험은 저장하지 않습니다.
+
+### 내 가게의 장부
+
+- **장부 → 주간 결산**에서 이번 주와 최근 마감한 8주를 넘겨 보세요. 영업손익, 매출, 현금 증감을 골라 날짜별로 비교할 수 있습니다. 현금 증감을 펼치면 매입, 확장, 채용, 긴급 지원과 잔액의 관계를 볼 수 있습니다.
+- **재고 평가**는 물건을 즉시 팔 때를 기준으로 계산합니다. 아직 팔지 않은 물건의 평가손익은 영업손익과 구분됩니다. 차익, 보관 기간, 판매가 순으로 정렬하고 가격표마다 성사 확률과 판매 차익을 비교하세요.
+- **영업 기록**에는 누적 실적, 단골 수첩, 훈장과 최근 거래가 있습니다. **장부 옮기기**는 세 화면 어디에서나 열 수 있습니다. 본편 세 슬롯과 외전, 기존 YM19 경영 기록은 유지됩니다. 이전 버전에 일별 마감 내역이 없다면 확인 가능한 기간만 부분 집계합니다.
+
+### V21　Seven Days in the Ledger
+
+From the title, choose **주간 결산 → 체험** to try a shop on the seventh day without saving. Review the three items, choose **세 점 판매 준비**, close the shop and open **주간 결산 보기**. The shop sold ₩1,150,000 in goods but earned just ₩30,000 for the week. Select any day to see why.
+
+In endless mode, **장부** now lets you compare revenue, operating profit and cash movements across the current week and eight closed weeks. Check inventory at immediate sale prices, sort by potential gain, age or price, and compare tagged offers. Existing records remain compatible. Incomplete older weeks show only the history available. Gameplay is in Korean.
+
 ## V20　항구의 결산일　2026.12.30
 
 **연무항 야시장 → 바로 체험**에서 라디오, 녹음기, 자명종 세 점에 가격표를 붙여 보세요. 세 물건 모두 가장 낮은 가격표를 고르면 야시장 매출 115만 원이 확정됩니다. 시작 잔액 55만 원에 매출을 더하고 운영비 5만 원과 도난 손실 12만 원을 빼면 153만 원으로 다음 날을 맞습니다. 체험은 기존 장부에 저장되지 않습니다.
