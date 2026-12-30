@@ -3755,6 +3755,66 @@ dialog.rl-train,dialog.rl-check,dialog.rl-travel{width:min(94vw,600px)}
 }
 @media(max-width:370px){.rl-agent .rl-face{display:none}.rl-body .rl-agent{grid-template-columns:1fr}.rl-agent strong{grid-column:1}}
 
+/* src/bell.css */
+/* The window of the last bus */
+.convoy-view.be-active{width:min(1000px,96vw);background:linear-gradient(140deg,#152c34,#0c1a24 68%);border-top-color:#ec8d6a}
+.convoy-view.be-active header,.convoy-view.be-active .cv-layout,.convoy-view:not(.be-active) .be-scene{display:none}
+.be-scene{padding:18px 26px 25px}
+.be-main{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:28px;align-items:center}
+.be-top,.be-contact,.be-count,.be-notice,.be-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.be-top{margin-bottom:19px;padding-bottom:12px;border-bottom:1px solid #3c515b;font-size:14px;color:#f9d8a9;font-weight:bold}
+.be-top span,.be-notice{display:flex;align-items:center;gap:12px}
+.be-red{display:inline-block;position:relative;flex:none;width:20px;height:17px;border-radius:50% 50% 26% 26% / 80% 80% 20% 20%;background:radial-gradient(ellipse at 28% 21%,#ffd0a2,#db5740 30%,#8a241c 72%);box-shadow:0 2px #f5daba,0 4px #855145;transform:rotate(-12deg)}
+.be-red:after{content:"";position:absolute;background:#ffe4b8;top:-2px;left:8px;width:4px;height:3px;border-radius:50%}
+.be-notice{justify-content:flex-start;background:#142939;border:1px solid #3f5866;padding:10px 14px;border-radius:7px;font-size:13px;line-height:1.65;color:#c1d9dc}
+.be-notice b{color:#ffda9f}
+.convoy-view .be-link,.convoy-view .be-plain{color:#c6dbe0;border-color:transparent;background:transparent;font-size:14px;padding:7px 10px;min-height:38px}
+.convoy-view .be-link{border-color:#435968}
+.be-left,.be-copy{min-width:0}
+.be-shot{display:block;width:100%;border-radius:6px;aspect-ratio:16/9;object-fit:cover}
+.be-caption{padding:10px 0 0;font-size:13px;color:#c7d8d8;text-align:center}
+.be-copy{display:flex;flex-direction:column;gap:13px}
+.be-copy>small,.be-paper b{color:var(--cv-mint);font-weight:700}
+.be-copy h3{font-size:clamp(21px,2vw,27px);color:#fff4df;line-height:1.38}
+.be-copy p,.be-copy blockquote{font-size:16px;margin:0;line-height:1.7;color:#f0ede4}
+.be-copy blockquote{border-left:2px solid #ed966d;padding:1px 0 1px 15px;color:#ffdcac;font-weight:650}
+.be-contact{font-size:14px;background:#091820;padding:10px 13px;border-radius:5px;color:#c7dada}
+.be-contact b{color:var(--cv-gold);text-align:right}
+.be-paper{padding:12px 16px;background:#132f32;border:1px solid #324e54;border-radius:5px}
+.be-paper p{font-size:14px;margin-top:5px}
+.be-row button{flex:1}
+.convoy-view .be-primary,.convoy-view .be-open{min-height:49px;display:flex;background:#ffc77e;color:#111e27;border-color:#ffc77e;font-weight:bold;gap:9px}
+.convoy-view .be-option,.convoy-view .be-copy button.be-primary{flex-direction:column;line-height:1.36}
+.convoy-view .be-primary small{color:#253137}
+.convoy-view .be-open{background:#562e29;border-color:#bc6952;color:#ffe4c2}
+.be-count{font-size:16px}.be-count strong{font-size:24px;color:#ffce83}
+.be-meter{display:flex;gap:4px}.be-meter i{flex:1;height:5px;border-radius:2px;background:#324956}.be-meter i.on{background:#f4bc76}
+.be-feedback{font-size:14px;color:#acd6ce;min-height:42px}
+.be-tray{border:2px solid #71858b;padding:9px;background:#14202b;box-shadow:inset 0 0 0 4px #233743,0 8px 20px #05090d60;border-radius:21px}
+.be-grid{width:100%;position:relative;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(4,1fr);aspect-ratio:5/4;isolation:isolate;border-radius:10px;background-color:#101f27;background-image:linear-gradient(90deg,#45627368 1px,transparent 1px),linear-gradient(#45627368 1px,transparent 1px),repeating-linear-gradient(90deg,#1c354076 0 3px,transparent 3px 6px);background-size:20% 25%,20% 25%,auto}
+.be-track{display:flex;justify-content:space-between;padding:0 6px 6px;color:#dbddd7;font-size:13px}
+.be-lane{grid-area:2 / 1 / span 1 / span 5;display:flex;align-items:center;justify-content:space-around;text-align:center;overflow:hidden;font-size:clamp(18px,3vw,32px);color:#ffd282;background:repeating-linear-gradient(-45deg,#72502133 0 7px,#da9f381a 7px 14px),#544425;border-block:2px dashed #fbce72;letter-spacing:.19em;white-space:nowrap;z-index:-1}
+.be-color0{--shell:#a96745;--rim:#d29461}.be-color1{--shell:#29837f;--rim:#69b7ab}.be-color2{--shell:#48658f;--rim:#88a6cd}.be-color3{--shell:#85603e;--rim:#b78b5e}.be-color4{--shell:#576a6c;--rim:#a9b6a5}
+.be-bag{display:flex;align-items:stretch;position:relative;margin:4px;--axis:180deg;background:linear-gradient(var(--axis),#fbf9dc18 10%,transparent 18% 22%,#1d1f22cc 22% 28%,transparent 28% 72%,#1d1f22cc 72% 78%,transparent 78% 82%,#171d2350 92%),linear-gradient(115deg,var(--shell),#11192466),var(--shell);border:2px solid var(--rim);border-radius:11px;box-shadow:0 4px 5px #0008,inset 0 0 0 3px #0002,inset 1px 2px 0 #fff3}
+.be-bag:before{content:"";position:absolute;pointer-events:none;inset:44% 26%;border:2px solid #0d1d25a8;border-left-color:#f8efd188;border-radius:3px;background:#27373964}
+.be-bag.be-h:before{inset:26% 44%}
+.be-bag.be-h{--axis:90deg}
+.be-bag.be-v{flex-direction:column}
+.convoy-view button.be-arrow{display:flex;flex:1 1 0%;min-height:0;padding:0;margin:0;border:0;background:none;align-items:center;touch-action:manipulation;color:#fff;position:relative}
+.be-arrow span{font:700 23px/1 Arial;display:grid;place-items:center;background:#0b1b25bd;border:1px solid #f8e7c294;box-shadow:0 1px 3px #0005;border-radius:50%;width:clamp(26px,4vw,38px);height:clamp(26px,4vw,38px)}
+.be-arrow:disabled span{visibility:hidden}
+@media(hover:hover){.convoy-view .be-primary:enabled:hover{background:#ffe1af}.convoy-view .be-arrow:enabled:hover{background:#ffffff16}.be-arrow:hover span{color:#ffe086}}
+@media(max-width:750px){
+ .be-scene{padding:10px 15px 16px}.be-main{grid-template-columns:1fr;gap:13px}.be-copy{gap:10px}.be-copy p,.be-copy blockquote{font-size:14px;line-height:1.6}.be-copy h3{font-size:21px}
+ .be-contact,.be-copy small,.be-top{font-size:13px}.be-top{margin-bottom:12px;padding-bottom:8px}.be-caption{display:none}.be-copy .be-feedback{min-height:0;font-size:13px}
+ .be-left{width:min(100%,425px);margin:auto}.be-tray{padding:6px}.be-count{font-size:14px}.be-bag{margin:3px}.be-track{font-size:11px}
+ .convoy-view .be-primary,.convoy-view .be-option,.be-copy .be-row button,.convoy-view button.be-plain{min-height:44px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .be-copy h3,.be-shot{animation:beFade .34s ease-out both}
+ @keyframes beFade{from{opacity:.35;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+}
+
 </style>
 </head>
   <body>
@@ -3819,7 +3879,7 @@ dialog.rl-train,dialog.rl-check,dialog.rl-travel{width:min(94vw,600px)}
         <nav id="start" aria-label="시작 메뉴"></nav>
       </div>
       <footer class="credits">
-        <span>가상 전쟁 생존극　·　돌아올 자리　1.4</span>
+        <span>가상 전쟁 생존극　·　빨간 자전거 벨　1.5</span>
         <button data-do="credits">지도 출처 · 게임 정보</button>
       </footer>
     </main>
@@ -3846,6 +3906,8 @@ dialog.rl-train,dialog.rl-check,dialog.rl-travel{width:min(94vw,600px)}
     <dialog id="modal" aria-labelledby="heading"></dialog>
     <script type="application/octet-stream" id="iksan72-file-city.gz"></script>
 <script src="./media/city.js"></script>
+
+
 
 
 
@@ -5347,8 +5409,134 @@ function pactView(s,selected){
 return {acceptPact: acceptPact, abandonPact: abandonPact, pactAction: pactAction, finishPact: finishPact, pactTarget: pactTarget, pactAlly: pactAlly, pactBadge: pactBadge, pactSummary: pactSummary, pactView: pactView};
 })();
 
-// src/line.js
+// src/bell.js
 const __iksanM9 = (() => {
+
+// One place in a relief van at the terminus. Its passengers are distinct
+// from the bus manifest. Derive the connection from actual v1.4 history.
+const people={
+ cinema:{name:'한준서',site:'극장',stop:'school',place:'송학초등학교',kin:'여동생',kinTo:'여동생을',quote:'“동생이 맨 앞에 서면 제가 뒤에서 벨을 두 번 울려요. 학교 끝날 때마다 그랬어요.”',dream:'영화관 매표소에서 일하며 자전거 가게를 열 돈을 모으던',after:'새 자전거 가게 첫 영수증에 금액 대신 ‘벨 두 번’이라고 적혀 있었습니다.'},
+ station:{name:'오미란',site:'익산역',stop:'hospital',place:'원광대병원',kin:'아버지',kinTo:'아버지를',quote:'“아버지가 귀가 어두우세요. 그런데 배달 다녀온 제 벨 소리는 기가 막히게 알아요.”',dream:'아버지와 둘이 새벽 빵집을 열고 싶다던',after:'빵집 문에 종 대신 빨간 자전거 벨이 달렸습니다. 첫 빵은 꼭 반으로 갈라 팝니다.'},
+ market:{name:'장태수',site:'남부시장',stop:'market',place:'남부시장',kin:'아내',kinTo:'아내를',quote:'“꽃을 싣고 골목을 돌 때면 아내가 먼저 문을 열어 줬어요. 이 벨 소리만 듣고요.”',dream:'푸드 트럭을 고쳐 꽃집을 만들겠다던',after:'이동 꽃집이 골목으로 돌아왔습니다. 꽃을 고르는 동안 손님들은 벨을 한 번씩 눌러 봅니다.'},
+ shop:{name:'송나경',site:'철물점',stop:'church',place:'마동교회',kin:'언니',kinTo:'언니를',quote:'“언니랑 오래된 자전거를 고치고 있었어요. 이제 이거 하나만 달면 돼요.”',dream:'언니와 자전거로 바다까지 가고 싶다던',after:'엽서 뒷면에 바다를 등진 자전거 사진이 있었습니다. 핸들에 빨간 벨이 보였습니다.'}
+};
+function bellPerson(s){
+ const a=s.reel,r=a?.history?.[1]?.routes;
+ if(a?.round!==2||!a.rescue||!r||!Array.isArray(r.e)||!Array.isArray(r.d))return null;
+ const id=[...r.e,...r.d].find(k=>typeof k==='string'&&Object.hasOwn(people,k));
+ return id?{...people[id],id}:null;
+}
+// A 5x4 luggage bay. Upright bags must leave row 1 clear. Each case
+// moves one cell along its straps. Replay a short log rather than saving
+// geometry or inferred rewards. No real-time limit or pointer precision.
+function setup(s,p){
+ const hard=s.mode==='hard',easy=s.mode==='story';
+ const flip=p.id==='station'||p.id==='market';
+ const cases=(hard?[0,1,4]:[1,4]).map((x,i)=>({x:flip?4-x:x,y:0,v:true,name:['갈색 가방','청록 가방','남색 가방'][i]}));
+ cases.push({x:flip?(easy?2:3):(easy?1:0),y:2,v:false,name:'악기 상자'},{x:flip?0:3,y:3,v:false,name:'공구함'});
+ return {cases,limit:hard?9:easy?10:9};
+}
+const cells=p=>[p.y*5+p.x,p.y*5+p.x+(p.v?5:1)];
+function move(a,k){
+ if(typeof k!=='string'||!/^\d[+-]$/.test(k))return null;
+ const i=Number(k[0]),b=a[i];if(!b)return null;
+ const c={...b},d=k[1]==='+'?1:-1;
+ if(b.v)c.y+=d;else c.x+=d;
+ if(c.x<0||c.y<0||c.x>(c.v?4:3)||c.y>(c.v?2:3))return null;
+ const next=cells(c);
+ if(a.some((o,n)=>n!==i&&cells(o).some(j=>next.includes(j))))return null;
+ const out=a.slice();out[i]=c;return out;
+}
+const clear=a=>a.every(c=>!c.v||c.y===2);
+function solutions(a){
+ const list=[];
+ for(let i=0;i<a.length;i++)for(const sign of ['+','-']){
+   const cmd=i+sign,next=move(a,cmd);
+   if(next)list.push([cmd,next]);
+ }
+ return list;
+}
+function hint(a,remaining){
+ const q=[{a,path:[]}],seen=new Set();
+ for(let j=0;j<q.length;j++){
+   const cur=q[j],key=cur.a.map(c=>c.v?c.y:c.x).join('');
+   if(seen.has(key))continue;
+   seen.add(key);
+   if(clear(cur.a))return cur.path[0];
+   if(cur.path.length<remaining)for(const [k,b] of solutions(cur.a))q.push({a:b,path:[...cur.path,k]});
+ }
+ return '';
+}
+function bellView(s){
+ const identity=bellPerson(s);
+ if(!identity)return null;
+ const {cases,limit}=setup(s,identity),a=s.convoy?.bell;
+ const log=Array.isArray(a?.log)&&a.id===identity.id?a.log.slice(0,limit):[];
+ let pieces=cases;
+ const history=[];
+ for(const key of log){
+   if(clear(pieces))break;
+   const next=move(pieces,key);if(!next)break;
+   pieces=next;history.push(key);
+ }
+ const remaining=limit-history.length,cleared=clear(pieces);
+ const choice=cleared&&['self','kin'].includes(a?.choice)?a.choice:'';
+ const legal=remaining&&!cleared?solutions(pieces).map(v=>v[0]):[];
+ return {identity,limit,history,pieces,legal,remaining,cleared,choice};
+}
+function bellMove(s,cmd){
+ if(!s.convoy||s.convoy.result||s.ended||s.t<54||s.t>69||s.queue?.length||s.town?.pre||s.garage?.trip)return false;
+ const v=bellView(s);
+ if(!v||typeof cmd!=='string')return false;
+ const log=v.history;
+ let choice='';
+ if(cmd==='reset')log.length=0;
+ else if(cmd==='undo'&&log.length)log.pop();
+ else if(v.cleared&&(cmd==='self'||cmd==='kin'))choice=cmd;
+ else {
+   if(cmd==='hint')cmd=hint(v.pieces,v.remaining);
+   if(!v.legal.includes(cmd))return false;
+   log.push(cmd);
+ }
+ s.convoy.bell={id:v.identity.id,log,choice};
+ return true;
+}
+function bellContact(s,v){
+ const p=bellPerson(s);if(!p)return null;
+ const radio=v.radio.includes(p.stop),direct=!radio&&v.path.includes(p.stop);
+ const reached=direct||radio;
+ const story=s.reel.kept?'약속을 지켰습니다.':s.reel.rejoined?'다시 찾아가 사과했습니다.':s.reel.lost?'동료가 떠났습니다.':'이웃이 보증해 주었습니다.';
+ const trust=s.reel.kept||s.reel.rejoined||(!s.reel.lost&&s.trust>=6);
+ return {p,direct,radio,reached,story,trust};
+}
+function bellResult(s,v){
+ const b=bellView(s);
+ if(!v.ready||!b?.choice)return null;
+ const {p,direct,radio,reached,trust}=bellContact(s,v);
+ const share=b.choice==='kin';
+ const ending=share?(reached?'gift':'search'):!reached?'silence':!trust?'family':direct?'wait':'relay';
+ const routes={
+  wait:['두 번 울린 벨','“이 자리는 선생님 거예요. 그날 저를 기다려 주셨잖아요.” 두 번 울린 벨 소리에 멈췄던 승합차 문이 다시 열렸다.','버스를 놓칠까 뛰는 사람이 보이면 지금도 두 번씩 벨을 울립니다.',6,0],
+  relay:['무전 너머의 대답','지원 차량에서 도착했다는 무전이 왔다. “이제 마음이 놓이네요. 이쪽으로 오세요.” 문을 잡은 손이 떨리고 있었다.','무전기에서 흘러나온 그 짧은 대답을 잊지 못했습니다. “도착했어요.”',4,0],
+  family:['내 이름 위에 그은 줄','“미안해요. 이번엔 제 가족부터 챙길게요.” 내 이름을 지운 자리에 가족의 이름을 썼다. 나는 젖은 신발 끈을 다시 묶었다.','내 이름에 줄을 그은 사람에게서 짧은 편지가 왔습니다. “그날 제 손 보셨어요? 너무 떨려서 두 번이나 그었어요.”',0,0],
+  gift:['표를 접어 건넨 밤','내가 건넨 표를 반듯하게 접었다. “가족이랑 같은 차에 타는 게 얼마 만인지 몰라요.” 나는 걸어서 뒤따랐다.','편지에 그날의 승차권이 들어 있었습니다. 뒷면에는 두 사람의 집 주소가 똑같이 적혀 있었습니다.',0,2],
+  search:['열어 둔 문','“그럼 여기서 한 번만 더 불러 볼게요.” 표 뒤에 이름을 써 두었다. 승합차가 떠나도 우리는 정류장에 남아 기다렸다.','그날 함께 사람을 찾던 정류장에 작은 게시판이 생겼습니다. 그 이름 옆에 아직 빈칸이 있습니다.',0,1],
+  silence:['빈자리','대답이 오지 않았다. “아직 못 만났어요. 저 먼저 갈 수는 없잖아요.” 승합차가 마지막 자리를 비운 채 떠났다.','그 뒤로도 그 정류장을 지날 때면 한 번 멈춥니다. 그날 마지막까지 기다리던 사람이 눈에 밟힙니다.',0,0]
+ };
+ const [title,body,extra,hp,bonus]=routes[ending];
+ const year=p.site+'에서 만난 '+p.name+' 씨를 기억합니다. '+(reached?p.after+' ':'')+extra;
+ return {ending,title,body,year,hp,bonus,who:p.name,id:p.id,choice:b.choice,direct,radio};
+}
+function bellYear(s){
+ const r=s.convoy?.result?.bell;
+ return s.hp>0&&typeof r?.year==='string'?r.year:'';
+}
+
+return {bellPerson: bellPerson, bellView: bellView, bellMove: bellMove, bellContact: bellContact, bellResult: bellResult, bellYear: bellYear};
+})();
+
+// src/line.js
+const __iksanM10 = (() => {
 const {residents: residents, whereabouts: whereabouts, inPast: inPast, calm: calm} = __iksanM6;
 
 // One call can be pinned to the city. The other people keep their schedules.
@@ -5434,8 +5622,10 @@ return {calls: calls, answerLine: answerLine, followLine: followLine, passenger:
 })();
 
 // src/convoy.js
-const __iksanM10 = (() => {
-const {passenger: passenger} = __iksanM9;
+const __iksanM11 = (() => {
+const {bellResult: bellResult, bellPerson: bellPerson} = __iksanM9;
+const {passenger: passenger} = __iksanM10;
+
 
 // A schematic for remote dispatch, not a navigation or emergency map.
 // Save just the accepted instructions. Replaying them validates every fare,
@@ -5533,7 +5723,7 @@ function evaluate(s,plan){
 }
 function convoyBadge(s){
  if(s.convoy?.result)return s.convoy.result.saved+'명 대피 · 기록';
- return allowed(s)?(s.convoy?.plan?.length?'노선 이어가기':'마지막 운행 · 3시간'):'';
+ return allowed(s)?(bellPerson(s)?'빨간 자전거 벨 · 3시간':s.convoy?.plan?.length?'노선 이어가기':'마지막 운행 · 3시간'):'';
 }
 function convoySummary(s){
  const r=s.convoy?.result;
@@ -5548,13 +5738,16 @@ function planConvoy(s,cmd){
  const plan=s.convoy?.plan||[];
  const next=cmd==='reset'?[]:cmd==='undo'?plan.slice(0,-1):[...plan,cmd];
  if(!evaluate(s,next).valid)return false;
- s.convoy={plan:next};return true;
+ s.convoy={plan:next,...(s.convoy?.bell?{bell:s.convoy.bell}:{})};return true;
 }
 function convoyAction(s,cmd){
  if(cmd!=='depart'||!allowed(s))return null;
  const v=convoyView(s);
  if(!v.valid||!v.ready||v.saved<=0)return null;
- return {h:3,fx:{bat:-v.bat,trust:1+Number(v.saved>=13)},label:'마지막 버스 · '+v.saved+'명 대피',trip:v};
+ const bell=bellResult(s,v);
+ const fx={bat:-v.bat,trust:1+Number(v.saved>=13)+(bell?.bonus||0)};
+ if(bell?.hp)fx.hp=bell.hp;
+ return {h:3,fx,bell,label:'마지막 버스 · '+v.saved+'명 대피',trip:v};
 }
 function finishConvoy(s,act){
  if(s.convoy?.result)return;
@@ -5569,6 +5762,10 @@ function finishConvoy(s,act){
  const known=passenger(s),personal=known?(v.picked.includes(known.stop)?' '+known.who+'의 목소리가 들렸다. “'+known.yes+'”':' '+known.who+'. 다음 버스를 기다리는 명단에 그 이름이 있었다.'):'';
  const body=main+personal+(s.exchange?.fuel?' 맨 앞자리를 비워 둔 태식 씨가 내가 알아듣게 하차 벨을 한 번 눌렀다.':'')+(missing?' '+missing[1]+'에 남은 '+missing[4]+'명의 이름을 다음 교대자에게 건넸다.':'');
  const r={title,body,saved:v.saved,total,names:v.picked.map(id=>stops[id].name),path:v.path,radio:v.radio,left:v.left,at:s.t};
+ if(act.bell){
+   r.bell=act.bell;
+   s.log.unshift([s.t,'빨간 자전거 벨 · '+act.bell.who+' · '+act.bell.title]);
+ }
  s.convoy.result=r;
  s.convoy.final={here:v.here,valid:true,ready:true,path:v.path,edges:v.edges,picked:v.picked,radio:v.radio,saved:v.saved,total:v.total,fuel:v.fuel,left:v.left,bat:v.bat,bonus:v.bonus};
  s.log.unshift([s.t,'마지막 버스 · '+title+' · '+v.saved+'명 대피']);
@@ -5579,7 +5776,7 @@ return {convoyBadge: convoyBadge, convoySummary: convoySummary, convoyView: conv
 })();
 
 // src/scarcity.js
-const __iksanM11 = (() => {
+const __iksanM12 = (() => {
 
 // Relief deliveries are fictional story events, not live aid locations. The
 // small saved schedule is the opt-in marker. Existing v1 saves keep v1 rules.
@@ -5691,7 +5888,7 @@ return {scheduleRelief: scheduleRelief, reliefRation: reliefRation, reliefWork: 
 })();
 
 // src/watchstory.js
-const __iksanM12 = (() => {
+const __iksanM13 = (() => {
 
 // Each way out has three independent witnesses. Nothing in the other three
 // clues assumes that the player recovered a keepsake or found a relative.
@@ -5839,7 +6036,7 @@ return {watchStory: watchStory};
 })();
 
 // src/afterhall.js
-const __iksanM13 = (() => {
+const __iksanM14 = (() => {
 
 // Radio calls, objects and six-hour follow-ups. Each supply response also
 // works if the player left the keepsake behind, and vice versa.
@@ -5932,7 +6129,7 @@ return {hallStory: hallStory, hallEcho: hallEcho};
 })();
 
 // src/tablescript.js
-const __iksanM14 = (() => {
+const __iksanM15 = (() => {
 
 // The shelter does not know whether relatives have been found. These stories
 // depend only on the recovered object and what happened at this table.
@@ -6044,9 +6241,9 @@ return {tableNote: tableNote, tableStory: tableStory};
 })();
 
 // src/table.js
-const __iksanM15 = (() => {
-const {hallStory: hallStory, hallEcho: hallEcho} = __iksanM13;
-const {tableStory: tableStory, tableNote: tableNote} = __iksanM14;
+const __iksanM16 = (() => {
+const {hallStory: hallStory, hallEcho: hallEcho} = __iksanM14;
+const {tableStory: tableStory, tableNote: tableNote} = __iksanM15;
 const {calm: calm, inPast: inPast} = __iksanM6;
 
 
@@ -6291,10 +6488,10 @@ return {enterDinner: enterDinner, tableView: tableView, editDinner: editDinner, 
 })();
 
 // src/watch.js
-const __iksanM16 = (() => {
-const {watchStory: watchStory} = __iksanM12;
-const {dinnerDemo: dinnerDemo, enterDinner: enterDinner, editDinner: editDinner, dinnerAction: dinnerAction, finishDinner: finishDinner} = __iksanM15;
-const {hallStory: hallStory} = __iksanM13;
+const __iksanM17 = (() => {
+const {watchStory: watchStory} = __iksanM13;
+const {dinnerDemo: dinnerDemo, enterDinner: enterDinner, editDinner: editDinner, dinnerAction: dinnerAction, finishDinner: finishDinner} = __iksanM16;
+const {hallStory: hallStory} = __iksanM14;
 const {calm: calm, inPast: inPast} = __iksanM6;
 
 
@@ -6490,8 +6687,8 @@ return {watchBadge: watchBadge, enterWatch: enterWatch, watchView: watchView, ed
 })();
 
 // src/hall.js
-const __iksanM17 = (() => {
-const {hallStory: hallStory, hallEcho: hallEcho} = __iksanM13;
+const __iksanM18 = (() => {
+const {hallStory: hallStory, hallEcho: hallEcho} = __iksanM14;
 const {inPast: inPast, calm: calm} = __iksanM6;
 
 
@@ -6704,7 +6901,7 @@ return {hallSites: hallSites, hallGoods: hallGoods, hallPlan: hallPlan, hallDist
 })();
 
 // src/haul.js
-const __iksanM18 = (() => {
+const __iksanM19 = (() => {
 
 // A 4-column satchel. Persist geometry only; all rewards are reconstructed
 // from the encounter's original supply list, never from the UI's totals.
@@ -7060,8 +7257,8 @@ return {makeHaul: makeHaul, tallyHaul: tallyHaul, drawHaul: drawHaul, openHaul: 
 })();
 
 // src/shift.js
-const __iksanM19 = (() => {
-const {tallyHaul: tallyHaul} = __iksanM18;
+const __iksanM20 = (() => {
+const {tallyHaul: tallyHaul} = __iksanM19;
 const {calm: calm, inPast: inPast} = __iksanM6;
 
 
@@ -7332,7 +7529,7 @@ return {shiftJournal: shiftJournal, shiftView: shiftView, shiftAction: shiftActi
 })();
 
 // src/life.js
-const __iksanM20 = (() => {
+const __iksanM21 = (() => {
 
 const profiles = {
   driver:{label:'도윤 · 버스 기사', age:'31세 남성', name:'도윤', art:'alone', role:'밤길에 익숙해 이동 체력 소모가 2 줄어듭니다.',
@@ -7380,7 +7577,7 @@ return {profiles: profiles, child: child, tavern: tavern, identity: identity, tr
 })();
 
 // src/crisis.js
-const __iksanM21 = (() => {
+const __iksanM22 = (() => {
 
 // Fictional sectors, keyed to the twelve story destinations.
 const outages = {
@@ -7447,11 +7644,11 @@ return {outages: outages, withoutPower: withoutPower, backup: backup, supplies: 
 })();
 
 // src/base.js
-const __iksanM22 = (() => {
-const {hallStory: hallStory} = __iksanM13;
-const {child: child} = __iksanM20;
+const __iksanM23 = (() => {
+const {hallStory: hallStory} = __iksanM14;
+const {child: child} = __iksanM21;
 const {inPast: inPast, calm: calm} = __iksanM6;
-const {withoutPower: withoutPower} = __iksanM21;
+const {withoutPower: withoutPower} = __iksanM22;
 
 
 
@@ -7653,7 +7850,7 @@ return {sites: sites, fixtures: fixtures, guests: guests, litBase: litBase, base
 })();
 
 // src/child.js
-const __iksanM23 = (() => {
+const __iksanM24 = (() => {
 
 // Two young narrators. Their drawings and recordings can travel without them.
 function scene(title, art, speaker, body, line, choices) {
@@ -7879,7 +8076,7 @@ return {childChapter: childChapter, childEnd: childEnd};
 })();
 
 // src/tavern.js
-const __iksanM24 = (() => {
+const __iksanM25 = (() => {
 
 // 해원은 두 이력 모두 영등동 잔등의 마지막 근무자다.
 // 첫 직업은 말투와 인연을 바꾼다. 새 역할은 체육관에서 본인이 고른다.
@@ -8105,7 +8302,7 @@ return {tavernChapter: tavernChapter, tavernEnd: tavernEnd};
 })();
 
 // src/shadow.js
-const __iksanM25 = (() => {
+const __iksanM26 = (() => {
 
 // Power in the shadow economy comes at the cost of relationships.
 const fork = (text,fx,result,reply,ethics,set={}) => ({text,fx,result,reply,ethics,set});
@@ -8153,11 +8350,11 @@ return {tempt: tempt, underworld: underworld};
 })();
 
 // src/command.js
-const __iksanM26 = (() => {
-const {child: child, tavern: tavern, profiles: profiles} = __iksanM20;
-const {childChapter: childChapter, childEnd: childEnd} = __iksanM23;
-const {tavernChapter: tavernChapter, tavernEnd: tavernEnd} = __iksanM24;
-const {tempt: tempt, underworld: underworld} = __iksanM25;
+const __iksanM27 = (() => {
+const {child: child, tavern: tavern, profiles: profiles} = __iksanM21;
+const {childChapter: childChapter, childEnd: childEnd} = __iksanM24;
+const {tavernChapter: tavernChapter, tavernEnd: tavernEnd} = __iksanM25;
+const {tempt: tempt, underworld: underworld} = __iksanM26;
 
 
 
@@ -8331,9 +8528,9 @@ return {milestones: milestones, crewGoal: crewGoal, crewTask: crewTask, headcoun
 })();
 
 // src/garage.js
-const __iksanM27 = (() => {
-const {child: child} = __iksanM20;
-const {headcount: headcount} = __iksanM26;
+const __iksanM28 = (() => {
+const {child: child} = __iksanM21;
+const {headcount: headcount} = __iksanM27;
 const {district: district} = __iksanM7;
 
 
@@ -8443,7 +8640,7 @@ return {cars: cars, rides: rides, garage: garage, seats: seats, riders: riders, 
 })();
 
 // src/episodes.js
-const __iksanM28 = (() => {
+const __iksanM29 = (() => {
 
 // A reply always belongs to the original speaker. Each follow-up is a
 // separate encounter so it can arrive after the family has moved on.
@@ -8728,7 +8925,7 @@ return {episodes: episodes};
 })();
 
 // src/family.js
-const __iksanM29 = (() => {
+const __iksanM30 = (() => {
 
 // Each conversation happens whether or not the family has reunited.
 const familyStory = [
@@ -8783,27 +8980,27 @@ return {familyStory: familyStory};
 })();
 
 // src/game.js
-const __iksanM30 = (() => {
+const __iksanM31 = (() => {
 const {reelAction: reelAction, finishReel: finishReel} = __iksanM1;
 const {exchangeAction: exchangeAction, finishExchange: finishExchange} = __iksanM2;
 const {suitAction: suitAction, settleSuit: settleSuit, tickSuit: tickSuit} = __iksanM3;
 const {initStars: initStars, starAction: starAction, finishStars: finishStars, tickStars: tickStars} = __iksanM4;
 const {pactAction: pactAction, finishPact: finishPact} = __iksanM8;
-const {convoyAction: convoyAction, finishConvoy: finishConvoy} = __iksanM10;
-const {followLine: followLine} = __iksanM9;
-const {scheduleRelief: scheduleRelief, reliefForecast: reliefForecast, reliefRation: reliefRation, reliefWork: reliefWork, truckAction: truckAction, receiveRelief: receiveRelief} = __iksanM11;
-const {watchAction: watchAction, finishWatch: finishWatch, updateWatch: updateWatch} = __iksanM16;
-const {dinnerAction: dinnerAction, finishDinner: finishDinner} = __iksanM15;
-const {hallAction: hallAction, finishHall: finishHall, radioAfter: radioAfter} = __iksanM17;
-const {shiftAction: shiftAction, finishShift: finishShift, updateShift: updateShift} = __iksanM19;
-const {baseAction: baseAction, finishBase: finishBase, updateBase: updateBase} = __iksanM22;
-const {carAction: carAction, finishCar: finishCar} = __iksanM27;
+const {convoyAction: convoyAction, finishConvoy: finishConvoy} = __iksanM11;
+const {followLine: followLine} = __iksanM10;
+const {scheduleRelief: scheduleRelief, reliefForecast: reliefForecast, reliefRation: reliefRation, reliefWork: reliefWork, truckAction: truckAction, receiveRelief: receiveRelief} = __iksanM12;
+const {watchAction: watchAction, finishWatch: finishWatch, updateWatch: updateWatch} = __iksanM17;
+const {dinnerAction: dinnerAction, finishDinner: finishDinner} = __iksanM16;
+const {hallAction: hallAction, finishHall: finishHall, radioAfter: radioAfter} = __iksanM18;
+const {shiftAction: shiftAction, finishShift: finishShift, updateShift: updateShift} = __iksanM20;
+const {baseAction: baseAction, finishBase: finishBase, updateBase: updateBase} = __iksanM23;
+const {carAction: carAction, finishCar: finishCar} = __iksanM28;
 const {prepareTown: prepareTown, inPast: inPast, updateTown: updateTown, conversation: conversation, remember: remember, calm: calm} = __iksanM6;
-const {child: child} = __iksanM20;
-const {newCrew: newCrew, crewGoal: crewGoal, crewTask: crewTask, crewEnd: crewEnd, headcount: headcount, progress: progress, orders: orders, chapter: chapter} = __iksanM26;
-const {detour: detour, supplies: supplies, outages: outages} = __iksanM21;
-const {episodes: episodes} = __iksanM28;
-const {familyStory: familyStory} = __iksanM29;
+const {child: child} = __iksanM21;
+const {newCrew: newCrew, crewGoal: crewGoal, crewTask: crewTask, crewEnd: crewEnd, headcount: headcount, progress: progress, orders: orders, chapter: chapter} = __iksanM27;
+const {detour: detour, supplies: supplies, outages: outages} = __iksanM22;
+const {episodes: episodes} = __iksanM29;
+const {familyStory: familyStory} = __iksanM30;
 const {district: district, workAction: workAction, finishWork: finishWork, communityStory: communityStory, recordCommunity: recordCommunity, updateCommunity: updateCommunity} = __iksanM7;
 
 
@@ -9445,7 +9642,7 @@ return {};
 })();
 
 // src/drive.js
-const __iksanM31 = (() => {
+const __iksanM32 = (() => {
 
 // The city uses metres, +x east and +z south. Positive yaw turns clockwise.
 const lengthOf=(a,b)=>Math.hypot(b.x-a.x,b.z-a.z);
@@ -9723,7 +9920,7 @@ return {createRoads: createRoads};
 })();
 
 // src/footpaths.js
-const __iksanM32 = (() => {
+const __iksanM33 = (() => {
 
 // World metres, same limits and axes as the outdoor camera. Collision always
 // uses original footprint vertices (packed in quarter-metres), not the routing grid.
@@ -10011,7 +10208,7 @@ return {createFootpaths: createFootpaths};
 })();
 
 // src/street.js
-const __iksanM33 = (() => {
+const __iksanM34 = (() => {
 
 // Street distances are metres. Source polylines are stored in quarter-metres.
 const limit = n => Math.min(1, Math.max(0, n));
@@ -10681,11 +10878,11 @@ return {createStreet: createStreet};
 })();
 
 // src/map.js
-const __iksanM34 = (() => {
-const {createRoads: createRoads} = __iksanM31;
-const {createFootpaths: createFootpaths} = __iksanM32;
-const {createStreet: createStreet} = __iksanM33;
-const {grid: grid} = __iksanM21;
+const __iksanM35 = (() => {
+const {createRoads: createRoads} = __iksanM32;
+const {createFootpaths: createFootpaths} = __iksanM33;
+const {createStreet: createStreet} = __iksanM34;
+const {grid: grid} = __iksanM22;
 
 
 
@@ -11602,7 +11799,7 @@ return {};
 })();
 
 // src/camera.js
-const __iksanM35 = (() => {
+const __iksanM36 = (() => {
 const {callers: callers, missed: missed, remaining: remaining} = __iksanM2;
 const {keys: keys, residents: residents, whereabouts: whereabouts, inPast: inPast} = __iksanM6;
 
@@ -12224,7 +12421,7 @@ return {};
 })();
 
 // src/reelmap.js
-const __iksanM36 = (() => {
+const __iksanM37 = (() => {
 
 // Schematic, not a navigation map. Each road doubles as its own route geometry.
 const stops={
@@ -12327,9 +12524,9 @@ return {reelMap: reelMap};
 })();
 
 // src/reelview.js
-const __iksanM37 = (() => {
+const __iksanM38 = (() => {
 const {startReel: startReel, reelDemo: reelDemo, reelOpen: reelOpen, reelLate: reelLate, reelNames: reelNames, stops14: stops14, roleBonus: roleBonus, reelRole: reelRole, routePlan: routePlan, plan14: plan14, reelYear: reelYear} = __iksanM1;
-const {reelMap: reelMap} = __iksanM36;
+const {reelMap: reelMap} = __iksanM37;
 
 
 
@@ -12425,13 +12622,13 @@ function ending(s,demo){
  '<div class="rl-grade"><b>'+talent(a.skill)+'로 성장</b><span>'+perk(a.skill)+'</span></div>'+
  '<div class="rl-tip">은채의 믿음 '+a.trust.e+'/5　·　도현의 믿음 '+a.trust.d+'/5　·　'+today(a.history[1].fx)+'</div>'+
  (demo?'<div class="rl-after"><b>1년 뒤</b><p>'+reelYear(s)+'</p></div>':'<p class="rl-foot">생존하면 1년 뒤 편지에서 뒷이야기를 읽을 수 있습니다.</p>')+
- '<div class="rl-buttons">'+(demo?key('exit','체험 마치기')+key('retry','다른 약속으로 다시','rl-main'):key('leave','지도로 돌아가기','rl-main'))+'</div>';
+ '<div class="rl-buttons">'+(demo?key('exit','체험 마치기')+key('retry','다른 약속으로 다시')+key('bell','막차로 이어서','rl-main'):key('leave','지도로 돌아가기','rl-main'))+'</div>';
 }
 function travel(a){
  const row=a.history[a.round-1];
  return reelMap({round:a.round-1,selected:'e',routes:row.routes,play:true})+'<div class="rl-buttons">'+key('arrive','귀환 기록 보기','rl-main')+'</div>';
 }
-function reelUI({modal,get,trial,allowed,visible,openDialog,save,draw,send,exit,close,sound}){
+function reelUI({modal,get,trial,allowed,visible,openDialog,save,draw,send,exit,close,sound,followBus}){
  let view='',timer=null,anim=null;
  const clear=()=>{if(timer!==null)clearTimeout(timer);timer=null};
  function render(next,feedback='',focus=''){
@@ -12464,6 +12661,7 @@ function reelUI({modal,get,trial,allowed,visible,openDialog,save,draw,send,exit,
    const s=get(),a=s.reel;
    if(cmd==='leave')return close();
    if(cmd==='exit'&&trial())return exit();
+   if(cmd==='bell'&&trial()&&a.demo&&view==='end')return followBus();
    if(cmd==='retry'&&trial()&&a.demo&&view==='end'){reelDemo(s);return show()}
    if(cmd==='arrive'&&view==='travel')return arrive();
    if(view==='intro'&&cmd.startsWith('promise-')&&routePlan(s,cmd)){save();return render('board')}
@@ -12490,7 +12688,7 @@ return {reelTab: reelTab, reelUI: reelUI};
 })();
 
 // src/exchangeview.js
-const __iksanM38 = (() => {
+const __iksanM39 = (() => {
 const {callers: callers, assistantAt: assistantAt, partner: partner, openHours: openHours, remaining: remaining, remote: remote, connect: connect, unpin: unpin, startExchange: startExchange, circuit: circuit, missed: missed, exchangeYear: exchangeYear} = __iksanM2;
 
 const shot=__asset("exchange.png").url;
@@ -12718,7 +12916,7 @@ return {exchangeTab: exchangeTab, exchangeUI: exchangeUI};
 })();
 
 // src/walker.js
-const __iksanM39 = (() => {
+const __iksanM40 = (() => {
 
 // Local coordinates are in 64ths of the requested figure height. The origin
 // stays planted at the feet, even on a camera turn, a breath or a step.
@@ -13029,9 +13227,9 @@ return {drawWalker: drawWalker};
 })();
 
 // src/suitview.js
-const __iksanM40 = (() => {
+const __iksanM41 = (() => {
 const {cart: cart, corner: corner, tent: tent, stub: stub, gap: gap, owner: owner, suitReply: suitReply, meetOwner: meetOwner, ready: ready} = __iksanM3;
-const {drawWalker: drawWalker} = __iksanM39;
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 
@@ -13184,7 +13382,7 @@ return {suitEvent: suitEvent, suitHUD: suitHUD, drawSuit: drawSuit};
 })();
 
 // src/starsview.js
-const __iksanM41 = (() => {
+const __iksanM42 = (() => {
 const {starBadge: starBadge, starState: starState, helper: helper, errands: errands} = __iksanM4;
 
 const btn=(id,txt,style='secondary',off=false)=>'<button type="button" data-do="'+id+'" class="'+style+'"'+(off?' disabled':'')+'>'+txt+'</button>';
@@ -13270,7 +13468,7 @@ return {starPanel: starPanel, reliefPage: reliefPage, starsPage: starsPage, conf
 })();
 
 // src/starboard.js
-const __iksanM42 = (() => {
+const __iksanM43 = (() => {
 
 // The broken gold pencil trail is the back of a missing-person photograph.
 // Paths are indexed row-major. Each piece has two ends and can only rotate.
@@ -13451,8 +13649,8 @@ return {starPreview: starPreview, openStarboard: openStarboard};
 })();
 
 // src/scenes.js
-const __iksanM43 = (() => {
-const {cast: cast, rank: rank, headcount: headcount} = __iksanM26;
+const __iksanM44 = (() => {
+const {cast: cast, rank: rank, headcount: headcount} = __iksanM27;
 
 
 const scenes = {
@@ -13527,7 +13725,7 @@ return {art: art, portrait: portrait, speech: speech, scene: scene, members: mem
 })();
 
 // src/convoyart.js
-const __iksanM44 = (() => {
+const __iksanM45 = (() => {
 
 // Hand-drawn night dispatch diagram. Coordinates deliberately stay fixed
 // between touches, even when a new connection is selected.
@@ -13709,11 +13907,11 @@ return {drawConvoy: drawConvoy};
 })();
 
 // src/exhibit.js
-const __iksanM45 = (() => {
-const {art: art} = __iksanM43;
-const {passenger: passenger, letterLine: letterLine} = __iksanM9;
-const {planConvoy: planConvoy, convoyView: convoyView, convoyAction: convoyAction, finishConvoy: finishConvoy} = __iksanM10;
-const {drawConvoy: drawConvoy} = __iksanM44;
+const __iksanM46 = (() => {
+const {art: art} = __iksanM44;
+const {passenger: passenger, letterLine: letterLine} = __iksanM10;
+const {planConvoy: planConvoy, convoyView: convoyView, convoyAction: convoyAction, finishConvoy: finishConvoy} = __iksanM11;
+const {drawConvoy: drawConvoy} = __iksanM45;
 
 
 
@@ -13794,12 +13992,14 @@ return {exhibit: exhibit};
 })();
 
 // src/legacy.js
-const __iksanM46 = (() => {
+const __iksanM47 = (() => {
+const {bellYear: bellYear} = __iksanM9;
 const {reelYear: reelYear} = __iksanM1;
 const {exchangeYear: exchangeYear} = __iksanM2;
 const {suitYear: suitYear} = __iksanM3;
 const {starKeepsake: starKeepsake} = __iksanM4;
-const {profiles: profiles} = __iksanM20;
+const {profiles: profiles} = __iksanM21;
+
 
 
 
@@ -13940,7 +14140,7 @@ function echo(s){
 function legacy(s){
  const role=s.crew?.profile||'family',profile=profiles[role],id=shelf(s,role);
  const [sub,month,year]=note(s,role,id);
- return {...byId[id],sub,month:[month,echo(s)].filter(Boolean).join(' '),year:[year,starKeepsake(s),suitYear(s),exchangeYear(s),reelYear(s)].filter(Boolean).join(' '),
+ return {...byId[id],sub,month:[month,echo(s)].filter(Boolean).join(' '),year:[year,starKeepsake(s),suitYear(s),exchangeYear(s),reelYear(s),bellYear(s)].filter(Boolean).join(' '),
    object:objects[id]||objects[role],question:questions[id],trace:memento(s),
    dream:profile.dream,route:profile.label};
 }
@@ -13949,13 +14149,13 @@ return {legacyList: legacyList, legacy: legacy};
 })();
 
 // src/edition.js
-const __iksanM47 = (() => {
-const {legacy: legacy, legacyList: legacyList} = __iksanM46;
-const {calls: calls, letterLine: letterLine, lineBadge: lineBadge, passenger: passenger} = __iksanM9;
+const __iksanM48 = (() => {
+const {legacy: legacy, legacyList: legacyList} = __iksanM47;
+const {calls: calls, letterLine: letterLine, lineBadge: lineBadge, passenger: passenger} = __iksanM10;
 const {residents: residents} = __iksanM6;
-const {portrait: portrait} = __iksanM43;
+const {portrait: portrait} = __iksanM44;
 const {pactBadge: pactBadge, pactSummary: pactSummary} = __iksanM8;
-const {convoyBadge: convoyBadge, convoySummary: convoySummary} = __iksanM10;
+const {convoyBadge: convoyBadge, convoySummary: convoySummary} = __iksanM11;
 
 
 
@@ -14033,7 +14233,7 @@ function phone(s){
  '<p class="ed-hint">'+(left?left+'시간 안에 만나세요.':'지금이 마지막 기회입니다.')+'</p>'+actions(s.loc===a.loc?'encounter:'+a.id:'go:'+a.loc,s.loc===a.loc?d.name+' 만나기':place(a.loc)+' 경로 보기','primary wide'))+'</div>';
 }
 function chapters(){
- const titles=[['testreel','돌아올 자리','은채와 도현의 경로를 정하고 약속 지키기'],['testexchange','한 통만 더','둘째 날의 교환대와 셋째 날 직접 전하는 쪽지'],['testsuit','37번 양복','세탁소 정희 씨와 직접 걸으며 면접복 배달하기'],['teststars','별 두 개','찢어진 사진을 맞추고 이웃에게 방송 부탁하기'],['guest:start','두 번째 손님','수빈의 첫 전시부터 막차와 1년 뒤 편지까지'],['testconvoy','마지막 버스','정류장을 잇고 사람들을 태우기'],['testpact','세 곳의 부탁','동맹을 맺고 익산에서 물자 전하기'],['testwatch','창고 조사 체험','사라진 사람의 행선지 추리하기'],['testtable','저녁 식탁 체험','세 사람 앞에 놓인 두 끼분'],['testhall','현장 구조 체험','손전등으로 무너진 실내 탐색'],['testdrive','운전 체험','도로를 따라 직접 이동'],['testbase','거점 체험','머물 장소 고치기'],['testshift','이웃 교대','동료 배치와 가방 정리'],['tour','거리 걷기','익산 골목과 건물 안 걷기'],['demo','45초 수색','비상 가방에 넣을 물품 찾기']];
+ const titles=[['testbell','빨간 자전거 벨','막차의 짐을 옮기고 마지막 한 자리 부탁하기'],['testreel','돌아올 자리','은채와 도현의 경로를 정하고 약속 지키기'],['testexchange','한 통만 더','둘째 날의 교환대와 셋째 날 직접 전하는 쪽지'],['testsuit','37번 양복','세탁소 정희 씨와 직접 걸으며 면접복 배달하기'],['teststars','별 두 개','찢어진 사진을 맞추고 이웃에게 방송 부탁하기'],['guest:start','두 번째 손님','수빈의 첫 전시부터 막차와 1년 뒤 편지까지'],['testconvoy','마지막 버스','정류장을 잇고 사람들을 태우기'],['testpact','세 곳의 부탁','동맹을 맺고 익산에서 물자 전하기'],['testwatch','창고 조사 체험','사라진 사람의 행선지 추리하기'],['testtable','저녁 식탁 체험','세 사람 앞에 놓인 두 끼분'],['testhall','현장 구조 체험','손전등으로 무너진 실내 탐색'],['testdrive','운전 체험','도로를 따라 직접 이동'],['testbase','거점 체험','머물 장소 고치기'],['testshift','이웃 교대','동료 배치와 가방 정리'],['tour','거리 걷기','익산 골목과 건물 안 걷기'],['demo','45초 수색','비상 가방에 넣을 물품 찾기']];
  return '<p class="ed-copy">체험은 본편 저장 기록을 바꾸지 않습니다. 지도 메뉴에서 첫 화면으로 돌아올 수 있습니다.</p><div class="ed-demos">'+titles.map(([cmd,h,t])=>actions(cmd,'<span><b>'+h+'</b><small>'+t+'</small></span><strong>›</strong>')).join('')+'</div>';
 }
 
@@ -14041,7 +14241,7 @@ return {letterCount: letterCount, saveLetter: saveLetter, lettersMenu: lettersMe
 })();
 
 // src/pactview.js
-const __iksanM48 = (() => {
+const __iksanM49 = (() => {
 const {pactView: pactView, acceptPact: acceptPact, abandonPact: abandonPact} = __iksanM8;
 
 
@@ -14184,11 +14384,94 @@ function openPact({s,onAction,onChange,onExit,onMap}){
 return {openPact: openPact};
 })();
 
+// src/bellview.js
+const __iksanM50 = (() => {
+const {bellView: bellView, bellContact: bellContact} = __iksanM9;
+
+
+const photo=()=> __asset("bell.png").url,seat=()=> __asset("seat.png").url;
+const esc=t=>String(t??'').replace(/[&<>"']/g,k=>'&#'+k.charCodeAt(0)+';');
+const btn=(id,label,cl='',no=false)=>'<button type="button" data-convoy="bell:'+id+'" class="'+cl+'"'+(no?' disabled':'')+'>'+label+'</button>';
+const red='<i aria-hidden="true" class="be-red"></i>';
+function art(empty){
+ return '<img class="be-shot" src="'+(empty?seat():photo())+'" alt="'+(empty?'접은 승차권과 빨간 벨만 남은 빈자리':'막차 문 앞에서 빨간 자전거 벨을 건네는 은채')+'">';
+}
+function bellNotice(s,v){
+ const q=bellContact(s,v);if(!q)return '';
+ const {p,direct,radio}=q;
+ return '<div class="be-notice">'+red+'<div><b>'+p.name+' 씨의 '+p.kin+'</b>　'+p.place+'<br>'+(direct?'함께 탑승할 수 있습니다.':radio?'지원 차량으로 이동합니다.':'버스나 무전으로 가족을 만나게 해 주세요.')+'</div></div>';
+}
+function bellButton(s,v){
+ const b=bellView(s);
+ if(!b||!v.ready||!v.valid)return '';
+ return btn('open',red+(b.choice?'마지막 자리 · 선택 바꾸기':b.cleared?'마지막 자리 정하기':b.history.length?'통로 정리 이어서':'빨간 자전거 벨 · 통로 정리'),'be-open');
+}
+function grid(b){
+ const contents=b.pieces.map((p,i)=>{
+  const v=p.v;
+  const directions=v?[['−','위','↑'],['+','아래','↓']]:[['−','왼쪽','←'],['+','오른쪽','→']];
+  const buttons=directions.map(([sym,word,arrow],j)=>{
+   const cmd=i+(j?'+':'-'),off=!b.legal.includes(cmd);
+   return '<button class="be-arrow" aria-label="'+p.name+' '+word+' 한 칸" data-convoy="bell:'+cmd+'"'+(off?' disabled':'')+'><span>'+arrow+'</span></button>';
+  }).join('');
+  return '<div class="be-bag be-'+(v?'v':'h')+' be-color'+(v?i:3+p.y-2)+'" style="grid-area:'+(p.y+1)+' / '+(p.x+1)+' / span '+(v?2:1)+' / span '+(v?1:2)+'">'+buttons+'</div>';
+ }).join('');
+ return '<div class="be-tray"><div class="be-track"><span>뒷문</span><span>앞문</span></div><div class="be-grid" role="group" aria-label="버스 짐 옮기기">'+
+  '<div class="be-lane" aria-hidden="true">›　›　›　›　›　›</div>'+contents+'</div></div>';
+}
+function bellScene(s,v,page,demo,warn){
+ const b=bellView(s),q=bellContact(s,v),p=q.p,r=v.result?.bell;
+ const empty=s.reel.lost==='e',status=q.direct?'버스에 함께 탑승':q.radio?'지원 차량으로 이동':'현재 노선에 없음';
+ const top='<div class="be-top"><span>'+red+'막차　/　'+(demo?'장면 체험':'중앙체육공원')+'</span>'+btn('route','버스 노선 보기','be-link')+'</div>';
+ const intro=page==='story',play=page==='play',final=page==='end';
+ const pic=play?grid(b):art(final?(empty||(!s.reel.lost&&['silence','family','search'].includes(r.ending))):empty);
+ const who='<div class="be-contact">'+p.place+'　·　'+p.kin+'<b>'+status+'</b></div>';
+ let right='';
+ if(intro){
+   right='<small>두 번째 수색　/　'+p.site+'</small><h3>빨간 자전거 벨</h3>'+
+    '<p>'+p.dream+' '+p.name+' 씨다. 수색대가 데려온 그 사람이 이번엔 막차 문을 잡고 있다.</p>'+
+    '<blockquote>'+p.quote+'</blockquote>'+who+
+    '<p>종점에서 갈아탈 승합차에 한 자리만 남았다. 통로의 짐을 치우고 누구에게 표를 줄지 이야기하자.</p>'+
+    btn('play','버스 통로 비우기　→','be-primary')+
+    (demo&&!s.bellLinked?btn('past',s.reel.kept?'약속을 어긴 날로 바꿔 보기':'약속을 지킨 날로 바꿔 보기','be-plain'):'');
+ }else if(play){
+   const n=b.pieces.filter(c=>c.v&&c.y<2).length;
+   right='<small>버스 안　/　통로에 남은 짐 '+n+'개</small><h3>노란 길을 비워 주세요</h3>'+
+    '<p>짐에 표시된 화살표를 누르면 한 칸씩 움직입니다. 가로로 놓인 상자를 먼저 밀어 보세요.</p>'+
+    '<div class="be-count">남은 이동 <strong>'+b.remaining+'<small> / '+b.limit+'</small></strong></div>'+
+    '<div class="be-meter">'+Array.from({length:b.limit},(_,i)=>'<i class="'+(i<b.remaining?'on':'')+'"></i>').join('')+'</div>'+
+    '<div class="be-feedback" role="status">'+(!b.remaining?'이동을 다 썼습니다. 한 수를 되돌리거나 다시 놓아 보세요.':warn||'노란 줄을 가로지른 가방을 모두 아래로 옮기세요.')+'</div>'+
+    '<div class="be-row">'+btn('undo','한 수 취소','',!b.history.length)+btn('reset','처음 배치','',!b.history.length)+'</div>'+
+    btn('hint','도움 받기 · 한 칸 이동','be-plain',!b.remaining);
+ }else if(final){
+   const perk=r.hp?'체력 +'+r.hp:r.bonus?'신뢰 +'+r.bonus:'추가 보상 없음';
+   right='<small>'+esc(r.who)+'　/　'+v.saved+'명 대피</small><h3>'+esc(r.title)+'</h3><p>'+esc(r.body)+'</p>'+
+    '<div class="be-contact">승합차의 마지막 자리<b>'+perk+'</b></div>'+
+    (demo?'<div class="be-paper"><b>1년 뒤</b><p>'+esc(r.year)+'</p></div>':'<p>72시간을 살아남으면 1년 뒤 편지에서 그날의 소식을 읽을 수 있습니다.</p>')+
+    (demo?'<div class="be-row">'+btn('exit','체험 마치기')+btn('again','다시 해 보기','be-primary')+'</div>':btn('route','대피 기록 보기','be-primary'));
+ }else{
+   right='<small>통로 확보　/　'+p.name+' 씨와의 대화</small><h3>마지막 한 자리는 누구에게?</h3>'+who+
+    '<p>'+q.story+' '+(q.reached?(q.trust?'“그날 제 이름, 끝까지 불러 주셨죠.”':'“누구부터 챙길지는 이제 제가 정할게요.”'):'가족이 아직 보이지 않는다. 노선을 바꾸거나 무전을 보낼 수 있다.')+'</p>'+
+    '<p>내 자리를 부탁해도 상대가 거절할 수 있습니다. 최종 결정은 운행을 확정할 때 내려집니다.</p>'+
+    btn('self','내 자리를 부탁한다<small>승합차에 타면 체력 회복</small>',b.choice==='self'?'be-primary':'be-option')+
+    btn('kin','가족에게 양보한다<small>'+p.kinTo+(q.reached?' 먼저 태우기':' 함께 찾아보기')+' · 신뢰 상승</small>',b.choice==='kin'?'be-primary':'be-option');
+ }
+ const desc=intro?(s.reel.kept?'수색대가 약속을 지킨 날':s.reel.rejoined?'떠난 동료가 돌아온 날':'수색대가 약속을 어긴 날'):final?'막차 기록　/　'+esc(r.who):play?'노란 줄　/　승객이 지나는 통로':'승합차 표　/　1장';
+ return top+'<div class="be-main"><div class="be-left">'+pic+'<div class="be-caption">'+desc+'</div></div><div class="be-copy">'+right+'</div></div>';
+}
+
+return {bellNotice: bellNotice, bellButton: bellButton, bellScene: bellScene};
+})();
+
 // src/convoyview.js
-const __iksanM49 = (() => {
-const {passenger: passenger} = __iksanM9;
-const {convoyView: convoyView, planConvoy: planConvoy} = __iksanM10;
-const {drawConvoy: drawConvoy} = __iksanM44;
+const __iksanM51 = (() => {
+const {bellMove: bellMove, bellView: bellView} = __iksanM9;
+const {bellScene: bellScene, bellButton: bellButton, bellNotice: bellNotice} = __iksanM50;
+const {passenger: passenger} = __iksanM10;
+const {convoyView: convoyView, planConvoy: planConvoy} = __iksanM11;
+const {drawConvoy: drawConvoy} = __iksanM45;
+
+
 
 
 
@@ -14198,7 +14481,7 @@ const btn=(id,txt,cls='',disabled=false)=>'<button type="button" data-convoy="'+
 function pane(s,v,confirm){
  const r=v.result;
  if(r)return '<div class="cv-ep"><small>운행 완료　/　'+r.saved+'명 대피</small><h3>'+safe(r.title)+'</h3><p>'+safe(r.body)+'</p></div>'+
-  '<p class="cv-names">'+r.names.map(safe).join(' · ')+'</p>'+btn('map','지도로 돌아가기','cv-go');
+  '<p class="cv-names">'+r.names.map(safe).join(' · ')+'</p>'+(r.bell?btn('bell:result','빨간 자전거 벨 · 다시 읽기','be-open'):'')+btn('map','지도로 돌아가기','cv-go');
  const who=passenger(s);
  const request=who?'<div class="ed-busnote"><b>'+safe(who.from)+'의 부탁　·　'+safe(who.label)+'</b><br>'+safe(who.who)+'　'+(v.picked.includes(who.stop)?'✓ 탑승':'아직 대기 중')+'</div>':'';
  const reserve=v.bat?' · 배터리 −'+v.bat+'%':'';
@@ -14206,7 +14489,8 @@ function pane(s,v,confirm){
    const due=(Math.floor(s.t/6)+1)*6,rate=due<=s.t+3?window.Game.ration(s,due):null;
    const ration=rate?'일행 식량 −'+rate.food+' · 식수 −'+rate.water+' · 배터리 −3%':'추가 배급 없음';
    const loss=rate&&(Math.max(0,rate.food-s.food)+Math.max(0,rate.water-s.water))*window.Game.rules(s).loss;
-   return request+'<div class="cv-ep"><small>마지막 확인</small><h3>'+v.saved+'명을 태우고 출발합니다</h3><p>'+
+   const choice=bellView(s)?.choice;
+   return request+(choice?'<div class="be-notice">승합차 표　·　'+(choice==='kin'?'가족에게 양보':'내 자리 부탁')+'</div>':'')+'<div class="cv-ep"><small>마지막 확인</small><h3>'+v.saved+'명을 태우고 출발합니다</h3><p>'+
     (v.saved===v.total?'모든 정류장에서 인원을 확인했습니다.':'다음 차를 기다릴 사람은 '+(v.total-v.saved)+'명입니다.')+'</p></div>'+
     '<div class="cv-note"><b>3시간 경과'+reserve+'</b><p>'+ration+(loss?' · 체력 −'+loss:'')+'</p></div>'+
     '<div class="cv-pair">'+btn('cancel','다시 보기')+btn('depart','운행 확정','cv-go')+'</div>';
@@ -14225,23 +14509,37 @@ function pane(s,v,confirm){
   !v.count?'연결된 정류장을 눌러 사람들을 태우고 중앙체육공원까지 길을 이으세요. 지나온 길로 돌아갈 수 없습니다.':v.line;
  const controls='<div class="cv-edit">'+btn('undo','한 수 취소','',!v.count)+btn('reset','처음부터','',!v.count)+btn('radio',callLabel,v.calling?'cv-lit':'',!v.calling&&!available)+'</div>';
  const primary=v.valid&&v.ready&&!v.calling?btn('review','운행 확인　·　3시간'+reserve,'cv-go'):'';
- return request+'<div class="cv-note"><b>'+(v.calling?'지원 요청':safe(v.stops[v.here].name))+'</b><p>'+safe(hint)+'</p></div>'+
-   (v.valid&&(!v.ready||v.calling)?'<div class="cv-list">'+next+'</div>':'')+controls+primary+
+ return bellNotice(s,v)+request+'<div class="cv-note"><b>'+(v.calling?'지원 요청':safe(v.stops[v.here].name))+'</b><p>'+safe(hint)+'</p></div>'+
+   (v.valid&&(!v.ready||v.calling)?'<div class="cv-list">'+next+'</div>':'')+controls+(!v.calling?bellButton(s,v):'')+primary+
    '<small class="cv-tips">숫자로 이동 · R 무전 · Z 취소　/　배터리 '+v.battery+'% 남음</small>';
 }
-function openConvoy({s,onAction,onChange,onExit}){
+function openConvoy({s,onAction,onChange,onExit,demo=false,onDemoEnd,onReplay,sound=()=>{}}){
  const d=document.createElement('dialog');
  d.className='convoy-view';d.setAttribute('aria-labelledby','cv-title');
  d.innerHTML='<header><div><small>익산　/　대피 무전</small><h2 id="cv-title">마지막 버스</h2></div><div class="cv-gauges"></div>'+btn('map','지도')+'</header>'+
    '<div class="cv-layout"><div class="cv-left"><canvas width="1200" height="720" aria-label="익산 대피 노선도. 아래 정류장 버튼으로도 노선을 정할 수 있습니다."></canvas>'+
-   '<div class="cv-gifts"></div><div class="cv-path"></div></div><section class="cv-side" tabindex="-1" aria-live="polite"></section></div>';
+   '<div class="cv-gifts"></div><div class="cv-path"></div></div><section class="cv-side" tabindex="-1" aria-live="polite"></section></div><section aria-label="빨간 자전거 벨" class="be-scene" tabindex="-1" aria-live="polite"></section>';
  const find=k=>d.querySelector(k),canvas=find('canvas'),ctx=canvas.getContext('2d'),side=find('.cv-side');
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const box=find('.be-scene');
+ let page='',warn='';
+ function showBell(next,focus=''){
+   const same=page===next;
+   page=next;confirm=false;calling=false;
+   d.classList.add('be-active');d.setAttribute('aria-label','빨간 자전거 벨');
+   box.innerHTML=bellScene(s,v,page,demo,warn);warn='';
+   if(!same)d.scrollTop=0;
+   const active=focus&&box.querySelector('[data-convoy="bell:'+focus+'"]:not(:disabled)');
+   (active||box).focus({preventScroll:true});
+ }
+ function hideBell(){
+   page='';d.classList.remove('be-active');d.removeAttribute('aria-label');box.innerHTML='';sound('stop');
+ }
  let v,finished=false,calling=false,confirm=false,frame=0,last=0,from='',moved=0;
  function paint(t){drawConvoy(ctx,1200,720,{...v,reduce,from,moved,calling},t);last=t}
  function tick(t){
    if(finished)return;
-   if(!document.hidden&&t-last>=(t-moved<470?25:120))paint(t);
+   if(!page&&!document.hidden&&t-last>=(t-moved<470?25:120))paint(t);
    frame=requestAnimationFrame(tick);
  }
  function update(key=''){
@@ -14259,19 +14557,50 @@ function openConvoy({s,onAction,onChange,onExit}){
      if(key==='depart'||key==='review')d.scrollTop=0;
    }
  }
- function close(){
+ function close(target='map'){
    if(finished)return;
-   finished=true;cancelAnimationFrame(frame);d.close();d.remove();onExit();
+   finished=true;cancelAnimationFrame(frame);sound('stop');d.close();d.remove();if(target==='exit'&&demo)onDemoEnd();else if(target==='again'&&demo)onReplay();else onExit();
  }
  function act(cmd){
    if(finished||!cmd)return;
    if(cmd==='map'){close();return}
+   if(cmd.startsWith('bell:')){
+     const k=cmd.slice(5),b=bellView(s);
+     if(!b)return;
+     if(k==='result'&&v.result?.bell)return showBell('end');
+     if(k==='route'&&page){hideBell();update('route');d.scrollTop=0;return}
+     if(k==='exit'&&demo&&page==='end')return close('exit');
+     if(k==='again'&&demo&&page==='end')return close('again');
+     if(!v.valid||!v.ready||v.result||calling)return;
+     if(k==='open')return showBell(b.cleared?'choice':b.history.length?'play':'story');
+     if(k==='past'&&demo&&!s.bellLinked&&page==='story'){
+       const kept=!s.reel.kept;
+       Object.assign(s.reel,{kept,lost:kept?'':'d',show:kept});
+       return showBell('story','past');
+     }
+     if(k==='play'&&page==='story')return showBell('play');
+     if(page==='choice'&&['self','kin'].includes(k)&&bellMove(s,k)){
+       onChange();hideBell();confirm=true;update('review');return;
+     }
+     if(page!=='play')return;
+     if(!bellMove(s,k)){
+       if(k==='hint'){warn='남은 이동으로는 어렵습니다. 한 수를 취소하거나 처음 배치로 돌아가세요.';showBell('play','undo')}
+       return;
+     }
+     onChange();const after=bellView(s);
+     sound(after.cleared?'bell':'slide');
+     showBell(after.cleared?'choice':'play',k);
+     return;
+   }
+   if(page)return;
    if(v.result)return;
    if(confirm){
      if(cmd==='cancel')confirm=false;
      else if(cmd==='depart'){
        if(!onAction('depart'))return;
-       confirm=false;
+       confirm=false;update(cmd);
+       if(s.convoy.result?.bell){showBell('end');if(s.convoy.result.bell.hp)sound('bell')}
+       return;
      }else return;
    }else if(cmd==='radio'){
      if(!v.valid||!v.next.some(n=>!n.callWhy))return;
@@ -14286,7 +14615,7 @@ function openConvoy({s,onAction,onChange,onExit}){
    update(cmd);
  }
  function select(id){
-   if(v.result||confirm||!v.valid)return;
+   if(page||v.result||confirm||!v.valid)return;
    const option=v.next.find(o=>o.id===id);
    if(!option||(calling?option.callWhy:option.moveWhy))return;
    act((calling?'call/':'go/')+id);
@@ -14303,21 +14632,21 @@ function openConvoy({s,onAction,onChange,onExit}){
  d.addEventListener('keydown',e=>{
    e.stopPropagation();
    if(e.repeat&&['Enter','Space'].includes(e.code))e.preventDefault();
-   if(e.repeat||e.isComposing||e.altKey||e.metaKey||e.ctrlKey||confirm||v.result)return;
+   if(page||e.repeat||e.isComposing||e.altKey||e.metaKey||e.ctrlKey||confirm||v.result)return;
    const n=/^(?:Digit|Numpad)([1-6])$/.exec(e.code);
    if(n){e.preventDefault();select(v.next[Number(n[1])-1]?.id)}
    if(e.code==='KeyZ'||e.code==='KeyR'){e.preventDefault();act(e.code==='KeyZ'?'undo':'radio')}
  });
- d.addEventListener('cancel',e=>{e.preventDefault();if(confirm)act('cancel');else if(calling)act('radio');else close()});
+ d.addEventListener('cancel',e=>{e.preventDefault();if(page)act('bell:route');else if(confirm)act('cancel');else if(calling)act('radio');else close()});
  d.addEventListener('close',close);
- update();document.body.appendChild(d);d.showModal();if(!reduce)frame=requestAnimationFrame(tick);
+ update();document.body.appendChild(d);d.showModal();if(demo&&v.ready&&!v.result&&bellView(s))act('bell:open');if(!reduce)frame=requestAnimationFrame(tick);
 }
 
 return {openConvoy: openConvoy};
 })();
 
 // src/watchart.js
-const __iksanM50 = (() => {
+const __iksanM52 = (() => {
 
 // Six objects in a shelter storeroom. Scene coordinates are independent of the
 // target density so both touch hit-testing and the printed room use one space.
@@ -14647,8 +14976,8 @@ return {watchSpots: watchSpots, drawWatch: drawWatch};
 })();
 
 // src/watchview.js
-const __iksanM51 = (() => {
-const {drawWatch: drawWatch, watchSpots: watchSpots} = __iksanM50;
+const __iksanM53 = (() => {
+const {drawWatch: drawWatch, watchSpots: watchSpots} = __iksanM52;
 
 
 const order=['shelf','door','coat','radio','book','cup'];
@@ -14846,7 +15175,7 @@ return {openWatch: openWatch};
 })();
 
 // src/tableart.js
-const __iksanM52 = (() => {
+const __iksanM54 = (() => {
 
 // Shelter supper, 960 × 576. Seat centres are also the targets for dropping a ration.
 const ink='#101822',ivory='#fff2cf',mint='#93f7ce';
@@ -15200,8 +15529,8 @@ return {drawTable: drawTable};
 })();
 
 // src/tableview.js
-const __iksanM53 = (() => {
-const {drawTable: drawTable} = __iksanM52;
+const __iksanM55 = (() => {
+const {drawTable: drawTable} = __iksanM54;
 
 
 const atlas=__asset("hallpeople.png").url;
@@ -15413,8 +15742,8 @@ return {openTable: openTable};
 })();
 
 // src/hallart.js
-const __iksanM54 = (() => {
-const {drawWalker: drawWalker} = __iksanM39;
+const __iksanM56 = (() => {
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 // A 960 × 640 cutaway. Everything in the play area is addressed by its floor cell.
@@ -15787,8 +16116,8 @@ return {drawHall: drawHall};
 })();
 
 // src/hallview.js
-const __iksanM55 = (() => {
-const {drawHall: drawHall} = __iksanM54;
+const __iksanM57 = (() => {
+const {drawHall: drawHall} = __iksanM56;
 
 
 // Leave all movement costs and consequences to the game state.
@@ -15971,9 +16300,9 @@ return {openHall: openHall};
 })();
 
 // src/hallbook.js
-const __iksanM56 = (() => {
-const {hallSites: hallSites, hallDone: hallDone, hallLimit: hallLimit, hallGoods: hallGoods, hallAction: hallAction} = __iksanM17;
-const {hallStory: hallStory} = __iksanM13;
+const __iksanM58 = (() => {
+const {hallSites: hallSites, hallDone: hallDone, hallLimit: hallLimit, hallGoods: hallGoods, hallAction: hallAction} = __iksanM18;
+const {hallStory: hallStory} = __iksanM14;
 
 
 
@@ -16065,8 +16394,8 @@ return {hallButton: hallButton, showCalls: showCalls, showCall: showCall, atDoor
 })();
 
 // src/shiftart.js
-const __iksanM57 = (() => {
-const {drawWalker: drawWalker} = __iksanM39;
+const __iksanM59 = (() => {
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 // The four little lights on the curb mark the way back through the rain.
@@ -16347,10 +16676,10 @@ return {drawShift: drawShift};
 })();
 
 // src/shiftview.js
-const __iksanM58 = (() => {
-const {shiftView: shiftView, shiftJournal: shiftJournal} = __iksanM19;
-const {drawShift: drawShift} = __iksanM57;
-const {drawWalker: drawWalker} = __iksanM39;
+const __iksanM60 = (() => {
+const {shiftView: shiftView, shiftJournal: shiftJournal} = __iksanM20;
+const {drawShift: drawShift} = __iksanM59;
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 
@@ -16531,7 +16860,7 @@ return {journalMarkup: journalMarkup, openShift: openShift};
 })();
 
 // src/motor.js
-const __iksanM59 = (() => {
+const __iksanM61 = (() => {
 
 // Body dimensions in metres. Each ring is a chamfered plan section.
 // Positive local length points to the bonnet, positive width to the right.
@@ -16966,9 +17295,9 @@ return {drawMotor: drawMotor, createMotorAudio: createMotorAudio};
 })();
 
 // src/driveview.js
-const __iksanM60 = (() => {
-const {drawMotor: drawMotor, createMotorAudio: createMotorAudio} = __iksanM59;
-const {cars: cars, rides: rides, track: track} = __iksanM27;
+const __iksanM62 = (() => {
+const {drawMotor: drawMotor, createMotorAudio: createMotorAudio} = __iksanM61;
+const {cars: cars, rides: rides, track: track} = __iksanM28;
 
 
 const metres=d=>d>=1000?(d/1000).toFixed(2)+' km':Math.ceil(Math.max(0,d))+' m';
@@ -17164,9 +17493,9 @@ return {startDrive: startDrive};
 })();
 
 // src/garageview.js
-const __iksanM61 = (() => {
-const {drawMotor: drawMotor} = __iksanM59;
-const {cars: cars, garage: garage, seats: seats, riders: riders, supply: supply, quote: quote} = __iksanM27;
+const __iksanM63 = (() => {
+const {drawMotor: drawMotor} = __iksanM61;
+const {cars: cars, garage: garage, seats: seats, riders: riders, supply: supply, quote: quote} = __iksanM28;
 
 
 
@@ -17235,13 +17564,13 @@ return {showGarage: showGarage};
 })();
 
 // src/baseview.js
-const __iksanM62 = (() => {
-const {watchBadge: watchBadge} = __iksanM16;
-const {dinnerBadge: dinnerBadge} = __iksanM15;
-const {sites: sites, fixtures: fixtures, guests: guests, baseOption: baseOption, litBase: litBase} = __iksanM22;
-const {withoutPower: withoutPower} = __iksanM21;
-const {shiftBadge: shiftBadge} = __iksanM19;
-const {drawWalker: drawWalker} = __iksanM39;
+const __iksanM64 = (() => {
+const {watchBadge: watchBadge} = __iksanM17;
+const {dinnerBadge: dinnerBadge} = __iksanM16;
+const {sites: sites, fixtures: fixtures, guests: guests, baseOption: baseOption, litBase: litBase} = __iksanM23;
+const {withoutPower: withoutPower} = __iksanM22;
+const {shiftBadge: shiftBadge} = __iksanM20;
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 
@@ -17693,7 +18022,7 @@ return {drawBase: drawBase, openBase: openBase};
 })();
 
 // src/inside.js
-const __iksanM63 = (() => {
+const __iksanM65 = (() => {
 
 // Fictional cutaway rooms. Furniture occupies its true floor footprint.
 // Every orange marker points to an object with a reason to be here.
@@ -18404,12 +18733,12 @@ return {createInterior: createInterior};
 })();
 
 // src/journey.js
-const __iksanM64 = (() => {
+const __iksanM66 = (() => {
 const {suitWalk: suitWalk} = __iksanM3;
-const {withoutPower: withoutPower, backup: backup} = __iksanM21;
+const {withoutPower: withoutPower, backup: backup} = __iksanM22;
 const {keys: keys, residents: residents, whereabouts: whereabouts, meet: meet, getBall: getBall} = __iksanM6;
-const {createInterior: createInterior} = __iksanM63;
-const {drawWalker: drawWalker} = __iksanM39;
+const {createInterior: createInterior} = __iksanM65;
+const {drawWalker: drawWalker} = __iksanM40;
 
 // Position and room progress are part of the normal save. Camera and navigation
 // caches belong to the current session only. Game time is committed at doors.
@@ -18580,9 +18909,9 @@ return {createJourney: createJourney};
 })();
 
 // src/lane.js
-const __iksanM65 = (() => {
-const {drawMotor: drawMotor} = __iksanM59;
-const {drawWalker: drawWalker} = __iksanM39;
+const __iksanM67 = (() => {
+const {drawMotor: drawMotor} = __iksanM61;
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 
@@ -18670,11 +18999,11 @@ return {lane: lane};
 })();
 
 // src/walkview.js
-const __iksanM66 = (() => {
-const {lane: lane} = __iksanM65;
-const {drawSuit: drawSuit} = __iksanM40;
-const {drawMotor: drawMotor} = __iksanM59;
-const {drawWalker: drawWalker} = __iksanM39;
+const __iksanM68 = (() => {
+const {lane: lane} = __iksanM67;
+const {drawSuit: drawSuit} = __iksanM41;
+const {drawMotor: drawMotor} = __iksanM61;
+const {drawWalker: drawWalker} = __iksanM40;
 
 
 
@@ -18871,13 +19200,13 @@ return {metric: metric, walkingView: walkingView};
 })();
 
 // src/roam.js
-const __iksanM67 = (() => {
-const {suitHUD: suitHUD} = __iksanM40;
-const {hallSites: hallSites, hallDone: hallDone} = __iksanM17;
-const {createJourney: createJourney} = __iksanM64;
-const {walkingView: walkingView, metric: metric} = __iksanM66;
-const {withoutPower: withoutPower, backup: backup} = __iksanM21;
-const {identity: identity} = __iksanM20;
+const __iksanM69 = (() => {
+const {suitHUD: suitHUD} = __iksanM41;
+const {hallSites: hallSites, hallDone: hallDone} = __iksanM18;
+const {createJourney: createJourney} = __iksanM66;
+const {walkingView: walkingView, metric: metric} = __iksanM68;
+const {withoutPower: withoutPower, backup: backup} = __iksanM22;
+const {identity: identity} = __iksanM21;
 const {whereabouts: whereabouts, keys: keys, residents: residents} = __iksanM6;
 
 
@@ -19270,7 +19599,7 @@ return {startRoam: startRoam};
 })();
 
 // src/field.js
-const __iksanM68 = (() => {
+const __iksanM70 = (() => {
 
 // A shallow top-down street set. One grid step always ends at a cell centre,
 // so tap pathfinding and keyboard movement share collision and pickup rules.
@@ -19788,11 +20117,11 @@ return {fieldLayout: fieldLayout, startField: startField};
 })();
 
 // src/town-view.js
-const __iksanM69 = (() => {
-const {art: art, portrait: portrait, speech: speech} = __iksanM43;
+const __iksanM71 = (() => {
+const {art: art, portrait: portrait, speech: speech} = __iksanM44;
 const {voices: voices} = __iksanM5;
 const {residents: residents, keys: keys, delayed: delayed, dayTimes: dayTimes, bondLabel: bondLabel, whereabouts: whereabouts, steadiness: steadiness, lastWord: lastWord, track: track} = __iksanM6;
-const {identity: identity} = __iksanM20;
+const {identity: identity} = __iksanM21;
 
 
 
@@ -19911,7 +20240,7 @@ return {prologueFrame: prologueFrame, yesterdayPanel: yesterdayPanel, waiting: w
 })();
 
 // src/effects.js
-const __iksanM70 = (() => {
+const __iksanM72 = (() => {
 
 // Original diegetic effects. Synthesize one short source at a time and let
 // Web Audio resample it to the output device's rate, including on phones.
@@ -20011,7 +20340,7 @@ function makeClip(ctx, kind) {
 // One-shot effects have their own deterministic noise source. Replaying these
 // sounds must never affect a later story draw or an ambient city sound.
 const phoneLengths = {ring:.98, pick:.19, link:.43, wrong:.52, end:.24};
-const reelLengths = {dispatch:.70, light:2.5};
+const reelLengths = {dispatch:.70, light:2.5, bell:1.46, slide:.25};
 function shortClip(ctx, kind, duration) {
   const b = ctx.createBuffer(1, Math.round(rate * duration), rate);
   const pcm = b.getChannelData(0);
@@ -20029,7 +20358,18 @@ function shortClip(ctx, kind, duration) {
       .7 * Math.exp(-66*t) * (sin(hz,t) + .33*sin(hz*2.71,t)) +
       1.4 * Math.exp(-171*t) * plastic(noise())));
   }
-  if (kind === 'dispatch') {
+  if (kind === 'bell') {
+    // Pair of clapper strikes on a single bell, with slightly detuned modes.
+    for(const start of [0,.26]){
+      contact(start,690,.24);
+      at(start,1.17,t=>.38*slope(0,.002,t)*Math.exp(-4.8*t)*
+        (sin(1744,t)+.61*sin(1750,t)+.37*sin(3772,t)+.21*sin(4905,t)));
+    }
+  } else if(kind==='slide'){
+    const rub=lowPass(610);
+    at(0,.17,t=>.37*rub(noise())*Math.sin(Math.PI*t/.17));
+    contact(.13,145,.46);
+  } else if (kind === 'dispatch') {
     // Push-to-talk switch, narrow-band hiss with intermittent reception, squelch.
     contact(0,342,.50);
     const high = lowPass(3050), low = lowPass(550), flutter = lowPass(23);
@@ -20284,7 +20624,7 @@ return {createEffects: createEffects};
 })();
 
 // src/score.js
-const __iksanM71 = (() => {
+const __iksanM73 = (() => {
 
 // 04:17 — a live chamber score for Iksan. Each bar holds the bass,
 // the inner voices and a set of (beat, pitch, velocity) piano gestures.
@@ -20430,47 +20770,51 @@ return {chamber: chamber};
 })();
 
 // src/ui.js
-const __iksanM72 = (() => {
+const __iksanM74 = (() => {
+const {bellPerson: bellPerson} = __iksanM9;
+const {planConvoy: planConvoy} = __iksanM11;
 const {reelDemo: reelDemo} = __iksanM1;
-const {reelUI: reelUI, reelTab: reelTab} = __iksanM37;
+const {reelUI: reelUI, reelTab: reelTab} = __iksanM38;
 const {exchangeDemo: exchangeDemo} = __iksanM2;
-const {exchangeUI: exchangeUI, exchangeTab: exchangeTab} = __iksanM38;
+const {exchangeUI: exchangeUI, exchangeTab: exchangeTab} = __iksanM39;
 const {onStreet: onStreet} = __iksanM3;
-const {suitEvent: suitEvent} = __iksanM40;
+const {suitEvent: suitEvent} = __iksanM41;
 const {starsDemo: starsDemo, starState: starState, tickStars: tickStars, starBadge: starBadge} = __iksanM4;
-const {starPanel: starPanel, starsPage: starsPage, reliefPage: reliefPage, conflictHint: conflictHint, starsEvent: starsEvent} = __iksanM41;
-const {openStarboard: openStarboard} = __iksanM42;
-const {exhibit: exhibit} = __iksanM45;
-const {answerLine: answerLine, calls: calls} = __iksanM9;
-const {letterCount: letterCount, lettersMenu: lettersMenu, letterBody: letterBody, letterFor: letterFor, saveLetter: saveLetter, endingNote: endingNote, episodeButtons: episodeButtons, phone: phone, chapters: chapters} = __iksanM47;
-const {openPact: openPact} = __iksanM48;
-const {openConvoy: openConvoy} = __iksanM49;
-const {watchDemo: watchDemo, watchView: watchView, watchBadge: watchBadge, enterWatch: enterWatch, editWatch: editWatch, skipWatch: skipWatch, updateWatch: updateWatch} = __iksanM16;
-const {openWatch: openWatch} = __iksanM51;
-const {dinnerBadge: dinnerBadge, tableView: tableView, enterDinner: enterDinner, dinnerDemo: dinnerDemo, editDinner: editDinner} = __iksanM15;
-const {openTable: openTable} = __iksanM53;
-const {beginHall: beginHall, hallDemo: hallDemo, hallDone: hallDone, hallSites: hallSites, playHall: playHall, hallView: hallView} = __iksanM17;
-const {openHall: openHall} = __iksanM55;
-const {showCalls: showCalls, showCall: showCall, showReport: showReport, hallButton: hallButton, hallPostscript: hallPostscript, hallMessage: hallMessage, atDoor: atDoor} = __iksanM56;
-const {shiftBadge: shiftBadge, shiftDemo: shiftDemo, setPacking: setPacking, settleShift: settleShift, shiftEnding: shiftEnding} = __iksanM19;
-const {openShift: openShift, journalMarkup: journalMarkup} = __iksanM58;
-const {openHaul: openHaul} = __iksanM18;
-const {startDrive: startDrive} = __iksanM60;
-const {showGarage: showGarage} = __iksanM61;
-const {depart: depart, garage: garage} = __iksanM27;
-const {openBase: openBase} = __iksanM62;
-const {baseSummary: baseSummary} = __iksanM22;
-const {startRoam: startRoam} = __iksanM67;
-const {startField: startField} = __iksanM68;
+const {starPanel: starPanel, starsPage: starsPage, reliefPage: reliefPage, conflictHint: conflictHint, starsEvent: starsEvent} = __iksanM42;
+const {openStarboard: openStarboard} = __iksanM43;
+const {exhibit: exhibit} = __iksanM46;
+const {answerLine: answerLine, calls: calls} = __iksanM10;
+const {letterCount: letterCount, lettersMenu: lettersMenu, letterBody: letterBody, letterFor: letterFor, saveLetter: saveLetter, endingNote: endingNote, episodeButtons: episodeButtons, phone: phone, chapters: chapters} = __iksanM48;
+const {openPact: openPact} = __iksanM49;
+const {openConvoy: openConvoy} = __iksanM51;
+const {watchDemo: watchDemo, watchView: watchView, watchBadge: watchBadge, enterWatch: enterWatch, editWatch: editWatch, skipWatch: skipWatch, updateWatch: updateWatch} = __iksanM17;
+const {openWatch: openWatch} = __iksanM53;
+const {dinnerBadge: dinnerBadge, tableView: tableView, enterDinner: enterDinner, dinnerDemo: dinnerDemo, editDinner: editDinner} = __iksanM16;
+const {openTable: openTable} = __iksanM55;
+const {beginHall: beginHall, hallDemo: hallDemo, hallDone: hallDone, hallSites: hallSites, playHall: playHall, hallView: hallView} = __iksanM18;
+const {openHall: openHall} = __iksanM57;
+const {showCalls: showCalls, showCall: showCall, showReport: showReport, hallButton: hallButton, hallPostscript: hallPostscript, hallMessage: hallMessage, atDoor: atDoor} = __iksanM58;
+const {shiftBadge: shiftBadge, shiftDemo: shiftDemo, setPacking: setPacking, settleShift: settleShift, shiftEnding: shiftEnding} = __iksanM20;
+const {openShift: openShift, journalMarkup: journalMarkup} = __iksanM60;
+const {openHaul: openHaul} = __iksanM19;
+const {startDrive: startDrive} = __iksanM62;
+const {showGarage: showGarage} = __iksanM63;
+const {depart: depart, garage: garage} = __iksanM28;
+const {openBase: openBase} = __iksanM64;
+const {baseSummary: baseSummary} = __iksanM23;
+const {startRoam: startRoam} = __iksanM69;
+const {startField: startField} = __iksanM70;
 const {cityStatus: cityStatus, district: district, canWork: canWork} = __iksanM7;
 const {residents: residents, keys: contacts, inPast: inPast, prepareTown: prepareTown, previousDay: previousDay, getBall: getBall, waitForMe: waitForMe, meet: meet, steadiness: steadiness, dayTimes: dayTimes} = __iksanM6;
-const {neighbors: neighbors, person: person, prologueFrame: prologueFrame, yesterdayPanel: yesterdayPanel, waiting: waiting, postcards: postcards} = __iksanM69;
-const {profiles: profiles, identity: identity, trace: trace, child: child, tavern: tavern} = __iksanM20;
-const {createEffects: createEffects} = __iksanM70;
-const {outages: outages, withoutPower: withoutPower, backup: backup} = __iksanM21;
-const {rank: rank, headcount: headcount} = __iksanM26;
-const {art: art, speech: speech, scene: scene, party: party, members: members, portrait: portrait} = __iksanM43;
-const {chamber: chamber} = __iksanM71;
+const {neighbors: neighbors, person: person, prologueFrame: prologueFrame, yesterdayPanel: yesterdayPanel, waiting: waiting, postcards: postcards} = __iksanM71;
+const {profiles: profiles, identity: identity, trace: trace, child: child, tavern: tavern} = __iksanM21;
+const {createEffects: createEffects} = __iksanM72;
+const {outages: outages, withoutPower: withoutPower, backup: backup} = __iksanM22;
+const {rank: rank, headcount: headcount} = __iksanM27;
+const {art: art, speech: speech, scene: scene, party: party, members: members, portrait: portrait} = __iksanM44;
+const {chamber: chamber} = __iksanM73;
+
+
 
 
 
@@ -20746,7 +21090,7 @@ const reels=reelUI({
  modal,get:()=>s,trial:()=>trial,allowed:()=>page==='play'&&s&&!busy&&!walking&&!inPast(s)&&!s.ended&&!s.queue.length&&!s.garage?.trip,
  visible:()=>modal.open&&panel.startsWith('rl-dialog'),openDialog,save,
  draw:()=>{drawPanel();camera.update(s,selected)},send:()=>facilityAction('reel','send','reel'),
- close:()=>{dismiss();save();redraw()},exit:()=>title(),sound:kind=>ambient.reel(kind)
+ close:()=>{dismiss();save();redraw()},exit:()=>title(),sound:kind=>ambient.reel(kind),followBus:()=>{dismiss();previewBus(true);ambient.update(s.t);reopen='convoy';redraw()}
 });
 const relay=exchangeUI({
  modal,get:()=>s,isTrial:()=>trial,
@@ -20789,6 +21133,19 @@ function starStep(id){
  openStarboard({mode:s.mode,onExit(){release();openStars()},
   onFinish(info){release();if(!facilityAction('stars',{k:'desk',...info},'stars'))openStars()}});
 }
+function previewBus(linked){
+ // Only the isolated preview skips time. In the campaign the player
+ // dispatches a real route and pays normal meal and battery costs.
+ Object.assign(s,{loc:'station',stage:3,t:55,hp:72,water:7,food:7,bat:54,trust:3,weather:'rain',queue:[],convoy:null,bellDemo:true,bellLinked:linked});
+ s.visits.station=1;
+ if(!linked){
+   s.reel={round:2,kept:true,trust:{e:5,d:3},skill:'lead',train:'lead',rescue:3,show:true,film:true,bulb:true,promise:'e',selected:'e',routes:{e:[],d:[]},history:[
+    {routes:{e:['cinema'],d:['market']},at:38},{routes:{e:['cinema'],d:['shop']},at:40}]};
+ }
+ const dest=bellPerson(s)?.stop;
+ const route=dest==='hospital'?['library','hospital','mart','park']:dest==='church'?['plaza','church','park']:['school','market','park'];
+ for(const id of route)planConvoy(s,'go/'+id);
+}
 function openBoard(type){
   if(busy||walking||s.ended||inPast(s)||s.queue.length||s.garage?.trip)return;
   dismiss();busy=true;street.pause(true);
@@ -20802,10 +21159,19 @@ function openBoard(type){
       if(!facilityAction('pact',id,'pact')){redraw();notice('남은 시간과 물자를 확인하세요.');return false}
       return true;
     }});
-  else openConvoy({s,onChange,onExit,onAction(id){
+  else {
+   const demo=!!(trial&&s.bellDemo);
+   const original=demo?JSON.stringify(s):'';
+   openConvoy({s,onChange,onExit,demo,sound:id=>ambient.reel(id),
+    onDemoEnd(){release();title()},
+    onReplay(){
+      release();s=JSON.parse(original);previewBus(s.bellLinked);reopen='convoy';redraw();
+    },
+    onAction(id){
     if(!g.advance(s,'convoy',id))return false;
     save();fx('move');ambient.update(s.t);return true;
   }});
+  }
 }
 function guide() {
   openDialog(
@@ -20813,6 +21179,7 @@ function guide() {
     'PLAY GUIDE',
     '게임 방법',
     `<div class="instructions">
+    <p><b>빨간 자전거 벨</b>　수색대가 두 번째 출동에서 데려온 사람을 셋째 날 ‘마지막 버스’에서 만납니다. 가족이 기다리는 정류장을 노선에 넣거나 무전으로 인계하세요. 종점까지 길을 이은 뒤 통로의 짐을 치우면 마지막 자리를 부탁할 수 있습니다.</p>
     <p><b>돌아올 자리</b>　첫날 16:17부터 셋째 날 18:17까지 지도에서 수색대를 만납니다. 한 사람과 약속한 뒤 동료와 방문지를 차례로 고르세요. 수색대의 믿음이 0이 되면 보급품을 들고 떠납니다. 두 번째 출동을 마치면 길잡이나 인솔자 능력이 남습니다.</p>
     <p><b>한 통만 더</b>　둘째 날 지도에서 송학초 교환대를 엽니다. 회선 양쪽을 차례로 누르거나 왼쪽에서 오른쪽으로 끌어 이으세요. PC에서는 숫자 1~4와 Q·W·E·R로도 고릅니다. 스위치를 올리기 전에는 선을 뺄 수 있습니다. 연결하지 못한 사람 중 한 명에게 셋째 날 04:17부터 22:17까지 직접 쪽지를 전하세요.</p>
     <p><b>37번 양복</b>　첫날 16:17까지 영등동 집 앞에서 정희 씨를 만날 수 있습니다. 도보 화면에서 F나 37번 양복 버튼을 누르세요. 천막까지 속도를 맞추고 번호표를 찾을지 결정합니다. 배달을 마치면 1시간, 번호표까지 찾으면 2시간이 듭니다. 6시간 뒤에 소식이 도착합니다.</p>
@@ -20852,7 +21219,7 @@ function guide() {
 function credits() {
   openDialog(
     'about',
-    'IKSAN  ·  v1.4',
+    'IKSAN  ·  v1.5',
     '한반도 72시간',
     `<p>전북 익산을 배경으로 한 가상의 전쟁 생존 게임입니다. 실제 경보나 재난 대응 지침이 아닙니다. 이동 시간과 사건, 보급처는 게임을 위해 설정했습니다.</p>
   <div class="sources"><b>익산 3D 지도</b><p><a href="https://github.com/superedbull/KRmini" target="_blank" rel="noopener">KRmini · 미니 익산 95판</a>의 건물과 도로, 철도, 녹지 등 공간 자료를 게임용으로 가공했습니다. 일부 건물은 단순화했으며 지면은 평면입니다.</p>
@@ -20972,7 +21339,7 @@ async function launch(fresh, tour=false) {
         'failed',
         'IKSAN',
         '지도를 열지 못했습니다',
-        `<p>네트워크 연결을 확인하고 최신 브라우저에서 다시 시도하세요. 저장 기록은 유지됩니다.</p>${btn(tour?({dawn:'dawn',reel:'testreel',exchange:'testexchange',suit:'testsuit',stars:'teststars',pact:'testpact',convoy:'testconvoy',watch:'testwatch',table:'testtable',hallhub:'testhall',garage:'testdrive',base:'testbase',shift:'testshift'}[tour]||'tour'):fresh ? 'begin' : 'continue', '', '다시 시도', 'primary wide')}`
+        `<p>네트워크 연결을 확인하고 최신 브라우저에서 다시 시도하세요. 저장 기록은 유지됩니다.</p>${btn(tour?({dawn:'dawn',bell:'testbell',reel:'testreel',exchange:'testexchange',suit:'testsuit',stars:'teststars',pact:'testpact',convoy:'testconvoy',watch:'testwatch',table:'testtable',hallhub:'testhall',garage:'testdrive',base:'testbase',shift:'testshift'}[tour]||'tour'):fresh ? 'begin' : 'continue', '', '다시 시도', 'primary wide')}`
       );
       return;
     }
@@ -20989,6 +21356,7 @@ async function launch(fresh, tour=false) {
     if(tour===true){s.walk={open:true};ambient.start(0);}
     if(typeof tour==='string'){
       if(tour==='dawn'){s.t=0;s.town.played=false;}
+      else if(tour==='bell'){previewBus(false)}
       else if(tour==='reel'){reelDemo(s)}
       else if(tour==='exchange'){exchangeDemo(s)}
       else if(tour==='suit'){s.t=4;s.walk={open:true};s.weather='rain';s.suit.demo=true;}
@@ -20997,7 +21365,7 @@ async function launch(fresh, tour=false) {
         Object.assign(s,{loc:'market',stage:3,t:54,hp:84,water:8,food:8,bat:56,trust:4,weather:'rain'});
         s.visits.market=1;
       }else if(tour==='watch')watchDemo(s);else if(tour==='table')dinnerDemo(s);else if(tour==='hallhub'){hallDemo(s);s.hallDemo=true}else if(tour==='shift')shiftDemo(s);else s.t=7;
-      ambient.start(s.t);reopen=tour==='suit'?'':tour;garageTo='station';
+      ambient.start(s.t);reopen=tour==='bell'?'convoy':tour==='suit'?'':tour;garageTo='station';
     }
     s.log.unshift([0,identity(s).intro]);
     save();
@@ -21013,7 +21381,7 @@ async function launch(fresh, tour=false) {
   if(!walking&&!busy)camera.command('all');
   warmScenes();
   if(!inPast(s))fx('start');
-  if (trial&&tour!=='exchange'&&tour!=='reel') notice('체험 중 · 이전 기록은 그대로 남습니다.');
+  if (trial&&tour!=='bell'&&tour!=='exchange'&&tour!=='reel') notice('체험 중 · 이전 기록은 그대로 남습니다.');
   else if (!canSave) notice('현재 브라우저에서 자동 저장을 사용할 수 없습니다.');
 }
 function notice(t) {
@@ -21627,6 +21995,7 @@ function trigger(raw) {
   if (busy||walking) return;
   if (cmd !== 'sound'&&cmd!=='ex') fx();
   switch (cmd) {
+    case 'testbell':if(page==='title'){trial=true;launch(true,'bell')}break;
     case 'testreel':if(page==='title'){trial=true;launch(true,'reel')}break;
     case 'reel':if(id)reels.run(id);break;
     case 'testexchange':if(page==='title'){trial=true;launch(true,'exchange')}break;
@@ -21915,7 +22284,8 @@ return {};
 })();
 
 // src/main.ts
-const __iksanM73 = (() => {
+const __iksanM75 = (() => {
+
 
 
 
