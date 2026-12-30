@@ -1,10 +1,10 @@
 // This list is also the default library order. Each pair contains Korean and English.
 const games=[
- {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.4',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
- line:["두 주사위를 맞부딪쳐 벼락을 부르고, 세라핀의 월광 검무로 화룡에 맞서세요. 체력이 절반 남은 용의 날개에 불이 붙습니다.","Clash two dice to call down lightning, then unleash Seraph’s Moonlit Waltz. Watch the dragon’s wings ignite at half health."],
- guide:["새 원정에서 영웅 초상화를 누르면 필살기를 미리 볼 수 있습니다. 상대를 고르고 연습 전투를 누르세요. 조합표(B)와 충돌 비교(Q)로 주사위를 고른 뒤 영웅 기술을 누르고 전투 실행을 누르세요. 첫 화면에서 본편으로 복귀할 수 있습니다.","Choose 새 원정 and tap a portrait to preview a skill. Pick an opponent and tap 연습 전투 to practice. Check combos (B), compare pairs (Q), then tap your hero’s skill and 전투 실행. Choose 본편 복귀 on the title screen to resume your run."],
- note:["결정의 일격","The Decisive Blow"],
- update:["영웅 10명의 필살기 컷신과 치명타 슬로모션을 추가했습니다. 몬스터 50종이 저마다 다르게 맞고 쓰러집니다. 보스 25종의 분노 연출과 무기·속성별 효과음도 만나 보세요.","All ten heroes have signature skill scenes. Critical hits zoom in and slow down. See unique hit and defeat animations for 50 monsters, rage effects for 25 bosses, and hear new weapon and elemental sounds."]},
+ {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.5',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
+ line:["두 주사위를 맞부딪쳐 연쇄를 만드세요. 눈발이 휘날리는 광산에서 방패로 공격을 막고, 화룡의 둥지에서 회전 베기를 펼치세요.","Chain dice clashes to strike again. Block a blow in the snowy mines and land a spinning slash in the fire dragon’s nest."],
+ guide:["영웅 선택에서 상대를 고르고 시연을 누르세요. 직접 하려면 연습 전투를 누르고 조합표(B)와 충돌 비교(Q)로 두 주사위를 고르세요. 필살기를 쓰거나 바로 옆 쌍을 이어 고르면 연속 공격이 나옵니다.","Pick a hero and opponent, then tap 시연 to watch or 연습 전투 to practice. Open the combo guide (B), compare pairs (Q) and tap 전투 실행 to strike. Use a skill or shift one pair over on the next turn for a flurry."],
+ note:["살아있는 전장","The Living Battlefield"],
+ update:["영웅 10명이 숨을 고르고 연속 공격과 방어, 회피, 승리 동작을 펼칩니다. 지역 20곳에 날씨와 지면 효과를 추가했습니다. 전투 시연을 멈추고 원하는 장면으로 이동할 수 있습니다.","Ten heroes now breathe, chain attacks, block or dodge, and salute after a boss falls. Watch the weather change across 20 lands. Pause a battle preview and scrub to any moment."]},
  {id:'pawn',title:['수상한 전당포','Midnight Pawnshop'],version:'9',genre:['미스터리 · 경영','Mystery · Management'],cover:'games/pawn/media/darkroom.webp?v=4a7211fb5d18',hero:'art/pawn.jpg',url:'games/pawn/index.html?v=9',
  line:['사진관의 불이 꺼진 밤, 필름 세 장이 남았다.\n손님의 말과 사진 속 시각이 어긋난다.','Three negatives survive a blackout at the studio.\nThe clock in the photo contradicts a visitor’s story.'],
  guide:['제목 화면에서 ‘사진관의 불 꺼진 밤’ → ‘암실 체험 시작’을 누르세요. 체험은 저장 기록을 바꾸지 않습니다. 빛을 조절하고 필름을 끌거나 방향 버튼을 눌러 맞추세요. 사진 속 시계를 읽고 손님의 말과 어긋나는 증거를 제시하세요.','Choose 사진관의 불 꺼진 밤 (The Night the Studio Went Dark), then 암실 체험 시작 to try the case without changing your save. Adjust the light and drag the film or use the arrow buttons to line it up. Read the clock and challenge the visitor’s alibi with evidence. The game is in Korean.'],

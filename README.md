@@ -15,9 +15,9 @@
 <td width="33%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v4.4</p>
-<p>다섯 주사위 중 둘을 맞부딪쳐 번개를 부르고 화룡의 숨결을 막으세요. 영웅 10명의 필살기를 미리 보고 몬스터 50종과 연습할 수 있습니다. 보스의 체력이 절반으로 떨어지면 눈빛과 날개에 나타나는 변화를 살펴보세요.</p>
-<a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
+<p>전략 로그라이트 · v4.5</p>
+<p>다섯 주사위 중 둘을 맞부딪쳐 연쇄를 만드세요. 세라핀의 회전 베기와 카밀라의 쌍검 연타로 보스를 쓰러뜨리고, 영웅마다 다른 승리 동작을 만나 보세요. 영웅 10명과 몬스터 50종을 골라 전투를 미리 볼 수 있습니다.</p>
+<a href="https://dice-smith.nearbyclove128.chatgpt.site/#showcase">전투 시연</a> · <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>
 <td width="33%" valign="top">
