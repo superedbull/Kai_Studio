@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<meta name="description" content="주사위 대장장이, 수상한 전당포, 한반도 72시간을 플레이하세요. KAI Studio 공식 게임 라이브러리.">
+<meta property="og:title" content="KAI Studio — 게임 라이브러리">
+<meta property="og:image" content="https://superedbull.github.io/Kai_Studio/art/pawn.jpg">
+<title>KAI Studio</title>
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="art/pawn.jpg" as="image">
+<link rel="preload" href="art/yeonmu.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="KAI Studio"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M0 1h9v34H0zm12 0h7v11L30 1h12L25 18l16 17H28L12 18z"/></svg><span>KAI STUDIO</span></a>
+<nav id="nav"></nav>
+<div class="tools" id="tools"></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap" id="footer"></footer>
+<dialog id="panel" aria-labelledby="panelHeading"></dialog>
+<dialog id="player" aria-label="Play"><div id="playerbar"></div><div id="frame"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>게임을 실행하려면 자바스크립트를 켜 주세요.</noscript>
+<script src="catalog.js"></script>
+<script src="main.js"></script>
+<script src="studio.js"></script>
+</body></html>
