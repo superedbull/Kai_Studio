@@ -15,8 +15,8 @@
 <td width="33%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v4.1</p>
-<p>주사위 다섯 개, 이번 턴에 맞부딪칠 두 개는? 세라핀의 검과 별빛 술사의 별빛으로 스무 지역을 돌파하세요.</p>
+<p>전략 로그라이트 · v4.2</p>
+<p>다섯 주사위 중 어느 둘을 맞부딪칠까요? 세라핀은 달려가 검을 휘두르고, 미라는 카드를 던집니다. 연습 전투에서 열 명의 영웅을 만나 보세요.</p>
 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
 </td>

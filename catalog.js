@@ -1,10 +1,10 @@
 // This list is also the default library order. Each pair contains Korean and English.
 const games=[
- {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.1',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
- line:["세라핀의 검으로 끝낼까, 방패로 반격을 견딜까? 다섯 주사위 중 맞부딪칠 두 개를 고르세요.","Finish the fight with Seraph’s blade or brace for a counterattack? Pick two of your five dice to collide."],
- guide:["남길 주사위를 고정하고 조합표(B)에서 ‘지금 가능’을 누르세요. 충돌 비교(Q)에서 네 쌍의 결과를 살펴보고 한 쌍을 적용한 뒤 ‘전투 실행’을 누르세요.","Lock the dice you want to keep. Open 조합표 (B) and tap 지금 가능 for available combos. Compare the four pairs with Q, apply one and tap 전투 실행 to attack."],
- note:["여정의 서","Book of Journeys"],
- update:["영웅 열 명이 각자의 방식으로 전진하고 적이 반격합니다. 조합표에 충돌·문양·공명 75종을 모았습니다. 여정의 서에 싱글 모드마다 두 여정을 보관하세요.","All ten heroes now move in to attack, and enemies strike back. Browse 75 combos, sigils and resonances. Keep two runs per solo mode in the Book of Journeys."]},
+ {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.2',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
+ line:["두 주사위가 부딪치는 순간, 세라핀이 검을 뽑고 레온이 도끼를 치켜듭니다. 열 명의 영웅과 스무 지역을 돌파하세요.","Clash two dice to send Seraph in with her blade or Leon with his axe. Lead ten heroes through twenty lands."],
+ guide:["영웅을 고르고 연습 전투를 눌러 보세요. 조합표(B)와 충돌 비교(Q)에서 원하는 쌍을 고른 뒤 전투 실행을 누르세요. 움직임을 자세히 보려면 설정에서 빠른 전투와 움직임 줄이기를 끄세요.","Choose a hero and tap 연습 전투 to practice. Open combos (B), compare pairs (Q), then tap 전투 실행. Turn off Fast Combat and Reduce Motion in settings for the full animation."],
+ note:["일격의 순간","At the Moment of Impact"],
+ update:["영웅 열 명이 팔과 다리를 움직여 달려가고, 공격 후 돌아옵니다. 검기와 마법, 발밑 먼지와 충격파를 동작에 맞췄습니다.","Each hero now runs in, attacks and turns to run back. Blade trails follow each swing, spells fly from the caster’s hand, and each landing kicks up dust."]},
  {id:'pawn',title:['수상한 전당포','Midnight Pawnshop'],version:'8',genre:['미스터리 · 경영','Mystery · Management'],cover:'games/pawn/media/knock.webp?v=6a5cf08ad9e8',hero:'art/pawn.jpg',url:'games/pawn/index.html?v=8',
  line:['17번 막차의 손님 셋이 다시 문을 두드립니다.\n그날 우산 아래엔 아이가 몇 명이었을까요?','Three passengers from Route 17 knock again.\nHow many children stood under that umbrella?'],
  guide:['제목 화면에서 ‘두 번째 노크’ → ‘재방문 체험 시작’을 누르면 저장 기록을 바꾸지 않고 체험할 수 있습니다. 사진, 승차권, 오르골 밑판 도안을 살펴보고 손님이 지난번에 한 말과 대조하세요.','On the title screen, choose 두 번째 노크 (The Second Knock), then 재방문 체험 시작 to try it without changing your save. Compare what each visitor told you last time with a photo, a bus ticket and a sketch of the music box base. The game is in Korean.'],
