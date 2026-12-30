@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101b1a">
-<title>수상한 전당포 · 사진관의 불 꺼진 밤 | KAI STUDIO</title>
+<title>수상한 전당포 · 수취인 불명 | KAI STUDIO</title>
 <!--
 Yeonmu, a subset of Noto Serif CJK KR Bold
 © 2017-2024 Adobe (http://www.adobe.com/).
@@ -104,8 +104,8 @@ Copyright 2010-2012 Google Corporation
 
 -->
 <style>
-@font-face{font-family:Yeonmu;src:url("./media/yeonmu.woff?v=ce79d54f78a0") format("woff");font-weight:700;font-display:swap}
-:root{--darkroom:url("./media/darkroom.webp?v=4a7211fb5d18");--knock:url("./media/knock.webp?v=6a5cf08ad9e8");--terminus:url("./media/terminus.webp?v=4b87f13dfb8c");--keeper:url("./media/keeper.webp?v=8493f5878e28");--entrance:url("./media/entrance.webp?v=858adc027a4d");--studio:url("./media/studio.webp?v=5a0c6b3313de");--midnight:url("./media/midnight.webp?v=8f30cc916ad8");--harbor:url("./media/harbor.webp?v=750f693f628b");--shop:url("./media/shop.webp?v=b4e7c3ab60a3");--people:url("./media/people.webp?v=1a21712dc84f");--angry:url("./media/angry.webp?v=dae227bffef0");--happy:url("./media/happy.webp?v=56e661f62dcd")}
+@font-face{font-family:Yeonmu;src:url("./media/yeonmu.woff?v=3eddcb3814c1") format("woff");font-weight:700;font-display:swap}
+:root{--parcel:url("./media/parcel.webp?v=fb46697091ca");--darkroom:url("./media/darkroom.webp?v=4a7211fb5d18");--knock:url("./media/knock.webp?v=6a5cf08ad9e8");--terminus:url("./media/terminus.webp?v=4b87f13dfb8c");--keeper:url("./media/keeper.webp?v=8493f5878e28");--entrance:url("./media/entrance.webp?v=858adc027a4d");--studio:url("./media/studio.webp?v=5a0c6b3313de");--midnight:url("./media/midnight.webp?v=8f30cc916ad8");--harbor:url("./media/harbor.webp?v=750f693f628b");--shop:url("./media/shop.webp?v=b4e7c3ab60a3");--people:url("./media/people.webp?v=1a21712dc84f");--angry:url("./media/angry.webp?v=dae227bffef0");--happy:url("./media/happy.webp?v=56e661f62dcd")}
 :root{
  --gold:#f0c47e;--ink:#14201f;--line:#c9b17e43;--wheat:#eee4d4;--dust:#bfb9aa;--teal:#8ad0b3;
  --serif:Yeonmu,"Nanum Myeongjo",Batang,serif;--round:9px;--frame:min(1150px,94vw);
@@ -2018,6 +2018,162 @@ button.drkSelect.drkOn:before{position:absolute;top:13px;right:13px;background:#
  .drkTools .drkStatus{font-size:.89rem}
 }
 
+/* Returned mail. The map pins use the same coordinates in each edition. */
+.cover .knCollection{grid-template-columns:repeat(3,minmax(0,1fr));width:clamp(390px,33vw,490px);gap:7px}
+.pstPoster,.pstBanner,.pstHero{background:linear-gradient(90deg,#081516f2,#07191b99 36%,#081d1d0d 72%,#08101444),var(--parcel) 55% 53%/cover;text-align:left;color:#ffedcd;text-shadow:0 2px 8px #000}
+.pstPoster{grid-column:1/-1;aspect-ratio:2.12;width:100%;justify-content:flex-start;padding:23px;border:1px solid #dfba7bab;box-shadow:0 8px 30px #050808ba}
+.pstPoster small,.pstHero small{color:#ffcc90;font-weight:600;letter-spacing:.085em}
+.pstPoster strong{display:block;margin:9px 0 18px;font:700 clamp(1.85rem,2.36vw,2.35rem)/1.25 var(--serif);letter-spacing:-.055em}
+.pstPoster em{display:flex;align-items:center;gap:8px;font-size:.93rem;font-style:normal;color:#f9d28c}
+.pstPoster:hover{filter:brightness(1.1)}
+.cover .knCollection :is(.busPoster,.busPoster.knPoster,.drkPoster){grid-column:auto;aspect-ratio:auto;width:100%;min-height:72px;padding:7px 5px;text-align:center;justify-content:center;align-items:center;background-color:#08212480;box-shadow:inset 0 0 0 200px #04141959}
+.cover .knCollection .drkPoster span small,.cover .knCollection .drkPoster span em,.cover .knCollection .drkPoster span br{display:none}
+.cover .knCollection .drkPoster span strong,.cover .knCollection .busPoster.knPoster strong,.cover .knCollection .busPoster:not(.knPoster) strong{font:700 clamp(.92rem,1.1vw,1.08rem)/1.36 var(--serif);margin:0;text-shadow:0 1px 3px black,0 0 9px black;letter-spacing:-.04em}
+.cover .knCollection .drkPoster span br{display:block}
+.dialog[data-page=postGuide]{width:min(620px,100%)}
+.dialog[data-page=post]{width:min(1000px,100%);max-height:96dvh;background:#102325}
+.dialog:is([data-page=postGuide],[data-page=post]) .modalBody{padding:0;line-height:1.6}
+.dialog:is([data-page=postGuide],[data-page=post]) .modalhead{background:#0d191c;z-index:7;padding:5px 18px}
+.dialog:is([data-page=postGuide],[data-page=post]) .modalhead h2{font-size:1.15rem}
+.pstHero{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:12px 24px;border-bottom:1px solid #caa27177;background-position:58% 46%}
+[data-page=postGuide] .pstHero{aspect-ratio:2.37;background-position:55% center;padding:24px 32px}
+.pstHero h2,.pstHero h3,.pstPage h3{font:700 1.52rem/1.4 var(--serif);margin:3px 0;letter-spacing:-.04em}
+.pstHero h2{font-size:clamp(1.93rem,4vw,2.6rem)}
+.pstHero>span{background:#091b1fe0;color:#ffd699;padding:4px 12px;border:1px solid #ffce8880;border-radius:3px;font-size:.92rem;white-space:nowrap}
+.pstBrief small{color:#d6cdba}
+.pstBody{padding:16px 24px 20px;background:radial-gradient(ellipse at left top,#42635b70,transparent 78%)}
+.pstBody h4{font:700 1.02rem/1.45 var(--serif);color:#f3cf92;margin:0 0 10px}
+.pstBody p{margin:7px 0;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.pstBody button{min-height:44px}
+.pstBody button:focus-visible,.pstPoster:focus-visible{outline:3px solid #fffadc;outline-offset:2px}
+.pstSplit{display:grid;gap:26px;grid-template-columns:minmax(0,41fr) minmax(0,59fr)}
+.pstLeft{padding-top:6px}
+.pstTabs,.pstEndChoices{display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:15px}
+.pstTabs button,.pstYear{font-size:.9rem;min-width:0;padding:4px;letter-spacing:-.025em}
+.pstTab i{display:inline-block;width:18px;height:13px;background:linear-gradient(32deg,transparent 46%,#554534 47% 52%,transparent 53%) 0 0/51% 75% no-repeat,linear-gradient(-32deg,transparent 46%,#554534 47% 52%,transparent 53%) 100% 0/51% 75% no-repeat,var(--tint);border-radius:2px;flex:none}
+.pstDone{color:#ace3cb}
+.pstBody :is(.pstTabs,.pstBar) .pstOn{border-color:#e5b879;color:#ffda94;background:#58432c;box-shadow:inset 0 0 0 1px #c59e68}
+.pstPaper,.pstNote,.pstEnding{position:relative;overflow:hidden;padding:24px;box-shadow:0 8px 15px #0004;border-radius:3px;font-family:var(--serif);background:linear-gradient(102deg,#fff3,transparent 40%,#4829170c 50%,#fff2 51%,transparent),#ecd4aa;color:#35251b;border:1px solid #ffeac9}
+.pstPaper{background:linear-gradient(110deg,#fff5,transparent 68%,#ffefc94a),var(--tint);padding:22px 18px}
+.pstPaper:before,.pstNote:before,.pstEnding:before{content:'';position:absolute;inset:0 0 auto;height:6px;background:repeating-linear-gradient(-54deg,#91412e 0 13px,#f0deb8 13px 21px,#295167 21px 34px,#f0deb8 34px 42px)}
+.pstPaper small,.pstNote small,.pstEnding small{color:#533127;letter-spacing:.055em;font-weight:700}
+.pstPaper strong{display:block;font:700 clamp(1.23rem,1.67vw,1.54rem)/1.5 var(--serif);margin:16px 0 8px}
+.pstPaper p{font:700 1.1rem/1.5 var(--serif);border-bottom:1px solid #261a165e;padding:0 0 9px;clear:both}
+.pstPaper>div:last-child,.pstNote>div{text-align:right;font-size:.91rem}
+.pstStamp{color:#4a302a;float:right;display:flex;flex-direction:column;justify-content:center;width:76px;aspect-ratio:1;text-align:center;transform:rotate(11deg);border:3px double currentColor;border-radius:50%;font:700 12px/1.6 Georgia,serif;opacity:.85}
+.pstStamp i{font:700 10px/1.6 var(--serif);margin:auto;width:85%;border-bottom:1px solid currentColor}
+.pstStamp i:last-child{border:0;border-top:1px solid currentColor}
+.pstRubbing,.pstAt,.pstFact,.pstSite,.pstPage blockquote{padding:12px 14px;background:#08171796;border-left:3px solid #d6b377;margin:14px 0 0;border-radius:3px}
+.pstRubbing span,.pstAt b,.pstAt small,.pstSite b,.pstPage blockquote small{color:#f0c081;display:block}
+.pstRubbing span{display:flex;align-items:center;gap:6px;font-size:.9rem;margin-bottom:3px}
+.pstBody .pstHelp{color:#d1d3c4;font-size:.94rem;margin:12px 0}
+.pstBar{display:flex;gap:6px;align-items:center;justify-content:space-between;margin-bottom:9px}
+.pstBar h4{margin:0}.pstBar>div{display:flex;gap:5px}.pstYear{padding:6px 14px}
+.pstMap{position:relative;isolation:isolate;width:100%;aspect-ratio:660/436;box-shadow:0 4px 12px #0005;border-radius:3px;background:#dac9a0}
+.pstMap>svg{display:block;width:100%;height:auto;border-radius:3px}
+.pstBody .pstPin,.pstStatic>b{position:absolute;translate:-50% -50%;display:grid;place-items:center;padding:0;width:44px;height:44px;min-height:44px;border:0;background:transparent;border-radius:100%;z-index:2}
+.pstPin b,.pstStatic>b{display:grid;place-items:center;width:32px;height:32px;background:#132f35;color:#fff7d9;border:2px solid #fff0c4;border-radius:50%;box-shadow:0 2px 5px #0008;font:700 17px/1 Georgia,serif}
+.pstPin span{position:absolute;left:50%;translate:-50% 0;top:calc(50% + 15px);white-space:nowrap;padding:3px 6px;border-radius:3px;color:#fff6da;background:#122a30f5;font-size:.79rem;line-height:1.25;letter-spacing:-.025em}
+.pstMap .pstPin.pstUsed b{background:#387561}
+.pstMap button.pstPin:is(.pstOn,:hover,:focus-visible) :is(b,span),.pstStatic>b{background:#973d27;color:white}
+.pstMap button.pstPin.pstOn b{box-shadow:0 0 0 3px #ac311ead}
+.pstMap button.pstPin:is(:hover,:active,:focus-visible){background-color:transparent}
+.pstBody .pstSite{margin:10px 0;padding:7px 12px;font-size:.93rem}
+.pstSite b{display:inline}
+.pstBody .pstSite p{margin:1px 0}
+.pstBody p.pstError{margin:10px 0;padding:9px 12px;background:#4e2720;color:#ffe5bd;border-left:3px solid #ef8d6c}
+.pstActions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:16px;padding-top:14px;border-top:1px solid #c5ab814b}
+.pstPeople{display:grid;gap:9px}
+.pstPerson{justify-content:flex-start;gap:15px;text-align:left;padding:5px 12px}
+.pstPerson .por{width:65px;flex:none}
+.pstPerson>span:not(.por){flex:1}
+.pstPerson b,.pstPerson small{display:block}
+.pstPerson b{color:#f9d294;font-family:var(--serif);font-size:1.08rem;margin-bottom:4px}
+.pstPerson small{color:#cbcabe}
+.pstNote{align-self:start;line-height:1.85}
+.pstNote p{font-size:1.12rem;line-height:2.05;background:repeating-linear-gradient(transparent 0 calc(2.05em - 1px),#98795455 calc(2.05em - 1px) 2.05em)}
+.pstNote strong{font-size:1rem;display:inline-block;border:3px double #942f1c;color:#942f1c;border-radius:2px;padding:3px 10px;transform:rotate(-6deg)}
+.pstPage blockquote{font-family:var(--serif);font-size:1.07rem;margin:8px 0}
+.pstPage blockquote small{margin-top:4px}
+.pstBody .pstFact{color:#b8e2ce;border-color:#80c3b3;margin-top:12px}
+.pstLast,.pstEnding{margin:6px auto;max-width:708px}
+.pstLast>small,.pstFoot{color:#e7c28a}
+.pstLast h3,.pstEnding h3{margin:10px 0 15px}
+.pstLast p,.pstEnding p{line-height:1.86;margin:10px 0}
+.pstEndChoices{margin:18px 0 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pstEnding{background:linear-gradient(145deg,#ffebc8,#e9d3ac);padding:34px}
+.pstEnding blockquote{background:#d4b78370;border-color:#95472d;font-size:1.12rem}
+.pstEnding footer{border-top:1px solid #7049335e;padding-top:12px;text-align:right;font-size:.94rem}
+.pstFoot{text-align:center}
+body:not([data-motion=low]) .pstNote strong{animation:pstSeal .35s ease-out both}
+@keyframes pstSeal{0%{opacity:0;transform:scale(2.2) rotate(-14deg)}58%{opacity:1;transform:scale(.92) rotate(-6deg)}100%{transform:rotate(-6deg)}}
+@media(max-width:950px){
+ .cover .knCollection{width:min(100%,415px)}
+ .pstSplit{gap:16px}
+ .pstBody{padding:14px 16px 16px}
+ .pstTabs button{font-size:.87rem}
+ .pstTab i{display:none}
+}
+@media(max-width:760px){
+ .pstSplit{grid-template-columns:minmax(0,1fr);gap:12px}
+ .pstHero{padding:9px 14px}.pstHero h3{font-size:1.26rem}.pstHero>span{font-size:.85rem;padding:4px 8px}
+ .pstLeft{padding-top:0}.pstTabs{margin-bottom:10px}
+ .pstPaper,.pstNote,.pstEnding{padding:17px 14px 13px}
+ .pstPaper strong{margin:5px 0 4px;font-size:1.17rem}.pstPaper p{margin:4px 0;padding-bottom:5px;font-size:1rem}
+ .pstStamp{width:59px;font-size:10px}.pstStamp i{font-size:9px}
+ .pstRubbing,.pstAt{margin-top:10px;padding:9px 11px}
+ .pstRubbing span{margin-bottom:0}.pstBody .pstHelp{margin:7px 0 0}
+ .pstBar h4{font-size:.96rem}.pstYear{padding:3px 10px}
+ .pstActions button{flex:1 1 120px}
+ .pstEndChoices{grid-template-columns:1fr}
+ .pstPerson .por{width:56px}
+ .pstEnding h3{font-size:1.38rem}
+ .pstBody .pstSite{min-height:65px}
+}
+@media(max-width:420px){
+ .pstBody{padding:12px 10px 14px}
+ .pstPin b,.pstStatic>b{width:27px;height:27px;min-height:27px;font-size:14px}
+ .pstPin span{font-size:11px;top:calc(50% + 12px);padding:3px 4px}
+ .pstTab{font-size:.8rem}
+ .pstHero small{letter-spacing:.01em}
+}
+@media(max-width:920px),(max-height:590px){
+ .cover .knCollection{width:min(100%,420px);gap:6px}
+ .pstPoster{min-height:86px;aspect-ratio:auto;padding:10px 15px}
+ .pstPoster strong{font-size:1.4rem;margin:2px 0}
+ .pstPoster em{display:none}
+ .cover .knCollection :is(.drkPoster,.busPoster,.busPoster.knPoster){min-height:50px}
+ .cover .knCollection .drkPoster span strong,.cover .knCollection .busPoster.knPoster strong,.cover .knCollection .busPoster:not(.knPoster) strong{font-size:.87rem}
+}
+@media(max-width:380px){
+ .cover .knCollection{grid-template-columns:1.15fr .92fr .94fr}
+ .cover .knCollection .drkPoster span strong,.cover .knCollection .busPoster.knPoster strong,.cover .knCollection .busPoster:not(.knPoster) strong{font-size:.8rem}
+ .pstYear{font-size:.86rem}
+ .pstRubbing{font-size:.93rem}
+}
+@media(prefers-reduced-motion:reduce){.pstNote strong{animation:none!important}}
+.pstMark{width:47px;height:47px;float:left;display:block;margin:2px 12px 1px 0;color:#f6ce87;transform:rotate(-8deg)}
+.pstSite .pstMark{width:42px;height:42px;color:#a4e0cf;transform:rotate(6deg)}
+.pstSite,.pstRubbing{display:flow-root}
+.pstInk{display:inline-block;width:.82em;height:.9em;vertical-align:-.06em;margin-right:3px;transform:rotate(-12deg);border-radius:40% 60% 55% 42%;filter:blur(.7px);background:radial-gradient(ellipse at center,#3e3840ed 7%,#44303891 58%,transparent 72%),linear-gradient(130deg,transparent 32%,#3e3543b5 47%,transparent 62%);box-shadow:4px -3px 4px -4px #472b32ad,-6px 6px 2px -6px #2c2928}
+@media(min-width:761px) and (max-height:820px){
+ .dialog[data-page=post]{width:min(928px,100%)}
+ .pstHero{padding:7px 21px}
+ .pstBody{padding:10px 18px 14px}
+ .pstActions{margin-top:10px;padding-top:9px}
+ .pstPage .pstHero h3{font-size:1.32rem;margin:0}
+ .pstBody .pstSite{margin:7px 0}
+}
+@media(max-width:880px){
+ .cover .knCollection{position:static}
+}
+@media(max-width:760px){
+ .pstMark{width:39px;height:39px;margin-right:10px}
+ .pstRubbing .pstMark{margin-top:4px}
+ .pstSite .pstMark{width:36px;height:36px}
+}
+
+
 </style></head>
 <body>
 <div class="weather" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -2028,7 +2184,7 @@ button.drkSelect.drkOn:before{position:absolute;top:13px;right:13px;background:#
 <audio id="audio2" loop preload="none" src="./media/audio2.mp3?v=33ae90433ccc"></audio>
 <audio id="audio3" loop preload="none" src="./media/audio3.mp3?v=31dae2e5e479"></audio>
 <audio id="audio4" loop preload="none" src="./media/audio4.mp3?v=b63857307f14"></audio>
-<audio preload="none" id="fx-door" src="./media/fx-door.mp3?v=8500c3dc1e5e"></audio><audio preload="none" id="fx-felt" src="./media/fx-felt.mp3?v=b77d9f3b2eb5"></audio><audio preload="none" id="fx-coin" src="./media/fx-coin.mp3?v=45dce8082676"></audio><audio preload="none" id="fx-snap" src="./media/fx-snap.mp3?v=7bcd1b1b663c"></audio><audio preload="none" id="fx-sale" src="./media/fx-sale.mp3?v=b05414ced03c"></audio><audio preload="none" id="fx-paper" src="./media/fx-paper.mp3?v=e19dbfce5b53"></audio><audio preload="none" id="fx-ring" src="./media/fx-ring.mp3?v=d0c4b2e6381f"></audio><audio preload="none" id="fx-dial" src="./media/fx-dial.mp3?v=cb6f88e4ecc4"></audio><audio preload="none" id="fx-deck" src="./media/fx-deck.mp3?v=e292516dac58"></audio><audio preload="none" id="fx-reject" src="./media/fx-reject.mp3?v=58a5c2829a5b"></audio><audio preload="none" id="fx-charm" src="./media/fx-charm.mp3?v=2a8a7d7d1c18"></audio><audio preload="none" id="fx-knocking" src="./media/fx-knocking.mp3?v=d0bc546f44a7"></audio><audio preload="none" id="fx-shutter" src="./media/fx-shutter.mp3?v=ce9f5fea8e1d"></audio>
+<audio preload="none" id="fx-door" src="./media/fx-door.mp3?v=8500c3dc1e5e"></audio><audio preload="none" id="fx-felt" src="./media/fx-felt.mp3?v=b77d9f3b2eb5"></audio><audio preload="none" id="fx-coin" src="./media/fx-coin.mp3?v=45dce8082676"></audio><audio preload="none" id="fx-snap" src="./media/fx-snap.mp3?v=7bcd1b1b663c"></audio><audio preload="none" id="fx-sale" src="./media/fx-sale.mp3?v=b05414ced03c"></audio><audio preload="none" id="fx-paper" src="./media/fx-paper.mp3?v=e19dbfce5b53"></audio><audio preload="none" id="fx-ring" src="./media/fx-ring.mp3?v=d0c4b2e6381f"></audio><audio preload="none" id="fx-dial" src="./media/fx-dial.mp3?v=cb6f88e4ecc4"></audio><audio preload="none" id="fx-deck" src="./media/fx-deck.mp3?v=e292516dac58"></audio><audio preload="none" id="fx-reject" src="./media/fx-reject.mp3?v=58a5c2829a5b"></audio><audio preload="none" id="fx-charm" src="./media/fx-charm.mp3?v=2a8a7d7d1c18"></audio><audio preload="none" id="fx-knocking" src="./media/fx-knocking.mp3?v=d0bc546f44a7"></audio><audio preload="none" id="fx-shutter" src="./media/fx-shutter.mp3?v=ce9f5fea8e1d"></audio><audio preload="none" id="fx-stamp" src="./media/fx-stamp.mp3?v=2dd3d635001d"></audio>
 <script>
 // 연무항, 1998년 11월. 금액 단위는 만원.
 const PEOPLE=[
@@ -4310,6 +4466,7 @@ function dayEnd(){
  if(g.bus)for(const row of g.bus)if(row.done===d)notices.push('17번 막차　'+BUS_STORIES[row.n][row.ok?'news':'mistake']);
  if(g.knocks)notices.push(...knockNotices(d));
  if(g.dark)notices.push(...darkNews(d));
+ if(g.parcel)notices.push(...postNews(d));
  collectPromises(d,notices);
  if(g.broadcasts?.[d])notices.push(g.broadcasts[d].news);
  if(g.calls[d])notices.push(g.calls[d].news);
@@ -4338,6 +4495,7 @@ function eligible(){return g.proof.length>=3&&g.clues.length>=4}
 function move(k,v=0){
  const t=cur(),i=g.index,s=g.stage;
  if(!Number.isInteger(v)||g.stage==='end')return false;
+ if(k.startsWith('pst'))return postMove(k,v);
  if(k.startsWith('drk'))return darkMove(k,v);
  if(k.startsWith('kn'))return knockMove(k,v);
  if(k.startsWith('bus'))return busMove(k,v);
@@ -4410,12 +4568,12 @@ function record(k,v=0){
  }else g.log.push([k,v]);
  return true
 }
-function pack(){return {version:9,episode:g.episode,mode:g.mode,classic:g.classic,seed:g.seed,bid:g.stage==='desk'?g.bid:null,log:g.log.map(pair=>pair.slice())}}
+function pack(){return {version:10,episode:g.episode,mode:g.mode,classic:g.classic,seed:g.seed,bid:g.stage==='desk'?g.bid:null,log:g.log.map(pair=>pair.slice())}}
 function replay(b){
  const old=g;
  try{
   const {version,episode,mode,classic,seed,log,bid}=b;
-  if(!Number.isInteger(version)||version<1||version>9||
+  if(!Number.isInteger(version)||version<1||version>10||
      !Number.isInteger(seed)||seed<100000||seed>999999||
      !Array.isArray(log)||log.length>2000)throw Error();
   if(version>=2&&(![0,1,2].includes(mode)||typeof classic!=='boolean'))throw Error();
@@ -4425,7 +4583,8 @@ function replay(b){
    if(!Array.isArray(pair)||pair.length!==2||typeof pair[0]!=='string'||!Number.isInteger(pair[1]))throw Error();
    const [cmd,value]=pair;
    // A valid action in the current game can still be foreign to an older log.
-   if((version<9&&cmd.startsWith('drk'))||
+   if((version<10&&cmd.startsWith('pst'))||
+      (version<9&&cmd.startsWith('drk'))||
       (version<8&&cmd.startsWith('kn'))||
       (version<7&&cmd.startsWith('bus'))||
       (version<6&&/^(rv|ln|district)/.test(cmd))||
@@ -5448,10 +5607,18 @@ const STUDIES=[
  ['여덟 시의 증언','Tangle Tower','https://store.steampowered.com/app/359510/','인물의 대사 세 줄을 사진과 대조한다. 사진으로 확인할 수 없는 주장과 실제로 틀린 말을 구분한다.'],
  ['증거를 내밀다','Tangle Tower','https://store.steampowered.com/app/359510/','증언만 골라서는 진행되지 않는다. 물증을 함께 짚어야 손님이 감췄던 사연을 들을 수 있다.'],
  ['두 장의 동선','Viewfinder','https://store.steampowered.com/app/1382070/','앞선 장면들을 한 자리에 펼쳤다. 소지품과 손의 흔적으로 같은 사람이 찍힌 두 장을 고른다.'],
- ['정정 기사','Tangle Tower','https://store.steampowered.com/app/359510/','마지막 심문은 손님들의 말을 다시 읽는 자리다. 명예를 회복하는 기사를 어떤 사진과 함께 남길지 플레이어가 정한다.']
+ ['정정 기사','Tangle Tower','https://store.steampowered.com/app/359510/','마지막 심문은 손님들의 말을 다시 읽는 자리다. 명예를 회복하는 기사를 어떤 사진과 함께 남길지 플레이어가 정한다.'],
+ ['반송함','Lake','https://store.steampowered.com/app/1118240/','낡은 주소를 단서 삼아 우편물을 직접 전달하는 사건을 만들었다. 세 편지 중 어떤 편지부터 배달할지는 손님을 만나기 전부터 선택할 수 있다.'],
+ ['두 장의 지도','Carto','https://store.steampowered.com/app/1172450/','같은 좌표에 다른 시절의 주소를 놓았다. 번호와 주소를 함께 표시해 작은 화면에서도 위치를 비교할 수 있다.'],
+ ['번진 소인','Carto','https://store.steampowered.com/app/1172450/','소인에서 남은 선과 모양을 글로 풀었다. 같은 끝자리를 가진 옛 번지 둘 중 맞는 무늬를 찾는다.'],
+ ['낯익은 골목','Carto','https://store.steampowered.com/app/1172450/','선택한 건물에는 소인이나 현재 가게의 풍경을 표시한다. 점선으로 지나온 길과 다음 행선지를 구별했다.'],
+ ['별이의 편지','Lake','https://store.steampowered.com/app/1118240/','주소에 도착한 다음에는 봉투에 남은 호칭으로 사람을 찾는다. 잘못 짚은 이름은 장부에 남지 않는다.'],
+ ['배달 순서','Lake','https://store.steampowered.com/app/1118240/','먼저 만난 사람의 말이 다음 증언을 바꾼다. 같은 세 통에서도 여섯 가지 동선과 다른 기억이 나온다.'],
+ ['다시 만날 곳','Carto','https://store.steampowered.com/app/1172450/','첫 배달 때 약속한 지물을 기억하면 세 사람이 만날 장소를 찾을 수 있다. 앞선 대화도 다시 확인할 수 있다.'],
+ ['녹음기의 뒷면','Lake','https://store.steampowered.com/app/1118240/','마지막 인사를 누구와 함께 들을지는 플레이어가 정한다. 본편의 영업 결말과 이웃들의 후일담을 따로 기록한다.']
 ];
 function studies(){
- return '<p class="infoBox">제9판　·　사진관의 불 꺼진 밤<br>게임은 인터넷 연결 없이 실행된다. 참고 글은 인터넷이 필요하며 Windows 패키지에서는 외부 페이지가 열리지 않는다.</p>'+STUDIES.map(([n,title,url,desc],i)=>sect(String(i+2).padStart(2,'0')+'　'+n,`<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a><p>${desc}</p>`)).join('')+'<hr>'
+ return '<p class="infoBox">제10판　·　수취인 불명<br>게임은 인터넷 연결 없이 실행된다. 참고 글은 인터넷이 필요하며 Windows 패키지에서는 외부 페이지가 열리지 않는다.</p>'+STUDIES.map(([n,title,url,desc],i)=>sect(String(i+2).padStart(2,'0')+'　'+n,`<a href="${url}" target="_blank" rel="noopener noreferrer">${title} ↗</a><p>${desc}</p>`)).join('')+'<hr>'
 }
 
 
@@ -5595,7 +5762,7 @@ function threshold(){
 
 ;
 // One independent running game per case. Older snapshots are left untouched.
-const SERIES='ym.files.v9';
+const SERIES='ym.files.v10';
 let selected=2,slots=[null,null,null],albums=[{},{},{}];
 function activeSlot(){return g?.episode??selected}
 function allCases(){return [...CASES,...HARBOR.cases,...RADIO.cases]}
@@ -5620,7 +5787,7 @@ function loadFiles(){
  // Skip broken containers without overwriting them. A valid newer set of
  // slots wins as a unit, even if one of the older campaigns was erased.
  let data;
- for(const key of [SERIES,'ym.files.v8','ym.files.v7','ym.files.v6','ym.files.v5','ym.files.v4','ym.files.v3']){
+ for(const key of [SERIES,'ym.files.v9','ym.files.v8','ym.files.v7','ym.files.v6','ym.files.v5','ym.files.v4','ym.files.v3']){
   const d=read(key,null);
   if(!d||!Array.isArray(d.slots)||![2,3].includes(d.slots.length))continue;
   if(!Number.isInteger(d.selected)||d.selected<0||d.selected>=d.slots.length)continue;
@@ -5687,7 +5854,7 @@ function restoreFiles(x){
   if(v5){
    if(![0,1,2].includes(active)||!data.third||!data.other||!(active===2?data.third.b:data.b))throw Error();
    const version=(active===2?data.third:data).b.version;
-   if(![5,6,7,8,9].includes(version))throw Error();
+   if(![5,6,7,8,9,10].includes(version))throw Error();
    for(const row of [data,data.other,data.third]){
     if(row.b!==null&&row.b?.version!==version)throw Error();
     if(version>=7){
@@ -6401,7 +6568,7 @@ function nightRefocus(k,v){
 }
 function nightShareText(){
  const p=nightPuzzle,r=midnightState.run;
- const desc='수상한 전당포 제9판 · 자정의 전당표\n'+p.title+' / '+Midnight.levels[p.level]+' / '+p.seed;
+ const desc='수상한 전당포 제10판 · 자정의 전당표\n'+p.title+' / '+Midnight.levels[p.level]+' / '+p.seed;
  const score=r.phase==='solved'?'\n내 기록 '+Midnight.points(p,r.hints,r.retries)+'점　·　추가 기록 '+r.hints+'건　·　오답 '+r.retries+'회':'';
  return '<p>난도와 번호만으로 같은 사건을 열 수 있어요. 아래 내용에는 정답과 보관 중인 장부가 들어 있지 않습니다.</p><textarea id="backup" readonly rows="4">'+desc+score+'\n외전에서 난도를 고르고 여섯 자리를 입력하세요.</textarea>'+btn('copy','사건 번호와 안내 복사','','prime wide')
 }
@@ -6986,7 +7153,7 @@ function rumorNews(){
 }
 function districtStrip(){
  const p=gossip(),banner=linkTeaser(),tip=g.courtesy?.[g.index];
- return `<div class="districtStrip">${darkPrompt(true)}${knockPrompt(true)}${busPrompt(true)}${banner}${p&&!p.fixed?btn('show','어제의 소문 · 해명하기','district','gossipBtn'):''}
+ return `<div class="districtStrip">${postPrompt(true)}${darkPrompt(true)}${knockPrompt(true)}${busPrompt(true)}${banner}${p&&!p.fixed?btn('show','어제의 소문 · 해명하기','district','gossipBtn'):''}
  ${tip!=null?'<small>✓ '+COURTESY[tip][2]+'　'+(tip===0?'가격 우대':tip===1?'제안 +1회':'마음이 풀렸다')+'</small>':''}</div>
  <div class="townSkip">${['손님','감정대','가격 제안'].map((s,n)=>btn('districtJump',s,n,'bare')).join('')}</div>`
 }
@@ -6999,7 +7166,7 @@ function districtPage(){
  const id=cur().who,serving=['desk','receipt'].includes(g.stage),p=gossip(),deal=g.courtesy?.[g.index],a=feelings(id);
  const hint=['호감 54 · 신뢰 40 이상','신뢰 55 이상','분노 10 이상 · 감정 1회 필요',!hasRoom(0)?'찻자리 설치 필요':teaServed()?'오늘 사용 완료':'찻자리'];
  const options=COURTESY.map(([q,r,name,desc],n)=>`<div>${btn('districtTalk','<b>'+name+'</b><small>'+(n<2&&a.anger>=24?'분노 24 미만 필요':hint[n])+'</small>',n,'secondary',!courtesyReady(n))}<small>${desc}</small></div>`).join('');
- return `${darkPrompt(false,true)}${knockPrompt(false,true)}${busPrompt(false,true)}<div class="townTop">${btn('links','골목의 사연','','secondary',!['desk','paper','night'].includes(g.stage))}${btn('show','가게 확장','rooms','secondary')}</div>
+ return `${postPrompt(false,true)}${darkPrompt(false,true)}${knockPrompt(false,true)}${busPrompt(false,true)}<div class="townTop">${btn('links','골목의 사연','','secondary',!['desk','paper','night'].includes(g.stage))}${btn('show','가게 확장','rooms','secondary')}</div>
  ${p?`<div class="townNote"><b>${p.fixed?'해명 완료':'전날의 소문 · '+p.name}</b><p>${p.fixed?'이웃들의 신뢰가 돌아왔다.':'어제 거절이 풀리지 않은 거래 '+p.n+'건. '+p.name+' 외 이웃들의 신뢰가 오늘만 '+p.cost+'씩 낮아진다.'}</p>
  ${p.fixed?'':['desk','paper','night'].includes(g.stage)?btn('districtCall','소문 해명 · '+(hasRoom(1)?'교환대 감정 +1회':'감정 1회 소모'),today(),'prime wide',!hasRoom(1)&&g.focus<1):'<small>아침이나 영업 중, 마감 전에 해명할 수 있다.</small>'}</div>`:''}
  ${serving?moodChart(id):''}
@@ -8500,7 +8667,7 @@ let knockDesk=null;
 const knName=n=>PEOPLE[BUS_STORIES[n].guests[BUS_STORIES[n].owner].id][0];
 const knNext=(rows,q,day)=>KNOCKS.findIndex((a,n)=>knReady(rows[n],day)&&q?.[n]?.done==null);
 function knockPoster(){
- return `<aside class="knCollection">${darkPoster()}${btn('show','<span><small>재방문 사건</small><strong>두 번째 노크</strong></span>'+ico('arrow',21),'knGuide','busPoster knPoster')}${busPoster()}</aside>`
+ return `<aside class="knCollection">${postPoster()}${darkPoster()}${btn('show','<span><small>재방문 사건</small><strong>두 번째 노크</strong></span>'+ico('arrow',21),'knGuide','busPoster knPoster')}${busPoster()}</aside>`
 }
 function knockGuide(){
  const n=g?knNext(g.bus||[],g.knocks,today()):-1,box=knCount(g?.knocks)===3;
@@ -9160,6 +9327,407 @@ function darkPage(){
 }
 
 ;
+// Slot indices stay stable between the two street plans. Parcel mail and
+// the original campaign's evening correspondence have independent ledgers.
+const POST_STREETS=[
+ ['등대 선착장','등대로 12','갈매기길 7','파도 아래 짧은 선 둘','빨간 등대가 있는 물양장. 기둥마다 젖은 밧줄이 감겨 있다.'],
+ ['시계 수리점','태엽길 7','갈매기길 17','시곗바늘 둘','벽에 걸린 괘종시계가 모두 다른 때를 가리킨다.'],
+ ['백합 세탁소','정거장길 4','물결길 4','접힌 셔츠','뒤뜰에 흰 와이셔츠들이 깃발처럼 걸렸다.'],
+ ['파도 레코드','음반길 16','물결길 14','바늘이 닿은 원','유리창에 검은 원판이 빙글빙글 돈다.'],
+ ['연무 우체국','중앙로 9','언덕길 18','나팔 아래 봉투','낡은 반송함에서 세 통의 편지가 나왔다.'],
+ ['신문사 옥상','활자길 18','언덕길 8','네모난 활자 셋','기사를 조판하던 층 위로 커다란 안테나가 솟아 있다.']
+];
+const POST_BOX=[
+ {tag:'파란 봉투',color:'#91bbcd',place:0,date:'90. 10. 04',block:'갈매기길　□7',sign:'파도 아래에 짧은 선 두 개가 남아 있다.',to:'막배를 돌려 주신 분께',options:[6,0,1],who:2,
+  letter:'아저씨가 배를 한 번 더 띄워 주셨대요. 저는 풍랑 때문에 엄마가 못 온 줄로만 알았어요. 그런데 그날 부두에 누가 내렸어요?',
+  fact:'그날 막배에서 내린 건 사람 대신 작은 녹음기 한 대였다.',
+  news:'강칠복 선장이 8년 전 마지막 항해일지를 펼쳤다.',
+  promise:'저녁엔 불 밝힌 기둥 아래서 기다리겠다고 전해 줘. 밧줄을 두 번 감아 둔 데야.',
+  marker:'밧줄을 두 번 감은 기둥',spot:'등대 아래 계선주',detail:'기둥 아래에 주황색 구명조끼가 세 벌 놓였다.'},
+ {tag:'갈색 봉투',color:'#d8ac73',place:3,date:'90. 10. 05',block:'물결길　□4',sign:'둥근 테두리 위에 가느다란 바늘 하나가 걸쳐 있다.',to:'늘어진 테이프를 살려 주신 분께',options:[5,3,6],who:0,
+  letter:'처음엔 파도 소리밖에 안 났어요. 고쳐 주신 뒤로는 엄마가 숨을 들이마시는 소리도 들려요. 뒷면에도 뭐가 있었나요?',
+  fact:'테이프 뒷면에는 마지막 인사를 여러 번 연습하는 목소리가 남았다.',
+  news:'송미라가 서랍에서 손으로 감아 둔 카세트를 찾았다.',
+  promise:'오늘은 가게 문을 안 잠글게요. 유리창에 검은 원판이 빙글빙글 도는 곳에서 만나요.',
+  marker:'창가에서 도는 검은 원판',spot:'레코드점 진열창',detail:'가게 불은 꺼져 있었다. 턴테이블 위 조그만 바늘등만 켜져 있었다.'},
+ {tag:'붉은 봉투',color:'#e68f79',place:5,date:'90. 10. 06',block:'언덕길　□8',sign:'번진 잉크 아래에 네모난 활자 세 개가 보인다.',to:'내 이름을 신문에 싣지 않은 분께',options:[0,7,2],who:1,
+  letter:'신문에 제 이름이 없어서 다행이에요. 반 아이들이 자꾸 물으면 울었을 거예요. 그때 빼 주신 한 줄, 아직 갖고 계세요?',
+  fact:'기사에서 빠진 한 줄은 “딸에게만 들려주세요”라는 부탁이었다.',
+  news:'한서림 기자가 보도하지 않았던 취재 수첩을 꺼냈다.',
+  promise:'사람들 눈에 안 띄는 곳으로 하죠. 인쇄기 소리가 발밑에서 울리고 안테나가 머리 위에 있는 곳이요.',
+  marker:'발밑의 인쇄기와 머리 위 안테나',spot:'신문사 옥상 난간',detail:'안테나 아래서 잉크 냄새가 났다. 윤전기가 멈추자 도시가 조용해졌다.'}
+];
+const postName=n=>PEOPLE[POST_BOX[n].options[POST_BOX[n].who]][0];
+const POST_FIRST=[
+ '별이한테서 편지가 왔다고? 그 애 엄마가 섬 병원에서 녹음기를 보냈어. 칠흑 같은 밤이었지. 배에 기름이 떨어질 뻔했지만, 아이가 잠들기 전엔 닿아야 했어.',
+ '별이가 이걸 썼어요? 한쪽 릴이 깨져서 내 테이프를 하나 뜯었죠. 그 애가 가게에 앉아 한쪽 이어폰을 내 귀에 꽂아 주던 게 생각나요.',
+ '발신인이 별이네요. 그해 신문에 ‘파도를 건넌 목소리’라는 기사를 썼어요. 정작 기사를 쓰게 한 그 아이의 이름은 한 글자도 못 썼죠.'
+];
+// The previous listener changes the account. The sixth pair of routes also
+// changes who brings the recording, the original label or the printed proof.
+const POST_REPLY={
+ '01':'선장님이 마른 수건으로 싸 오셨어요. 원래는 앞면만 살려 달라셨죠. 뒷면에서 아이 이름을 부르는 소리가 나서 밤새 릴을 감았어요.',
+ '02':'선장님 배가 무단으로 출항했다고 취재하러 갔어요. 병원 도장이 찍힌 녹음기를 보고 수첩을 덮었죠. 기사에는 배 이름도 쓰지 않았어요.',
+ '10':'미라 씨가 그걸 고쳤군. 내 배에선 소리가 안 났거든. 잔뜩 젖은 것도 아닌데 말이야. 그날 항해일지엔 승객을 하나라고 적었어.',
+ '12':'미라 씨 가게에서 녹음을 들었어요. 기사를 쓰려는데 별이가 이어폰 줄을 꼭 쥐더군요. 그걸 놓아야 목소리까지 뺏긴다고 생각했대요.',
+ '20':'기자 양반이 그날 날 기다렸지. 항구에서 날 본 사람은 그 양반뿐이야. 품에 든 게 뭐냐길래, 아이 엄마를 모시고 왔다고 했네.',
+ '21':'기자님이 녹음해 간 건 파도 소리뿐이에요. 아이가 자기 엄마 목소리를 신문사에 가져가지 말아 달라고 부탁했거든요.'
+};
+const POST_FINISH={
+ '012':'서림은 기사 교정지를 뒤집었다. 뒷면에 별이가 크레용으로 그린 배와 카세트가 있었다.',
+ '021':'미라는 고장 난 릴을 손바닥에 올려놓았다. 작은 별 모양 스티커가 아직도 붙어 있었다.',
+ '102':'서림이 수첩 맨 뒤에 적힌 말을 읽었다. “별이가 열여덟 살이 되면 한 번 더 들려주세요.”',
+ '120':'칠복은 배표 한 장을 내밀었다. 승객 이름 칸에 “엄마 목소리”라고 적혀 있었다.',
+ '201':'미라가 낡은 상자를 열었다. 테이프 곽 안쪽엔 병원 주소와 어린 별이의 손바닥 도장이 남아 있었다.',
+ '210':'칠복이 항해일지를 펼쳤다. 잉크가 번진 도착 시각 옆에는 “아직 안 잔다. 다행이다.”라고 쓰여 있었다.'
+};
+const POST_ENDS=[
+ ['수취인 본인에게','별이는 전당포에서 혼자 이어폰을 꼈다. 아무도 듣지 못하게 문을 살며시 닫아 줬다. 한참 뒤, 별이가 쪽지를 내밀었다. “내일도 여기서 들어도 돼요? 집에 가면 또 엄마가 기다릴 것 같아서요.”','전당포 창가에 별이만 쓸 수 있는 작은 카세트가 놓였다.'],
+ ['반송되지 않은 답장','별이는 세 사람을 불렀다. 녹음기의 빈칸에 돌아가며 한마디씩 남겼다. 맨 마지막에 별이가 말했다. “엄마, 나 이제 혼자 안 자. 오늘은 내가 잘 자라고 해 줄게.”','세 사람이 새로 녹음한 답장 끝에 뱃고동이 한 번 울렸다.']
+];
+const postCan=()=>!!g&&['desk','night','paper','final'].includes(g.stage);
+function postLine(order,i){
+ const n=order[i];
+ return i===0?POST_FIRST[n]+' '+POST_BOX[n].promise:POST_REPLY[''+order[i-1]+n]
+}
+function postStep(q,day,k,v){
+ if(!Number.isInteger(v)||v<0||q.ending!=null)return false;
+ const {order,pending}=q;
+ if(order.length===3){
+  if(k==='pstSolve'&&q.solved==null&&v===order[0]){q.solved=day;return true}
+  if(k==='pstEnd'&&q.solved!=null&&v<2){q.ending=v;q.closed=day;return true}
+  return false
+ }
+ if(pending==null){
+  const n=Math.floor(v/6);
+  if(k!=='pstFind'||!POST_BOX[n]||order.includes(n)||POST_BOX[n].place!==v%6)return false;
+  q.pending=n;return true
+ }
+ if(k!=='pstGive'||v!==pending*3+POST_BOX[pending].who)return false;
+ order.push(pending);q.days.push(day);delete q.pending;return true
+}
+function postFresh(){return {order:[],days:[]}}
+function postMove(k,v){
+ if(!postCan())return false;
+ const q=g.parcel||postFresh();
+ if(!postStep(q,today(),k,v))return false;
+ g.parcel=q;
+ if(k==='pstEnd'){let before=g.rep;rep(1);q.change=g.rep-before}
+ return true
+}
+function postNews(day){
+ const q=g.parcel;if(!q)return [];
+ const rows=q.order.flatMap((n,i)=>q.days[i]===day?['연무 우편　'+POST_BOX[n].news]:[]);
+ if(q.closed===day)rows.push('연무 우편　'+POST_ENDS[q.ending][2]);
+ return rows
+}
+
+;
+// Street diagrams share coordinates so the corresponding parcels stay put
+// when switching maps. The controls sit on the east side of each storefront.
+const POST_PINS=[[162,136],[361,136],[560,136],[162,337],[361,337],[560,337]];
+let postMapSerial=0;
+function postMap(old=false,order=[],selected=-1){
+ const id='ym-quay-'+(++postMapSerial)+'-';
+ const ink=old?'#26455a':'#27383b',slate=old?'#526d77':'#426869',glass=old?'#527488':'#2e555b',light='#fff4cb',
+  sand=old?'#dcca9c':'#ece0bd',wall=old?'#e6d6ad':'#fff0c9',shade=old?'#999780':'#b8a77f',
+  rust=old?'#875f4c':'#a6412c',red=old?'#b87c56':'#dd5a37',gold=old?'#dec189':'#f1b454',
+  green=old?'#79826b':'#54725c',leaf=old?'#a6a577':'#9da965',roof=old?'#6d8991':'#579497';
+ const many=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+ const attr=(f='none',s='none',w=1,o=1)=>' fill="'+f+'" stroke="'+s+'" stroke-width="'+w+'" opacity="'+o+'"';
+ const path=(d,...a)=>'<path d="'+d+'"'+attr(...a)+'/>';
+ const line=(d,s=ink,w=1,o=1)=>path(d,'none',s,w,o);
+ const rect=(x,y,w,h,...a)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'"'+attr(...a)+'/>';
+ const circ=(x,y,r,...a)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'"'+attr(...a)+'/>';
+ const group=(transform,s)=>'<g transform="'+transform+'">'+s+'</g>';
+ const at=(x,y,s,k=1)=>group('translate('+x+' '+y+') scale('+k+')',s);
+ const turn=(angle,s)=>group('rotate('+angle+')',s);
+ const def=(key,s)=>'<g id="'+id+key+'">'+s+'</g>';
+ const use=(key,x,y,k=1)=>'<use href="#'+id+key+'" xlink:href="#'+id+key+'" transform="translate('+x+' '+y+') scale('+k+')"/>';
+ const grad=(key,a,b,dir='x2="0" y2="1"')=>'<linearGradient id="'+id+key+'" '+dir+'><stop stop-color="'+a+'"/><stop offset="1" stop-color="'+b+'"/></linearGradient>';
+ const url=k=>'url(#'+id+k+')';
+ const defs=grad('tide',old?'#23435d':'#123d49',old?'#658994':'#499796')+
+ grad('aged','#a36735','#fde2a8','x2=".98" y2=".4"')+
+ def('elm',line('M0 1v9',ink,2)+circ(2,2,6,ink,'none',0,.19)+circ(0,0,6,green,ink,.8)+circ(-1,-2,4.4,leaf)+line('M-3 -2l2 -2',light,1.2,.75))+
+ def('wave',line('M0 0q3 2 6 0q3 2 6 0m-8 3h6',light,.8,.4))+
+ def('boat',path('M-23 0h44l-7 8h-29z',ink)+path('M-21 -3h45l-6 6h-34z',wall,ink)+rect(-12,-10,18,7,sand,ink)+rect(-9,-9,5,4,glass)+rect(-2,-9,5,4,glass)+line('M-5 -10v-13l17 20',ink,1.3)+path('M-5 -23l10 3-10 2z',red)+line('M-20 7h38m-31 3h34',light,1.4,.8))+
+ def('tile',line('M0 4H8M2 7h7M13 2h3',ink,.65,.25))+
+ ['#c77555',roof,'#a39778'].map((h,n)=>def('h'+n,
+  path('M-13 7l4 4h22l7-7-7-4',ink,'none',0,.14)+path('M-13-6h22l5 3v9l-5 3h-22z',wall,ink,.85)+path('M9 9V0l5-3v9z',shade,ink,.75)+
+  path('M-15 0l5-7h21l5 5-6 3z',n===0&&old?shade:h,ink,.95)+line('M-12-3H9l4-2M-8 2v4m6-4v4m7-4v6',ink,1.3,.85)+line('M-10-5H8',light,1,.7))).join('')+
+ def('flag',line('M0 0v-27',ink,1.3)+path('M0 -26q7 4 16 1l-4 5 4 4q-8 3-16-2z',red,ink,1));
+ const coast='M206 -2V35L170 47v26l-21 10v28h38v30h-31v26h-23v12H90v12H54v21H-3V440h670V-2Z';
+ const inlet=path(coast,ink,ink,16)+path(coast,url('aged'),light,8)+path(coast,sand,ink,1.2);
+ const water=rect(0,0,660,436,url('tide'))+
+  many(44,i=>use('wave',3+(67*i%183),5+(33*i%204),(5+i%5)/7))+
+  many(3,i=>at(-i*5,-i*5,line('M192 0v25l-36 13v27l-20 8v47h-8v44H73v12H41v18H-5',light,.9,.42)))+
+  use('boat',79,37,.94)+use('boat',30,55,.57)+use('boat',42,167,.79)+
+  line('M20 23q3 -3 6 1q4 -6 9 -4m-2 9q3 -4 5 -1q3 -4 6 -3m69 114q5 -6 9 -2q2 -3 6 -3',light,1.4)+
+  many(3,i=>at(86+i*20,177-i*4,rect(0,-20,7,27,shade,ink)+line('M0 -18h7m-7 6h7m-7 6h7',ink,.7)));
+ const roads='M-5 234H665M-5 398H665M218 -5V443M413 -5V442M614 -5V442M198 34H665';
+ const alleys='M4 374H610M12 263H656M240 63H656M165 194H660M10 283H660M236 83H660M249 0V432M443 0V432M638 0V438M197 170V441M395 0V438M592 0V438';
+ const streets=line(alleys,ink,6,.35)+line(alleys,wall,4)+line(roads,ink,19,.73)+line(roads,light,17)+line(roads,shade,13,.51)+
+  '<path d="'+roads+'" stroke="'+wall+'" stroke-width="1.8" stroke-dasharray="8 5" fill="none"/>'+
+  [218,413,614].map(x=>at(x,234,many(5,j=>rect(-16,-6+j*2.6,5,1.3,wall)+rect(-6+j*2.6,12,1.3,5,wall)))).join('');
+ const blocks=[].concat(
+  [17,52,75,185,210,252,274,384,418].map((y,j)=>many(21,i=>{
+   const x=18+i*31+((j*7)%13);
+   if(x<228&&y<201||[218,413,614].some(v=>Math.abs(x-v)<16)||x>563&&y<86)return '';
+   return use('h'+((i+j*2)%3),x,y,(6+(i*3+j)%4)/10)
+  })),
+  [250,445,642].map((x,j)=>many(9,i=>use('elm',x-6,92+i*11,.85)+use('elm',x-7,290+i*10,.83))),
+  [22,188,383,582].map(x=>many(5,i=>use('elm',x,299+16*i,.97))),
+  [99,307].map(y=>many(22,i=>use('tile',156+(i*43)%475,y+(i*29)%70)))
+ ).join('');
+ const rail=line('M160 170v-47M361 188V85M560 188V85M162 370v-78M361 370v-78M560 370v-78',ink,8,.21)+line('M160 170v-47M361 188V85M560 188V85M162 370v-78M361 370v-78M560 370v-78',light,5);
+ const compass=at(611,50,circ(0,0,39,ink,'none',0,.14)+circ(0,0,36,sand,ink,2)+circ(0,0,31,'none',ink,.9)+
+  many(32,i=>turn(i*11.25,line('M0 -32v'+(i%4?3:7),ink,1)))+
+  many(8,i=>turn(i*45,at(0,0,path('M0 -29l5 25 -5 4-5 -4z',i===0?red:ink,ink,1)+path('M0 -26v24l-4 -2z',light),i%2?.62:1)))+circ(0,0,3,gold,ink));
+ // The lighthouse and five shopfronts cast short afternoon shadows.
+ const beacon=at(74,144,
+  path('M-32 -4h120v12H-32z',slate,ink,2)+path('M-32 -4l11-12h120L88 -4Z',shade,ink,1.6)+
+  many(12,j=>line('M'+(-20+j*10)+' -4l10-11',ink,.8,.6))+
+  path('M-12 -7l5-57h17l5 57q-15 5-27 0',red,ink,2)+path('M-11-26q11 4 25 0l-2-16q-11 3-21 0z',light,ink)+
+  path('M5-62l2 57 7-2-5-54',ink,'none',0,.29)+rect(-4,-18,7,12,ink)+
+  path('M-13 -64h26l-3 6h-20z',rust,ink,2)+rect(-9,-78,18,14,gold,ink,2)+
+  path('M0 -72L-66 -59V-83Z','#ffefa4','none',0,.55)+rect(-4,-76,7,10,light)+
+  path('M-12 -78L0-90 12-78Z',old?slate:red,ink,2)+line('M0 -89v-6M-13-64v-5h26v5M-5-68V-78M5-78v10',ink,1.5)+
+  many(3,j=>rect(24+23*j,-10,4,10,ink))+(old?use('flag',47,-9,.87):use('boat',36,-29,.71)));
+ const pane=(x,y,n=1,w=11,h=13)=>many(n,i=>at(x+i*(w+5),y,rect(0,0,w,h,glass,ink,1.3)+
+  path('M1 1h'+(w-2)+'L1 '+(h-2)+'z',old?wall:gold,'none',0,.64)+
+  line('M0 '+(h*.42)+'h'+w+'M'+w/2+' 0v'+h,wall,1.2)));
+ function shop(color,height=39){
+  return path('M-36 0l18 8h61l13 -11-22-11',ink,'none',0,.28)+
+   path('M-37 0v-'+height+'h58l14 -9v'+height+'l-14 9z',wall,ink,1.8)+
+   path('M21 0v-'+height+'l14 -9v'+height+'z',shade,ink,1.8)+
+   line('M-37-4h58l14-9M26-18v-9M31-22v-9',ink,2)+
+   rect(-15,-27,15,26,color,ink,1.6)+rect(-12,-24,9,12,glass,ink,.7)+circ(-3,-9,1.3,light)+
+   pane(-32,-26,1,12,16)+pane(4,-26,1,12,16)+
+   at(0,-height,path('M-41 1l12 -14h59l10 7-16 9z',color,ink,2)+
+    path('M23 1l7-14 10 7z',slate,ink,1.3)+many(8,i=>line('M'+(i*7-26)+' -11l-10 10',ink,1,.5))+
+    line('M-40 2l64 1 16-9',ink,2.6)+line('M-29 -13h57',light,1.3));
+ }
+ const clock=at(282,161,shop(old?shade:slate,43)+
+  at(-8,-60,path('M-20 -6L0 -25l20 19v22h-40Z',old?rust:roof,ink,1.8)+
+   path('M-24 -6L0 -27l24 21 -2 5L0 -18 -22 -1Z',slate,ink,1.7)+
+   circ(0,0,17,gold,ink,2)+circ(0,0,14,light,ink)+many(12,i=>turn(i*30,line('M0 -13v2',ink,1.5)))+
+   line(old?'M-7 -1L0 0V-9':'M-6 -6L0 0l9-5',ink,2.3)+circ(0,0,1.8,rust))+
+  (old?'':use('elm',18,1,.85)));
+ const laundry=at(480,161,shop(old?slate:roof,46)+
+  line('M-37 -50V-74M28 -55V-74M-37-71Q-2-60 28-71',ink,1.6)+
+  many(4,j=>at(-28+j*15,j>0&&j<3?-66:-69,path('M-6 0h4q2 4 4 0h4l3 5-4 2 -1 8h-9V7l-4 -2z',[light,old?sand:gold,wall,light][j],ink,.95)))+
+  many(7,i=>path('M'+(-38+i*8)+' -39h8v6q-4 7 -8 0z',i%2?wall:roof,ink))+
+  circ(-27,-11,10,light,ink,1.6)+circ(-27,-11,6,roof,ink)+path('M-32 -10q4 3 10 -2 -2 8 -10 2',light));
+ const disc=at(77,363,shop(old?roof:rust,42)+
+  at(-8,-59,circ(0,0,23,ink,wall,1.5)+many(4,i=>circ(0,0,12+2.5*i,'none',slate,.9))+
+   path('M-20 -7l8 -11 12 18zM12 17l9 -11L0 0Z',light,'none',0,.42)+
+   circ(0,0,9,old?gold:red,ink)+circ(0,0,2,light))+
+  many(7,i=>path('M'+(-38+i*8)+' -36h8v4q-4 6 -8 0z',i%2?wall:gold,ink))+
+  (old?'':line('M18-52v-20l13-5v19',ink,2.6)+circ(15,-52,4,ink)+circ(28,-58,4,ink)));
+ const post=at(282,362,shop(rust,49)+
+  path('M-42 -47l32-24 34 24z',wall,ink,1.9)+rect(-21,-59,25,14,gold,ink,1.6)+line('M-21-59l13 9 12-9',ink,1.5)+
+  many(4,i=>rect([-37,-18,1,18][i],-44,4,43,wall,ink,1.3))+
+  path('M-49 -1v-30q0 -6 9-6t9 6v30z',old?rust:red,ink,1.7)+rect(-47,-30,14,4,ink)+rect(-44,-22,8,6,light)+
+  line('M-49-3h18M-51-1h22',ink,2.5)+use('flag',26,-59,1));
+ const press=at(481,362,shop(old?shade:slate,66)+pane(-32,-57,3,12,16)+
+  rect(-33,-79,25,16,wall,ink,1.5)+line('M-28-75h14m-14 4h7m-7 4h7',ink,1.5)+rect(-19,-73,7,8,slate)+
+  line('M0-78l7 -36 7 36m-11 -17l9 10H2l8 -10H3m-3 -9h14m-16 4h18',ink,1.5)+
+  circ(7,-113,2.9,red,ink)+
+  (old?'':path('M15-99q-2 7 12 12Q16 -86 15 -99',light,ink,1.5)+line('M21 -91l6 -8M18 -91v13',ink,1.5)));
+
+ const grain=many(38,i=>line('M0 '+(i*37%436)+'l660 '+(i%5-2),i%4?ink:light,.7,.06));
+ const folds=rect(0,0,660,436,url('aged'),'none',0,old?.14:.06)+
+  line('M220 0v436M440 0v436M0 218h660',ink,5,.08)+line('M221 0v436M441 0v436M0 217h660',light,2,.55)+
+  line('M220 0v436M440 0v436M0 218h660',ink,.85,.3);
+ const rim=rect(4,4,652,428,'none',ink,8)+rect(5,5,650,426,'none',gold,1.7)+rect(9,9,642,418,'none',ink,1.1);
+ const route=[4,...order.filter(n=>POST_PINS[n])];
+ if(POST_PINS[selected])route.push(selected);
+ const links=route.slice(1).map((n,j)=>{
+  const [x,y]=POST_PINS[route[j]],[a,b]=POST_PINS[n],ghost=j===order.length;
+  if(x===a&&y===b)return '';
+  // Adjacent lanes keep all six delivery orders legible, including reversals.
+  const pair=[route[j],n].sort().join(''),offset=pair==='04'?-11:pair==='05'?11:0;
+  const east=pair==='34'?11:pair==='45'?-11:0;
+  const start=x+(route[j]===0?offset:east&&route[j]!==4?east:0);
+  const end=a+(n===0?offset:east&&n!==4?east:0);
+  const via=y===b&&y>200?pair==='35'?403:393:pair==='04'?229:pair==='05'?239:234;
+  const d=x===a?'M'+x+' '+y+'V'+b:'M'+start+' '+y+'V'+via+'H'+end+'V'+b;
+  const color=ghost?'#1a6f82':'#ac3424';
+  return line(d,light,8,ghost?.75:1)+'<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="'+(ghost?3:4.5)+'" stroke-dasharray="'+(ghost?'2 7':'9 6')+'"/>'+
+   at(x===a?x:(start+end)/2,x===a?270:via,turn(x===a?b>y?90:-90:a>x?0:180,path('M-8-7L9 0 -8 7-4 0Z',color,light,1.5)));
+ }).join('');
+ return '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" focusable="false" viewBox="0 0 660 436" stroke-linejoin="round" stroke-linecap="round"><defs>'+defs+'</defs>'+water+inlet+streets+blocks+rail+compass+beacon+clock+laundry+disc+post+press+grain+folds+links+rim+'</svg>'
+}
+
+
+;
+// UI-only state is discarded on close. Successful campaign actions are replayable.
+let parcelDesk=null;
+function postPoster(){
+ return btn('show',`<span><small>V10　/　연무 우체국</small><strong>수취인 불명</strong><em>배달 체험 ${ico('arrow',15)}</em></span>`,'postGuide','pstPoster')
+}
+function postGuide(){
+ const q=g?.parcel;
+ return `<div class="pstHero"><div><small>연무 우체국　/　반송 우편</small><h2>수취인 불명</h2></div></div>
+ <div class="busBrief pstBrief"><h3>“엄마 목소리가 배를 타고 왔대요.”</h3>
+ <p>낡은 우체통을 수리하던 대식 씨가 편지 세 통을 맡겼다. 반송함 안쪽에 끼어 있던 봉투다. 발신인은 모두 ‘별이’. 8년 전 주소와 희미한 소인을 보고 받는 사람을 찾아주자.</p>
+ <p>어느 편지부터 배달해도 됩니다. 먼저 만난 손님에 따라 다음 증언과 약속 장소가 달라집니다.</p>
+ ${btn('pstTrial','배달 체험 시작　'+ico('arrow'),0,'prime wide')}
+ <small>세 통을 연달아 배달합니다. 체험은 장부에 저장되지 않습니다.</small>
+ ${btn('pstResume',!g?'본편에서 시작　·　사건 0'+(selected+1):q?.ending!=null?'본편 후일담 읽기':!postCan()?'본편으로 돌아가기':q?'본편 배달 이어하기':'본편에서 배달하기',0,'secondary wide')}
+ <small>세 사건 모두 첫날부터 마지막 결정을 내리기 전까지 진행할 수 있습니다.</small></div>`
+}
+function postPrompt(small=false,archive=false){
+ const q=g.parcel;
+ if(postCan()&&q?.ending==null)
+  return btn('pstVisit',`<i>${q?.order.length||0}/3</i><span>수취인 불명</span><em>${!q?'배달 지도':q.order.length===3?'마지막 약속':'배달 계속'} ›</em>`,0,'busEntry pstBanner'+(small?' busSlim':''));
+ return archive&&q?.order.length?btn('pstVisit',q.ending!=null?'배달 기록　·　'+POST_ENDS[q.ending][0]:'배달 기록　·　'+q.order.length+'통',0,'secondary wide'):''
+}
+function postHistory(day){
+ const q=g.parcel;if(!q)return '';
+ return q.order.map((n,i)=>q.days[i]===day?`<div class="busLog"><b>배달 0${i+1}　·　${postName(n)}</b> ${POST_BOX[n].tag} ${btn('pstRead','편지와 증언',i,'bare')}</div>`:'').join('')+
+ (q.closed===day?btn('pstVisit','수취인 불명　·　'+POST_ENDS[q.ending][0],0,'secondary wide'):'')
+}
+function postOpen(trial=false,read=-1){
+ const q=trial?postFresh():g?.parcel||postFresh();
+ const live=trial||postCan();
+ if(!live&&!q.order.length)return;
+ const first=read>=0&&read<q.order.length?read:!live&&q.ending==null?q.order.length-1:-1;
+ parcelDesk={trial:trial?q:null,read:first,n:q.pending??POST_BOX.findIndex((_,i)=>!q.order.includes(i)),pin:-1,old:false,error:''};
+ fx('paper');show('post')
+}
+function postUI(k,v){
+ if(nightView)return;
+ if(k==='pstTrial'&&home&&(modal==='postGuide'||modal==='post'&&parcelDesk?.trial)){postOpen(true);return}
+ if(k==='pstResume'&&home&&modal==='postGuide'){
+  if(g){hide();react('continue','')}
+  else{begin();if(!record('open'))return;persist();redraw(true)}
+  if(postCan()||g?.parcel?.ending!=null)postOpen();return
+ }
+ if(!home&&g&&['pstVisit','pstRead'].includes(k)){postOpen(false,k==='pstRead'?v:-1);return}
+ if(modal!=='post'||!parcelDesk)return;
+ const d=parcelDesk,q=d.trial||g?.parcel||postFresh(),{n}=d,t=POST_BOX[n];
+ const save=(cmd,value)=>d.trial?postStep(q,0,cmd,value):record(cmd,value);
+ let changed=false,sound='paper',stay=false;
+ const oldPanel=panel.querySelector('.dialog'),scroll=oldPanel?.scrollTop||0;
+ d.error='';
+ if(k==='pstReview'&&q.order[v]!=null)d.read=v;
+ else if(k==='pstNext'&&d.read>=0){
+  d.read=-1;d.pin=-1;d.old=false;d.n=q.pending??POST_BOX.findIndex((_,i)=>!q.order.includes(i))
+ }else if(d.read>=0||!d.trial&&!postCan())return;
+ else if(k==='pstLetter'&&q.pending==null&&t&&POST_BOX[v]&&!q.order.includes(v)){d.n=v;d.pin=-1;stay=true}
+ else if(k==='pstYear'&&t&&q.pending==null){d.old=v===1;stay=true}
+ else if(k==='pstPin'&&t&&q.pending==null&&POST_STREETS[v]){d.pin=v;sound='snap';stay=true}
+ else if(k==='pstFind'&&t&&n===v&&d.pin>=0&&q.pending==null){
+  if(!save(k,n*6+d.pin)){
+   const street=POST_STREETS[d.pin];
+   d.error=street[2].split(' ')[0]===t.block.split('　')[0]?'길 이름은 맞지만 소인 무늬가 다릅니다. 같은 길에 있는 다른 건물을 찾아보세요.':'이곳은 예전에 '+street[2]+'였습니다. 1990년 지도로 바꿔 길 이름과 소인을 함께 보세요.'
+  }else{changed=true;sound='door'}
+ }else if(k==='pstGive'&&q.pending===n&&t&&t.options[v]!=null){
+  if(!save(k,n*3+v))d.error=PEOPLE[t.options[v]][0]+' 씨가 고개를 젓습니다. '+['막배의 항로를 바꿀 수 있었던 사람은 누구일까요?','고장 난 릴을 고칠 여분의 음반과 테이프가 있던 가게를 떠올려 보세요.','기사에서 이름을 뺄 수 있었던 사람을 찾아보세요.'][n];
+  else{d.read=q.order.length-1;changed=true;sound='stamp'}
+ }else if(k==='pstSolve'&&q.order.length===3&&q.solved==null){
+  if(!save(k,v))d.error='맨 먼저 만난 '+postName(q.order[0])+' 씨가 남긴 약속을 확인하세요. 단서는 ‘'+POST_BOX[q.order[0]].marker+'’입니다.';
+  else{changed=true;sound='charm'}
+ }else if(k==='pstEnd'&&q.solved!=null&&q.ending==null){
+  if(!save(k,v))return;changed=true;sound='stamp'
+ }else return;
+ fx(d.error?'reject':sound);
+ if(changed&&!d.trial){persist();redraw()}else show('post');
+ const sheet=panel.querySelector('.dialog');
+ if(!sheet)return;
+ sheet.classList.remove('enter');
+ if(stay||d.error){
+  sheet.scrollTop=scroll;
+  const el=sheet.querySelector('[data-a="'+k+'"][data-v="'+v+'"]');
+  el?.focus({preventScroll:true});
+  const target=d.error?sheet.querySelector('.pstError'):k==='pstPin'?sheet.querySelector('.pstSite'):el;
+  target?.scrollIntoView?.({block:'nearest'})
+ }
+}
+const postError=()=>parcelDesk.error?'<p class="pstError" role="alert">'+parcelDesk.error+'</p>':'';
+const postToggle=(k,v,txt,chosen,c,extra='')=>btn(k,txt,v,c+(chosen?' pstOn':''),false,'aria-pressed="'+!!chosen+'" '+extra);
+function postSealArt(id){
+ const marks=[
+  'M7 15q4-6 9 0t9 0t9 0M7 20q4-6 9 0t9 0t9 0M12 27h6m4 0h6',
+  'M20 10v10l9 4M20 5v2m0 26v2M5 20h2m26 0h2M20 20h.1',
+  'M15 10l-7 5 3 6 3-2v11h12V19l3 2 3-6-7-5q-5 9-10 0M15 11l5 9 5-9M20 20v9',
+  'M30 20a10 10 0 1 1-10-10M26 20a6 6 0 1 1-6-6M20 20h.1M31 8l-6 11-3 1',
+  'M11 15h5l10-6v11l-10-5M11 13v4M9 22h22v9H9zM9 22l11 6 11-6',
+  'M10 11h8v8h-8zM22 11h8v8h-8zM16 22h8v8h-8zM12 15h4m10-2v4m-8 9h4'
+ ];
+ return `<svg class="pstMark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="18.6" stroke-dasharray="63 3 22 1 25 3"/><circle cx="20" cy="20" r="16.2" stroke-width=".8"/><path d="${marks[id]}"/></svg>`
+}
+
+function postSlip(n,done=false){
+ const t=POST_BOX[n];
+ return `<div class="pstPaper" style="--tint:${t.color}"><div class="pstStamp" aria-label="연무항 소인 ${t.date}"><i>연 무 항</i>${t.date}<i>우　편</i></div><small>${done?'배달 완료':'반송　·　수취인 불명'}</small>
+ <strong>${t.block.replace('□','<i class="pstInk" role="img" aria-label="번진 자리"></i>')}</strong><p>${t.to}</p><div>보낸 이　별이</div></div>`
+}
+function postNav(q,back=''){
+ const d=parcelDesk,live=d.trial||postCan()||q.ending!=null;
+ return `<nav class="pstActions">${q.order.map((n,i)=>i!==d.read&&(d.read>=0||q.order.length===3||q.pending!=null)?btn('pstReview','0'+(i+1)+'　'+postName(n),i,'secondary'):'').join('')}
+ ${back&&live?btn('pstNext',back+'　›',0,'prime'):''}
+ ${d.trial?btn('pstTrial','처음부터',0,'secondary'):''}${btn('dismiss',d.trial?'체험 마치기':'닫기',0,'secondary')}</nav>`
+}
+function postShell(q,title,html){
+ return `<section class="pstPage"><header class="pstHero"><div><small>${parcelDesk.trial?'체험 중　·　저장 안 함':'연무 우체국　/　등기 대장'}</small><h3>${title}</h3></div><span>배달　${q.order.length} / 3</span></header><div class="pstBody">${html}</div></section>`
+}
+function postBoard(q){
+ const d=parcelDesk,{n,pin,old}=d,t=POST_BOX[n],s=POST_STREETS[pin];
+ const row=POST_BOX.map((b,i)=>q.order.includes(i)?btn('pstReview','✓ '+postName(i),q.order.indexOf(i),'pstDone'):postToggle('pstLetter',i,'<i style="--tint:'+b.color+'"></i>'+b.tag,n===i,'pstTab')).join('');
+ const pins=POST_PINS.map(([x,y],i)=>{
+  const addr=POST_STREETS[i],name=old?addr[2]:addr[0],used=q.order.some(j=>POST_BOX[j].place===i);
+  return postToggle('pstPin',i,'<b>'+(used?'✓':i+1)+'</b><span>'+name+'</span>',pin===i,'pstPin'+(used?' pstUsed':''),'style="left:'+x/6.6+'%;top:'+y/4.36+'%" aria-label="'+(i+1)+'번 '+name+(used?' 배달 완료':'')+'"')
+ }).join('');
+ return postShell(q,'반송 편지함',`<div class="pstSplit">
+ <div class="pstLeft"><h4>01　먼저 배달할 편지</h4><div class="pstTabs">${row}</div>
+ ${postSlip(n)}<div class="pstRubbing">${postSealArt(t.place)}<span>${ico('loupe',16)} 소인 단서</span>${t.sign}</div>
+ <p class="pstHelp">번지의 일부가 번졌습니다. 옛 지도에서 길 이름과 소인 무늬가 모두 맞는 곳을 찾으세요.</p></div>
+ <div class="pstRight"><div class="pstBar"><h4>02　연무항</h4><div>${postToggle('pstYear',1,'1990년',old,'pstYear')}${postToggle('pstYear',0,'1998년',!old,'pstYear')}</div></div>
+ <div class="pstMap">${postMap(old,q.order.map(j=>POST_BOX[j].place),pin)}${pins}</div>
+ <div class="pstSite" aria-live="polite">${s?`${old?postSealArt(pin):''}<b>${s[0]}</b>　${old?s[2]:s[1]}<p>${old?'우편 소인　·　'+s[3]:s[4]}</p>`:`<b>${old?'1990년 배달 구역도':'1998년 새 주소 지도'}</b><p>${old?'번호를 누르면 그 시절의 소인이 보입니다.':'1990년을 눌러 옛 주소와 소인을 확인하세요.'}</p>`}</div>
+ ${postError()}${btn('pstFind','이 주소로 찾아가기　'+ico('arrow'),n,'prime wide',pin<0)}</div></div>${postNav(q)}`)
+}
+function postDoor(q,n){
+ const t=POST_BOX[n],s=POST_STREETS[t.place];
+ return postShell(q,s[0],`<div class="pstSplit"><div>${postSlip(n)}<div class="pstAt"><small>주소 확인</small><b>${s[2]}　→　${s[1]}</b><p>${s[4]}</p></div></div><div>
+ <h4>03　누구에게 건넬까요?</h4><p class="pstHelp">봉투에 적힌 일을 해 준 사람에게 전달하세요.</p>
+ <div class="pstPeople">${t.options.map((id,i)=>btn('pstGive',actingPortrait(id,'','listen','')+`<span><b>${PEOPLE[id][0]}</b><small>${PEOPLE[id][1]}</small></span>${ico('arrow',16)}`,i,'secondary pstPerson')).join('')}</div>${postError()}</div></div>${postNav(q)}`)
+}
+function postReceipt(q,i){
+ const n=q.order[i],t=POST_BOX[n],next=q.order.length===3?(q.ending!=null?'후일담 보기':q.solved!=null?'마지막 선택':'약속 찾기'):q.pending!=null?'배달 계속':'다음 편지';
+ return postShell(q,postName(n)+'에게 도착한 편지',`<div class="pstSplit"><article class="pstNote"><small>${t.date}　·　${t.to}</small><p>${t.letter}</p><div>별이 올림</div><strong>배달 완료</strong></article>
+ <div><h4>배달 0${i+1}　/　${POST_STREETS[t.place][0]}</h4>${darkAsk(t.options[t.who],postLine(q.order,i))}
+ <p class="pstFact">${t.fact}</p>${i===0?'':`<p class="pstHelp">앞서 ${postName(q.order[i-1])} 씨를 만나고 왔다는 말에 들려준 이야기입니다.</p>`}</div></div>${postNav(q,next)}`)
+}
+function postFinal(q){
+ const o=q.order,t=POST_BOX[o[0]],where=POST_STREETS[t.place][0],route=o.map(postName).join('　→　');
+ if(q.solved==null){
+  return postShell(q,'세 사람의 약속',`<div class="pstSplit"><div><h4>배달 경로</h4><div class="pstMap pstStatic">${postMap(false,o.map(n=>POST_BOX[n].place))}${o.map((n,i)=>{const [x,y]=POST_PINS[POST_BOX[n].place];return `<b style="left:${x/6.6}%;top:${y/4.36}%">${i+1}</b>`}).join('')}</div><p class="pstFact">${route}</p></div>
+  <div><h4>04　어디서 다시 만날까요?</h4><p>세 사람이 살려 낸 건 엄마가 섬에서 보내온 목소리였다. 아무도 듣지 못한 뒷면을 별이에게 들려줄 때다.</p>
+  <blockquote>“${t.promise}”<small>첫 번째 배달　·　${postName(o[0])}</small></blockquote>
+  <p class="pstHelp">처음 만난 손님이 알려 준 약속 장소로 가세요.</p>
+  <div class="pstPeople">${[1,2,0].map(i=>btn('pstSolve',POST_BOX[i].spot+ico('arrow',16),i,'secondary')).join('')}</div>${postError()}</div></div>${postNav(q)}`)
+ }
+ if(q.ending==null)return postShell(q,'별이가 기다린 곳',`<div class="pstLast"><small>${where}　/　${route}</small><h3>“녹음 끝에 제 이름이 있었어요.”</h3>
+ <p>${t.detail} ${POST_FINISH[o.join('')]}</p><p>교복 입은 여학생이 가방에서 녹음기를 꺼낸다. 어릴 때 부친 편지가 뒤늦게 배달됐다는 소식을 듣고 달려온 별이다.</p>
+ <p>“엄마가 섬 병원에 있을 때 매일 들었어요. 앞면이 끝나면 처음으로 돌려서요. 뒷면엔 아무것도 없는 줄 알았는데…”</p>
+ <p>미라가 테이프를 가만히 뒤집었다. 통통, 창문에 빗방울이 부딪히는 소리. 잠시 뒤 귀에 익은 목소리가 들렸다. 별이가 정지 버튼을 누르고 나를 올려다봤다. “나머지는 어디서 들을까요?”</p>
+ <div class="pstEndChoices">${btn('pstEnd','혼자 들을 자리 마련하기',0,'prime')}${btn('pstEnd','다 같이 듣고 답장 녹음하기',1,'secondary')}</div><small>후일담이 정해집니다. ${parcelDesk.trial?'체험은 저장되지 않습니다.':'평판이 최대 1 오릅니다.'}</small></div>${postNav(q)}`);
+ const ending=POST_ENDS[q.ending];
+ return postShell(q,'마지막 배달',`<article class="pstEnding"><small>연무항　/　${where}</small><h3>${ending[0]}</h3>
+ <blockquote>“별아, 엄마야. 이 뒤에 빈칸을 좀 남겨 놨어. 네 목소리도 듣고 싶어서.”</blockquote><p>${ending[1]}</p><footer>${route}</footer></article>
+ <p class="pstFoot">${parcelDesk.trial?'배달 체험 완료':'배달 완료　·　평판 +'+q.change}　/　편지 3통</p>${postNav(q)}`)
+}
+function postPage(){
+ const d=parcelDesk,q=d.trial||g?.parcel||postFresh();
+ if(d.read>=0)return postReceipt(q,d.read);
+ if(q.order.length===3)return postFinal(q);
+ return q.pending==null?postBoard(q):postDoor(q,q.pending)
+}
+
+;
 const $=s=>document.getElementById(s),app=$('app'),panel=$('modal'),audio=$('audio');
 let modal='',home=true,enabled=true,collect={},alarm,svgId=0,storageOK=true,painted='';
 const ICO={
@@ -9223,7 +9791,7 @@ function firstPage(){
  ${midnightLink()}
  <div class="flex coverExtra">${btn('show',ico('star')+' 도전 영업','modes','ghost')}${btn('show',ico('store')+' 도감 '+(collect.found?.length||0)+'/119','museum','ghost')}</div>
  <div class="split">${btn('show',`${ico('book')} 이용 안내`,'help','bare')}${btn('show',`${ico('file')} 기록실`,'album','bare')}${btn('show',ico('gear'),'menu','bare',false,'aria-label="설정과 저장"')}</div></div></div>
- <footer>KAI STUDIO &nbsp; · &nbsp; 제9판 · 사진관의 불 꺼진 밤 <span>결말 ${albums.reduce((v,a)=>v+(a.done?.length||0),0)} / 21</span></footer></main>`
+ <footer>KAI STUDIO &nbsp; · &nbsp; 제10판 · 수취인 불명 <span>결말 ${albums.reduce((v,a)=>v+(a.done?.length||0),0)} / 21</span></footer></main>`
 }
 function frame(){
  return `<header class="hud"><div class="brand">${ico('scale',25)} <b>수상한 전당포</b><small>${dossier().title} · ${badgeTitle()}</small></div><div class="dayhud"><small>영업</small> ${today()+1}일 차 <span>/ 7</span></div>
@@ -9312,7 +9880,7 @@ function night(){
  <p class="infoBox">마감할 때 운영비가 빠지고 담보 상환이 결정된다. ${n<6?`내일은 <b>${GROUPS[paperDay(n+1)[3]]} 매입 시세가 20% 오른다.</b>`:'이제 마지막 기사를 준비할 시간이다.'}${g.cash<rent()?' 잔액 부족분은 외상으로 남아 다음 수입에서 먼저 빠진다.':''}</p>
  ${held?`<p class="important">진열장에 미제출 사건 물건이 ${held}점 있다. 오늘 신문에 실으려면 마감 전에 제출하자.</p>`:''}
  <div class="flex">${btn('show','진열장 · '+g.stock.length+'점','stock','secondary')}${btn('show','가게 설비','upgrade','secondary')}</div>
- ${darkPrompt()}${knockPrompt()}${busPrompt()}${rivalTeaser()}${linkTeaser()}${airEvening()}${reminders()}${marketCard()}
+ ${postPrompt()}${darkPrompt()}${knockPrompt()}${busPrompt()}${rivalTeaser()}${linkTeaser()}${airEvening()}${reminders()}${marketCard()}
  ${letters()}
  ${dossier().links.some((r,i)=>unlockedPair(i)&&!g.pairs.includes(i))?evidenceBanner():''}
  ${btn('closeDay',n===6?'마지막 영업 마치기':'불을 끄고 내일로 '+ico('arrow'),'','wide prime')}</section>`
@@ -9324,7 +9892,7 @@ function morning(){
  <p>${g.morning[0]} ${paperDay(d)[2]}</p>
  <div class="newsSide"><b>항구 소식</b><div>${g.morning.slice(1).map(s=>`<p>${s}</p>`).join('')}<p>오늘 상인회 매입가 · ${GROUPS[paperDay(d)[3]]} 20% 상승</p></div></div>
  <div class="numbers"><span>전날 순증감 <b>${S(h.close-h.open)}</b></span><span>현재 잔액 <b>${M(g.cash)}</b></span></div>
- ${darkPrompt()}${knockPrompt()}${busPrompt()}${rumorNews()}${linkTeaser()}${callCard()}
+ ${postPrompt()}${darkPrompt()}${knockPrompt()}${busPrompt()}${rumorNews()}${linkTeaser()}${callCard()}
  ${auctionDay()?'<div class="eveningAd"><b>부두의 밤장　·　오늘 저녁</b><p>일반 진품 한 점을 진열장에 남겨 두세요. 분실 신고품은 입장할 수 없습니다.</p></div>':''}
  ${btn('open',`${phonePlan()&&!g.calls[d]?'통화 거절하고 ':''}${d+1}일 차 영업 시작 ${ico('arrow')}`,'','wide inkBtn')}</section>`
 }
@@ -9332,7 +9900,7 @@ function projected(){return g.stock.reduce((x,i)=>x+(g.items[i].lost?giveback(i)
 function finalDesk(){
  return `<section class="story enter"><div class="folio">${g.episode===2?'1월 7일':g.episode?'12월 7일':'11월 23일'}　·　마감 이후</div><h2>인쇄기가 돌기 전에</h2>
  <div class="quote">${person(7)}<div><b>한서림　·　연무일보</b><p>“${caseNotice(6)} ${dossier().final[0]}”</p></div></div>
- <p>${dossier().final[1]}</p>${darkPrompt(false,true)}${knockPrompt(false,true)}
+ <p>${dossier().final[1]}</p>${postPrompt(false,true)}${darkPrompt(false,true)}${knockPrompt(false,true)}
  ${progressBar()}<div class="flex">${btn('show','사건 수첩','clues','secondary')}${btn('show','진열장 · '+g.stock.length+'점','stock','secondary')}</div>
  <p class="infoBox">결말 선택 시 남은 재고는 모두 판매하고 분실물은 반환한다. 사건 원본은 지금 제출할 수 있다.<br>정리 후 예상 금액 <b>${M(projected())}</b> / 갱신 기준 140만원</p>
  ${btn('testify',eligible()?'내 이름으로 증언하기':'증언에 필요한 단서나 물증이 부족하다','','prime wide',!eligible())}
@@ -9352,7 +9920,7 @@ function ending(){
  ${win&&g.proof.length===7?'<blockquote>'+z.allProof+'</blockquote>':''}
  <div class="numbers"><span>정리 후 <b>${M(g.cash)}</b></span><span>가게 갱신 <b>${g.cash>=140?'성공':'실패'}</b></span><span>평판 <b>${g.rep}/10</b></span></div>
  <div class="infoBox">단서 ${g.clues.length}/7　·　제출 ${g.proof.length}/7　·　감정 적중 ${g.correct}/${g.tried}　·　반환 ${g.good}점<br>남은 물건 정리 ${S(g.liquid)} ${e===3?'· 침묵의 대가 +100만원':''}<br>거래 번호 <b>${g.seed}</b>　·　${g.classic?'제1판 거래는 아래 같은 조건 재도전으로 재현한다.':'같은 번호라면 손님과 진위가 같다.'}</div>
- ${darkPrompt(false,true)}${knockPrompt(false,true)}${busPostscript()}${districtEpilogue()}${rivalCabinet()}${airEpilogue()}${modeSummary()}${bonds()}${endTrail()}<div class="award">이번 점수 <b>${runScore()}점</b>　·　최고 <b>${collect.best||0}점</b><small>이번 영업의 훈장　${medals(g).filter(m=>m[2]).map(m=>m[0]).join(' · ')||'없음'}</small></div>
+ ${postPrompt(false,true)}${darkPrompt(false,true)}${knockPrompt(false,true)}${busPostscript()}${districtEpilogue()}${rivalCabinet()}${airEpilogue()}${modeSummary()}${bonds()}${endTrail()}<div class="award">이번 점수 <b>${runScore()}점</b>　·　최고 <b>${collect.best||0}점</b><small>이번 영업의 훈장　${medals(g).filter(m=>m[2]).map(m=>m[0]).join(' · ')||'없음'}</small></div>
  <div class="flex">${btn('show','결말 수집첩','album','secondary')}${btn('show','거래 장부','accounts','secondary')}</div>
  ${[0,1,2].filter(n=>n!==g.episode).map((n,i)=>btn('otherCase',dossier(n).title+' · '+(slots[n]?'기록 열기':'다른 사건 시작'),n,i?'wide secondary':'wide prime')).join('')}
  ${btn('again','같은 조건으로 다시 도전',g.seed,'wide secondary')}
@@ -9371,7 +9939,7 @@ function redraw(up=false){
  if(modal)show(modal);
 }
 
-const modalNames={darkGuide:'연무 사진관　·　암실',dark:'사진관의 불 꺼진 밤',knGuide:'재방문 사건　·　17번 종점',knock:'두 번째 노크',bus:'막차의 유실물',busGuide:'연무여객　·　17번 종점',laneGuide:'제6판 · 골목의 소문',laneConfirm:'사건 03을 다시 시작할까요?',district:'골목 사람들',rooms:'가게 확장',rival:'특별 경매 · 만조 전당포',links:'골목의 사연',gifts:'손님들의 선물함',givePrompt:'이 선물을 건넬까요?',tuner:'야간 수신실',airChoice:'오늘 밤의 방송',midReview:'상점 기록 대조',midShare:'같은 사건에 도전하기',midReveal:'해설을 열까요?',midConfirm:'새 사건을 열까요?',...panelTitles,repair:'복원 공방',cancelHold:'보관 약속을 취소할까요?',puzzle:'단서 연결판',market:'부두의 밤장',menu:'영업 관리',help:'가게 이용 안내',clues:'사건 수첩',accounts:'거래 장부',stock:'진열장',album:'기록실',loan:'담보 대출 계약',upgrade:'가게 설비',view:'확대 감상',detail:'감정 표본',confirm:'새 영업 시작',sale:'이 물건을 팔까요?',finish:'마지막 선택',import:'기록 불러오기',export:'기록 내보내기',study:'개발 기록',seed:'거래 번호로 시작'};
+const modalNames={postGuide:'연무항　·　반송 우편',post:'수취인 불명',darkGuide:'연무 사진관　·　암실',dark:'사진관의 불 꺼진 밤',knGuide:'재방문 사건　·　17번 종점',knock:'두 번째 노크',bus:'막차의 유실물',busGuide:'연무여객　·　17번 종점',laneGuide:'제6판 · 골목의 소문',laneConfirm:'사건 03을 다시 시작할까요?',district:'골목 사람들',rooms:'가게 확장',rival:'특별 경매 · 만조 전당포',links:'골목의 사연',gifts:'손님들의 선물함',givePrompt:'이 선물을 건넬까요?',tuner:'야간 수신실',airChoice:'오늘 밤의 방송',midReview:'상점 기록 대조',midShare:'같은 사건에 도전하기',midReveal:'해설을 열까요?',midConfirm:'새 사건을 열까요?',...panelTitles,repair:'복원 공방',cancelHold:'보관 약속을 취소할까요?',puzzle:'단서 연결판',market:'부두의 밤장',menu:'영업 관리',help:'가게 이용 안내',clues:'사건 수첩',accounts:'거래 장부',stock:'진열장',album:'기록실',loan:'담보 대출 계약',upgrade:'가게 설비',view:'확대 감상',detail:'감정 표본',confirm:'새 영업 시작',sale:'이 물건을 팔까요?',finish:'마지막 선택',import:'기록 불러오기',export:'기록 내보내기',study:'개발 기록',seed:'거래 번호로 시작'};
 function book(){
  return progressBar()+airShelf()+evidenceBanner()+`<p>매일 하나씩 찾아오는 사건 물품에 맞는 도구를 쓰면 단서가 남는다. 확보한 실물은 신문사에 제출해야 물증으로 인정된다.</p>`+dossier().cases.map((a,d)=>{
    let r=g.records.find((r,i)=>g.items[i].case&&g.items[i].id===d),known=g.clues.includes(d),pr=g.proof.includes(d),seen=known||r||(!home&&g.stage==='desk'&&cur().case&&d===today());
@@ -9388,7 +9956,7 @@ function inventory(){
  loans.map(r=>`<article class="piece"><b>${g.items[r.i].name}　·　담보 보관</b><p>오늘 마감에 원리금 ${M(r.paid+fee(r.paid))}을 받거나 물건을 넘겨받는다.</p></article>`).join('')
 }
 function accounts(){return `<div class="numbers"><span>종잣돈 <b>${M(startCash())}</b></span><span>운영비 누적 <b>${M(g.history.length*rent())}</b></span><span>설비·확장 <b>${M(g.ups.reduce((s,x)=>s+UP[x][2],0)+ROOMS.reduce((s,row,j)=>s+(hasRoom(j)?row[1]:0),0))}</b></span></div><p>각 거래의 순증감에는 감정료와 회수한 대금이 포함된다. 보유 중인 물건은 판매한 날에 원래 거래의 수치를 갱신한다.</p>`+
- ((g.records.length||g.rooms||g.links||g.bus||g.dark)?Array.from({length:today()+1},(_,j)=>j).reverse().map(d=>`<div class="part"><h3>${date(d)} &nbsp; ${g.history[d]?'· 마감 잔액 '+M(g.history[d].close):'· 영업 중'}</h3>${darkHistory(d)}${knockHistory(d)}${busHistory(d)}${districtHistory(d)}${rivalHistory(d)}${airHistory(d)}${auctionStatus(d)}${repairStatus(d)}${promiseStatus(d)}${g.fees.filter(row=>row[0]===d).map(row=>'<p>단서 연결 '+(row[1]+1)+' · 취재비 +5만원</p>').join('')}${g.post[d]?`<p>비밀 편지 · ${g.post[d].name}　${S(g.post[d].cash)}</p>`:''}${g.calls[d]?`<p>개점 전 전화 · ${g.calls[d].label}　${S(g.calls[d].cash)}</p>`:''}${g.records.slice(d*3,d*3+3).map(tradeLine).join('')}${g.history[d]?`<details><summary>마감 소식</summary>${g.history[d].notices.map(a=>`<p>${a}</p>`).join('')}</details>`:''}</div>`).join(''):'<p>아직 거래한 물건이 없다.</p>')+
+ ((g.records.length||g.rooms||g.links||g.bus||g.dark||g.parcel)?Array.from({length:today()+1},(_,j)=>j).reverse().map(d=>`<div class="part"><h3>${date(d)} &nbsp; ${g.history[d]?'· 마감 잔액 '+M(g.history[d].close):'· 영업 중'}</h3>${postHistory(d)}${darkHistory(d)}${knockHistory(d)}${busHistory(d)}${districtHistory(d)}${rivalHistory(d)}${airHistory(d)}${auctionStatus(d)}${repairStatus(d)}${promiseStatus(d)}${g.fees.filter(row=>row[0]===d).map(row=>'<p>단서 연결 '+(row[1]+1)+' · 취재비 +5만원</p>').join('')}${g.post[d]?`<p>비밀 편지 · ${g.post[d].name}　${S(g.post[d].cash)}</p>`:''}${g.calls[d]?`<p>개점 전 전화 · ${g.calls[d].label}　${S(g.calls[d].cash)}</p>`:''}${g.records.slice(d*3,d*3+3).map(tradeLine).join('')}${g.history[d]?`<details><summary>마감 소식</summary>${g.history[d].notices.map(a=>`<p>${a}</p>`).join('')}</details>`:''}</div>`).join(''):'<p>아직 거래한 물건이 없다.</p>')+
  (g.route==='silence'?'<p>'+dossier().final[2]+'의 봉투 +100만원</p>':'')+`<p>현재 쓸 수 있는 돈 <b>${M(g.cash)}</b></p>`}
 function help(){
  return `<p class="infoBox">7일 동안 세 번씩, 총 21번 손님을 맞는다. 갱신금 140만원과 사건을 풀 단서를 함께 모으자. 정해진 시간 제한은 없다.</p>`+
@@ -9428,6 +9996,8 @@ const modalTitles=['누명을 벗기고 가게를 지킨다','누명을 벗겼�
 let saleIdx=-1,pending='',returnTo='';
 function inner(key){
  switch(key){
+ case 'postGuide':return postGuide();
+ case 'post':return postPage();
  case 'darkGuide':return darkGuide();
  case 'dark':return darkPage();
  case 'knGuide':return knockGuide();
@@ -9497,6 +10067,7 @@ function begin(seed,mode=0,classic=false){hide();fresh(seed||100000+Math.floor(M
 function react(k,v){
  let n=Number(v)||0;
  if(midnightAction(k,v))return;
+ if(k.startsWith('pst')){postUI(k,n);return}
  if(k.startsWith('drk')){darkUI(k,n);return}
  if(k.startsWith('kn')){knockUI(k,n);return}
  if(k.startsWith('bus')){busUI(k,n);return}

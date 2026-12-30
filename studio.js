@@ -46,7 +46,7 @@ function editGame(g){
  save();render();studio()
  }
 }
-const allowedSave=/^(iksan-score-1|iksan-fx2|ym\.(?:pawn\.v1|album\.v1|music\.v1|fx|files\.v[3456789]|story|autoStory|midnight\.v1|fast|motion)|iksan-72-(?:v2(?:sound)?|letters-v1))$/;
+const allowedSave=/^(iksan-score-1|iksan-fx2|ym\.(?:pawn\.v1|album\.v1|music\.v1|fx|files\.v(?:[3-9]|10)|story|autoStory|midnight\.v1|fast|motion)|iksan-72-(?:v2(?:sound)?|letters-v1))$/;
 function records(){
  return Object.fromEntries(Object.keys(localStorage).filter(k=>allowedSave.test(k)).map(k=>[k,localStorage.getItem(k)]))
 }

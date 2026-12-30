@@ -2,6 +2,21 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V10　수취인 불명　2026.12.30
+
+**제목 화면 → 수취인 불명 → 배달 체험 시작**을 누르세요. 본편 장부를 바꾸지 않고 세 통을 모두 전할 수 있습니다. 본편에서는 세 사건 모두 첫날부터 마지막 선택 직전까지 원하는 때에 배달할 수 있습니다.
+
+1. **편지 고르기**　파란 봉투, 갈색 봉투, 붉은 봉투 중 하나를 여세요. 소인의 날짜와 무늬, 옛 주소에서 읽을 수 있는 글자를 살펴보세요.
+2. **지도 대조하기**　1990년과 1998년 지도를 바꿔 가며 여섯 지점의 이름과 주소를 비교하세요. **1990년** 지도에서 번호를 누르면 그 시절의 소인이 보입니다. 봉투와 길 이름, 소인 무늬가 모두 일치하면 **이 주소로 찾아가기**를 누르세요.
+3. **수취인 찾기**　주소를 확인한 뒤 편지에 적힌 일을 기억할 사람을 고르세요. 먼저 만난 사람이 누구냐에 따라 그다음에 듣는 이야기가 바뀝니다. 배달 순서는 모두 여섯 가지입니다.
+4. **약속 지키기**　세 통을 다 전했다면 **약속 찾기**를 눌러 약속 장소를 짚으세요. 별이가 녹음을 혼자 듣거나 세 사람과 함께 답장을 남기는 두 후일담이 있습니다. 본편에서 마치면 평판이 최대 1 오릅니다. 상한은 10이며, 기존 본편 결말 21종은 그대로입니다.
+
+**이어하기**　본편에서 주소를 맞혔을 때, 편지를 건넸을 때, 약속 장소를 맞혔을 때, 후일담을 골랐을 때 진행이 저장됩니다. 같은 브라우저에서는 이전 판 장부를 읽어 V10에 따로 기록합니다. 다른 기기로 옮기기 전에는 **저장 기록 내보내기**로 백업하세요. 제9판으로 돌아가려면 [V9 게임 파일](https://github.com/superedbull/Kai_Studio/tree/f3bc59d14f70b742c21a2b3c2c19c9752c69a98d/games/pawn)과 제9판에서 내보낸 기록을 사용하세요. 제9판은 제10판 장부를 읽지 못합니다.
+
+### Return to Sender
+
+Select **수취인 불명 → 배달 체험 시작** for a trial that leaves your campaign saves untouched. Match the postmarks on three returned letters to the 1990 street map. Switch to the 1998 map to find each recipient. All six delivery orders are playable. The people you visit remember different details depending on whom you saw first. Find the meeting place and choose one of two epilogues. You can also deliver the letters in each campaign from day one until the final decision. The game is in Korean.
+
 ## V9　사진관의 불 꺼진 밤　2026.12.30
 
 사진전 개막을 앞두고 〈첫차〉가 사라진 지 8년. 신문사 자료실에서 그날 밤을 찍은 필름 세 장이 나왔습니다. 수리공은 정말 사진을 훔쳤을까요?
