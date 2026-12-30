@@ -1752,6 +1752,15 @@ button.moodGauge{gap:4px;flex-wrap:wrap;justify-content:space-between;min-height
  .busPoster strong{font-size:1.11rem}
 }
 
+.busColumns .busToken{margin-top:10px}
+.busOrdinal{white-space:nowrap}
+@media (max-width:385px){
+ .busOrdinal{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .busHeader{padding-inline:13px}
+ .busHeader small{letter-spacing:0}
+ .busStops{flex-shrink:0}
+ .cover footer{font-size:10px;letter-spacing:0}
+}
 
 </style></head>
 <body>
@@ -7412,7 +7421,7 @@ function lastArt(n,side=0){
  if(![0,1,2].includes(n))return '';
  const id='lastplate'+(++lastArtSerial)+'-',ink='#160f13',cream='#fff4cb',gold='#edba68',shade='#05090e';
  const label=[
-  ['나무 손잡이가 달린 접은 남색 우산','우산 손잡이의 짙은 천에 크림색 실로 놓은 X자 바느질 세 땀'],
+  ['나무 손잡이가 달린 접은 남색 우산','우산 손잡이 안쪽 가죽에 미색 실로 놓은 가위표 세 개'],
   ['황동 잠금쇠가 달린 적갈색 가죽 동전지갑','파란 안감에 꽂힌 은빛 제비 핀. 부리가 오른쪽을 향한다.'],
   ['17번 버스가 그려진 청록색 휴대용 오르골','오르골 뒷판에 나란히 새긴 물결 두 줄. 그 아래에 작은 황동 별 하나가 있다.']
  ][n][+!!side];
@@ -7798,7 +7807,7 @@ function busSetup(){
 }
 function busPage(){
  const d=busDesk,n=d.n,t=BUS_STORIES[n],rows=busRows(),r=rows[n]||{},done=r.done!=null,sign=d.pick!==-1;
- const intro=`<div class="busHeader"><div><small>${d.trial?'연속 체험 · 저장 안 함':'연무여객 유실물 대장'}　 /　0${n+1} — 03</small><h3>${t.title}</h3></div><div class="busStops" aria-hidden="true">${BUS_STORIES.map((a,i)=>'<i class="'+(i===n?'here':rows[i]?.ok?'found':'')+'">'+(i+1)+'</i>').join('')}</div></div>`;
+ const intro=`<div class="busHeader"><div><small>${d.trial?'연속 체험 · 저장 안 함':'연무여객 유실물 대장'}<span class="busOrdinal">　 /　0${n+1} — 03</span></small><h3>${t.title}</h3></div><div class="busStops" aria-hidden="true">${BUS_STORIES.map((a,i)=>'<i class="'+(i===n?'here':rows[i]?.ok?'found':'')+'">'+(i+1)+'</i>').join('')}</div></div>`;
  const other=done||sign, guest=t.guests[done?r.pick:d.pick];
  const shift=`<section class="busBooth ${d.fx}" aria-live="polite">${intro}`;
  const plate=`<div class="busPlate">
