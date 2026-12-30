@@ -2,6 +2,16 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V27　간판 대결　2026.12.30
+
+맞은편 청류당이 이 손님을 노리고 있다. 어느 가게가 물건을 가져갔는지에 따라 해당 품목의 시세가 달라집니다.
+
+보증표 다섯 장을 세 조건에 나눠 걸고 청류당과 매입권을 다투세요. 제목 화면의 체험은 장부에 저장되지 않습니다. 실제 가게에서는 **무한 경영**에서 이용하세요.
+
+### The Other Pawnbroker
+
+The rival shop across the street wants this deal. Win the right to buy. The outcome moves prices across that category. Divide five guarantees across three demands. Outscore the rival to secure the purchase. The practice mode is separate from the shop ledger. Gameplay is in Korean.
+
 ## V26　복원 공방　2026.12.30
 
 고장 난 물건 안에 누군가의 기억이 남았다. 물건을 분해하고 부품을 조합해 숨은 가치를 찾는 복원 공방을 열었습니다.
