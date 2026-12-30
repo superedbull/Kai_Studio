@@ -15,7 +15,8 @@
 <td width="50%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v5.8</p>
+<p>전략 로그라이트 · v5.9</p>
+<p><a href="https://dice-smith.nearbyclove128.chatgpt.site/#rush">각성 보스 연속전</a>에서 매일 달라지는 보스 5종에 도전하세요. 짝수 턴에 필살기를 막으며 체력을 지키고 전용 강화를 모아 S등급을 노려 보세요. </p>
 <p><a href="https://dice-smith.nearbyclove128.chatgpt.site/#bosses">보스 수련</a>에서 25종의 필살기를 막고 반격해 보세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#ultimates">직업 필살기</a>에서 두 전직의 필살기를 비교해 보세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#drills">영웅 수련</a>에서 20개 직업을 한 턴씩 연습하고 새벽 원정에서 과제 30개에 도전하세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#classes">영웅 전직</a>에서 20개 직업을 시연해 보세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#training">연쇄 수련</a>으로 익힌 4연쇄를 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#stars">별의 투기장</a>에서 시험할 수 있습니다.</p>
 <a href="https://dice-smith.nearbyclove128.chatgpt.site/#showcase">전투 시연</a> · <a href="https://dice-smith.nearbyclove128.chatgpt.site/#recipes">조합표</a> · <a href="games/dice/CHANGELOG.md">변경 내역과 파티 대전 안내</a><br>
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><strong>대장간으로 가기</strong></a>
