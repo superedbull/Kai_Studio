@@ -2,6 +2,16 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## V25　심야 검문　2026.12.30
+
+문밖의 손님은 형사일까, 거짓말쟁이일까? 사기꾼과 도둑, 경찰과 잠입 수사관이 매주 다른 순서로 찾아옵니다.
+
+통행증, 손동작과 단골 제보를 대조하고 그 사람의 정체에 맞게 대응하세요. 제목 화면의 체험은 장부에 저장되지 않습니다. 실제 가게에서는 **무한 경영**에서 이용하세요.
+
+### The Midnight Watch
+
+A detective knocks after hours. Or is it an impostor? Tell a thief from a swindler and a police officer from an undercover investigator. Inspect the pass, watch the visitor’s hands and cross-check a regular’s account before acting. The practice mode is separate from the shop ledger. Gameplay is in Korean.
+
 ## V24　붉은 실　2026.12.30
 
 방금 나간 손님의 물건을 다음 손님이 알아봤다. 손님 셋을 잇는 여섯 사건과 공개, 비밀 유지, 물건 반환의 선택을 추가했습니다.
