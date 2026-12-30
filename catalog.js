@@ -1,10 +1,10 @@
 // This list is also the default library order. Each pair contains Korean and English.
 const games=[
- {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.2',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
- line:["두 주사위가 부딪치는 순간, 세라핀이 검을 뽑고 레온이 도끼를 치켜듭니다. 열 명의 영웅과 스무 지역을 돌파하세요.","Clash two dice to send Seraph in with her blade or Leon with his axe. Lead ten heroes through twenty lands."],
- guide:["영웅을 고르고 연습 전투를 눌러 보세요. 조합표(B)와 충돌 비교(Q)에서 원하는 쌍을 고른 뒤 전투 실행을 누르세요. 움직임을 자세히 보려면 설정에서 빠른 전투와 움직임 줄이기를 끄세요.","Choose a hero and tap 연습 전투 to practice. Open combos (B), compare pairs (Q), then tap 전투 실행. Turn off Fast Combat and Reduce Motion in settings for the full animation."],
- note:["일격의 순간","At the Moment of Impact"],
- update:["영웅 열 명이 팔과 다리를 움직여 달려가고, 공격 후 돌아옵니다. 검기와 마법, 발밑 먼지와 충격파를 동작에 맞췄습니다.","Each hero now runs in, attacks and turns to run back. Blade trails follow each swing, spells fly from the caster’s hand, and each landing kicks up dust."]},
+ {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.3',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
+ line:["두 주사위를 맞부딪쳐 벼락을 부르거나 방벽을 세우세요. 영웅 열 명과 스무 지역을 돌파하고 화룡의 숨결을 견뎌 내세요.","Clash two dice to call down lightning or raise a barrier. Lead ten heroes across twenty lands and brave the fire dragon’s breath."],
+ guide:["새 원정에서 영웅과 연습 상대를 고른 뒤 연습 전투를 누르세요. 조합표(B)와 충돌 비교(Q)에서 쌍을 고르고 전투 실행을 누르세요. 첫 화면에서 본편으로 복귀할 수 있습니다.","Choose 새 원정, a hero and an opponent (연습 상대). Tap 연습 전투 to practice. Use the combo guide (B) and compare pairs (Q), then tap 전투 실행. Choose 본편 복귀 on the title screen to resume your run."],
+ note:["마물의 반격","Monsters Strike Back"],
+ update:["몬스터 50종이 각자의 몸에 맞춰 움직입니다. 보스 25종의 고유한 반격과 주사위 조합별 마법을 연습 전투에서 만나 보세요.","All 50 monsters have articulated movements. Choose any opponent in practice to see 25 distinct boss counters and spells shaped by your dice pair."]},
  {id:'pawn',title:['수상한 전당포','Midnight Pawnshop'],version:'8',genre:['미스터리 · 경영','Mystery · Management'],cover:'games/pawn/media/knock.webp?v=6a5cf08ad9e8',hero:'art/pawn.jpg',url:'games/pawn/index.html?v=8-aaf017cf',
  line:['17번 막차의 손님 셋이 다시 문을 두드립니다.\n그날 우산 아래엔 아이가 몇 명이었을까요?','Three passengers from Route 17 knock again.\nHow many children stood under that umbrella?'],
  guide:['제목 화면에서 ‘두 번째 노크’ → ‘재방문 체험 시작’을 누르면 저장 기록을 바꾸지 않고 체험할 수 있습니다. 사진, 승차권, 오르골 밑판 도안을 살펴보고 손님이 지난번에 한 말과 대조하세요.','On the title screen, choose 두 번째 노크 (The Second Knock), then 재방문 체험 시작 to try it without changing your save. Compare what each visitor told you last time with a photo, a bus ticket and a sketch of the music box base. The game is in Korean.'],
