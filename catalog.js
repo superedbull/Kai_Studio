@@ -1,9 +1,10 @@
 // This list is also the default library order. Each pair contains Korean and English.
 const games=[
- {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.0',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
- line:['열 명의 영웅 중 한 명을 골라 주사위를 벼리세요. 스무 번째 땅에서 어떤 문을 열지는 당신이 모은 열쇠에 달려 있습니다.','Choose one of ten heroes and forge your dice. The keys you gather decide which door opens in the twentieth land.'],
- guide:['모험 시작이나 새 원정에서 영웅을 고르세요. 남길 주사위를 고정하고 두 눈 사이의 번개를 누르면 예상 피해를 볼 수 있습니다. 마을에서 장비를 강화하고 직전 여정으로 돌아갈 수 있습니다.','Start a new expedition, choose a hero, lock the dice you want to keep and select a spark between two dice to preview damage. Visit the village to upgrade gear or return to your previous run.'],
- note:['새벽의 용광로','The Dawn Forge'],update:['35전의 새벽 원정과 두 가지 결말, 장비 100종, 주간 도전을 추가했습니다. 파티 대전에서 친구와 점수를 겨루거나 최대 10명이 토너먼트와 협동 레이드에 참여하세요.','Explore a 35-battle campaign with two endings, 100 pieces of gear and a weekly challenge. Compare scores with friends or join tournaments and cooperative raids with up to ten players.']},
+ {id:'dice',title:['주사위 대장장이','Dice Smith'],version:'4.1',genre:['전략 로그라이트','Strategy roguelite'],cover:'art/dice.jpg',url:'https://dice-smith.nearbyclove128.chatgpt.site/',external:true,
+ line:["세라핀의 검으로 끝낼까, 방패로 반격을 견딜까? 다섯 주사위 중 맞부딪칠 두 개를 고르세요.","Finish the fight with Seraph’s blade or brace for a counterattack? Pick two of your five dice to collide."],
+ guide:["남길 주사위를 고정하고 조합표(B)에서 ‘지금 가능’을 누르세요. 충돌 비교(Q)에서 네 쌍의 결과를 살펴보고 한 쌍을 적용한 뒤 ‘전투 실행’을 누르세요.","Lock the dice you want to keep. Open 조합표 (B) and tap 지금 가능 for available combos. Compare the four pairs with Q, apply one and tap 전투 실행 to attack."],
+ note:["여정의 서","Book of Journeys"],
+ update:["영웅 열 명이 각자의 방식으로 전진하고 적이 반격합니다. 조합표에 충돌·문양·공명 75종을 모았습니다. 여정의 서에 싱글 모드마다 두 여정을 보관하세요.","All ten heroes now move in to attack, and enemies strike back. Browse 75 combos, sigils and resonances. Keep two runs per solo mode in the Book of Journeys."]},
  {id:'pawn',title:['수상한 전당포','Midnight Pawnshop'],version:'7',genre:['미스터리 · 경영','Mystery · Management'],cover:'games/pawn/media/terminus.webp?v=4b87f13dfb8c',hero:'art/pawn.jpg',url:'games/pawn/index.html?v=7',
  line:['막차에 남은 우산 하나, 주인이라는 손님 둘.\n손잡이 안쪽의 흔적을 기억하는 사람은 누구일까?','One umbrella on the last bus. Two people claim it.\nWho remembers the marks on the handle?'],
  guide:['제목 화면에서 ‘막차의 유실물’ → ‘세 편 연속 체험’을 누르면 저장 기록을 바꾸지 않고 바로 시작합니다. 물건을 뒤집거나 열어 보고 두 사람에게 특징을 물은 뒤 주인을 선택하세요. 본편에서는 1·3·5일 차에 한 점씩 도착합니다.','On the title screen, select 막차의 유실물, then 세 편 연속 체험 to play all three stories without changing your save. Turn over or open each item, ask both visitors for details and choose the owner. In the campaign, items arrive on days 1, 3 and 5. The game is in Korean.'],
