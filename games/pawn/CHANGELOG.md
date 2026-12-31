@@ -2,6 +2,17 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## 1.1.0　출장 감정사　2026.12.31
+
+무한 경영의 영업대에서 하루 한 번 출장에 나설 수 있습니다. 제목 화면에서 **출장 감정사 → 바로 체험**을 누르면 내 가게의 기록을 바꾸지 않고 연습합니다.
+
+- 폐업한 골동품점, 항구 창고, 오래된 저택 중 한 곳으로 떠나세요. 돋보기, 자외선등, 자석, 분해핀 중 두 개만 챙길 수 있습니다.
+- 두 곳을 살핀 뒤 시계의 톱니를 맞추거나 기중기를 움직이거나 책을 배열해 비밀 칸을 여세요. 네 점 중 진품은 두 점입니다. 감정표와 도구가 밝혀낸 단서를 대조하세요.
+- 매입한 묶음은 조합에 즉시 매각합니다. 두 번째 물건부터 3만원씩 할인되지만 모조품을 사면 손해를 볼 수 있습니다. 빈손으로 철수할 수도 있습니다.
+- 새 버전 표기는 V30을 1.0.0에 해당하는 기준으로 삼습니다. 호환되는 새 기능을 추가한 이번 버전은 1.1.0입니다. 기존 저장과 사건 진행은 유지됩니다.
+
+**The Traveling Appraiser** · Pack two tools and visit one of three sites each day. Search the scene, open a hidden compartment and identify the two genuine pieces out of four. Buy a discounted bundle for immediate resale or walk away. Find 24 objects over multiple trips. Use the title-screen trial to play without affecting your shop. Existing saves remain compatible.
+
 ## V30　두 손님, 하나의 거짓말　2026.12.31
 
 사진관 주인과 대학생이 같은 물건을 두고 다툽니다. 졸업사진 한 귀퉁이는 누가 오려 냈을까요? 무한 경영의 영수증에서 **소유권 대질**을 누르세요. 물건을 사지 않은 날에도 손님의 이야기를 들을 수 있습니다. 새 사건은 영업일마다 한 건씩 맡을 수 있습니다.
