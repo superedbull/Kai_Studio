@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ko" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#170e11">
+<meta name="description" content="한밤의 복권 가게에서 해골 세 개를 피해 아홉 관문을 통과하세요. KAI STUDIO 싱글플레이 전략 로그라이트.">
+<meta property="og:image" content="https://superedbull.github.io/Kai_Studio/art/scratch.webp">
+<title>악마의 복권 · SCRATCH v1.0.0 | KAI STUDIO</title>
+<link rel="icon" href="../../icon.svg">
+<link rel="preload" href="../../art/scratch.webp" as="image">
+<style>@font-face{font-family:Yeonmu;src:url(../../art/yeonmu.woff) format("woff");font-weight:700 950;font-display:swap}
+:root{
+  --bg:#140d10;--wine:#42151e;--line:#795031;--ink:#29130f;--gold:#ffcf79;--muted:#ceaf8e;--cream:#ffebc9;
+  --serif:Yeonmu,"Noto Serif CJK KR","Batang",serif;
+  --art:url(../../art/scratch.webp);
+  --velvet:repeating-linear-gradient(115deg,#dda45d08 0 1px,transparent 1px 5px),linear-gradient(130deg,#391a1e,#1f1015);
+  color-scheme:dark;font:15px/1.55 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans CJK KR",system-ui,sans-serif;color:var(--cream);background:var(--bg);letter-spacing:-.025em
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body,h1,h2,h3,p{margin:0}
+body{min-height:100dvh;overflow-x:hidden;word-break:keep-all;isolation:isolate}
+body:before,body:after{position:fixed;content:"";inset:0;z-index:-1;pointer-events:none}
+body:before{background:linear-gradient(#150a10e8,#21090deb),var(--art) 50% 46%/cover}
+body:after{background:radial-gradient(ellipse at 52% 45%,transparent 22%,#09050898 105%),repeating-linear-gradient(90deg,#31151a19 0 1px,transparent 1px 4px)}
+#etching{position:absolute;pointer-events:none;width:0;height:0;overflow:hidden}
+#screen{width:min(94%,1200px);margin:auto;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+h1,h2,h3,.start strong,.offer strong,.ending strong,.subtotal,.gold,.stamp{font-family:var(--serif);font-weight:900}
+h2{font-size:clamp(22px,2.2vw,34px);line-height:1.3;letter-spacing:-.045em}
+h3{font-size:20px}
+button,a,input{font:inherit;color:inherit;letter-spacing:inherit;touch-action:manipulation}
+button,a{border:none;background:none;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;gap:.4em;cursor:pointer;user-select:none;padding:0;transition:filter .15s,transform .15s,border-color .15s}
+button:disabled{cursor:default}
+button:active:not(:disabled){transform:translateY(2px)}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(hover:hover){button:not(:disabled):hover,a:hover{filter:brightness(1.24)}}
+b,strong{font-weight:800}
+i,em{font-style:normal}
+p{line-height:1.68;color:#ebd3b9;margin:.75em 0}
+small{font-size:13px;color:var(--muted);font-weight:600}
+.ico{width:1.35em;height:1.35em;flex-shrink:0;vertical-align:middle;overflow:visible}
+.gold,.ghost{font-weight:800;min-height:46px;border:1px solid var(--line);border-radius:6px;padding:.5em 1em;white-space:nowrap}
+.gold{color:#3c190b;background:linear-gradient(#ffdf90,#f9ae4a);border-color:#ffe396;box-shadow:inset 0 0 0 3px #e59e4855,inset 0 0 0 4px #854b2659,0 3px 0 #913a1b,0 6px 16px #0005;font-size:18px}
+.gold:disabled,.ghost:disabled{opacity:.53;filter:saturate(.35)}
+.gold .ico{width:1.15em}
+.ghost{background:#321820;color:var(--gold)}
+.money{display:inline-flex;align-items:center;gap:4px;color:var(--gold);font-family:Georgia,serif;font-weight:800;font-size:18px}
+.gold .money{color:inherit}
+.money svg{width:1.25em}
+header,.rackhead,.fine,.line,.dhead,.serial,.nextgate,label{display:flex;align-items:center;justify-content:space-between;gap:8px}
+header{height:clamp(52px,8dvh,76px);border-bottom:1px solid #e7b47342;position:relative;z-index:2}
+nav,.branding,.gatebtn,.navbtn{display:flex;align-items:center;gap:10px}
+nav{gap:clamp(12px,2.4vw,32px)}
+.branding{font:800 16px/1 Arial,sans-serif;letter-spacing:.12em}
+.branding svg{width:21px;color:var(--gold)}
+.navbtn,.gatebtn,.bare,.close{min-height:40px;font-weight:700;font-size:14px;white-space:nowrap}
+.navbtn svg,.gatebtn svg,.bare{color:var(--gold)}
+.navbtn:hover{color:#fff}
+.gatebtn{font-size:16px}
+nav em{font-size:12px;color:#ff9585}
+body[data-scene="choose"]:before{background:linear-gradient(to top,#140d10 0%,#140d10fa 8%,#140d10ac 29%,transparent 54%),linear-gradient(90deg,#10090efa 0%,#140b0ee3 21%,#140b0e61 43%,transparent 60%),linear-gradient(#10080c95,transparent 22%),var(--art) 54% 23%/cover}
+body[data-scene="choose"]:after{background:radial-gradient(ellipse at 63% 42%,transparent 25%,#0f060b8f 95%)}
+.entry{min-height:calc(100dvh - clamp(52px,8dvh,76px) - env(safe-area-inset-bottom) - env(safe-area-inset-top));display:flex;flex-direction:column;justify-content:flex-end}
+.lead{flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:4dvh 0 3dvh;filter:drop-shadow(0 4px 3px #1b0712)}
+.kicker{color:var(--gold);font:bold clamp(13px,1.35vw,20px) Georgia,serif;letter-spacing:.3em;margin-left:.25em;display:flex;align-items:center;gap:12px}
+.kicker:after,.kicker:before{content:"";width:clamp(20px,3.8vw,64px);height:3px;border-block:1px solid #d0a156}
+.lead h1{font-size:clamp(64px,min(7.5vw,13dvh),114px);white-space:nowrap;letter-spacing:-.095em;line-height:1.43;margin-left:-.04em;color:#ffebbc;text-shadow:1px 3px #8c2b20,2px 6px #3e0a0d,0 10px 20px #0007}
+.lead h1 b{color:#ffbd51}
+.lead p{font-size:clamp(16px,1.48vw,23px);font-weight:600;line-height:1.68;margin:.7em 0 0 .25em;color:#ffedd0}
+.rackhead{margin-bottom:14px}
+.rackhead h2{font-size:clamp(21px,1.9vw,28px);text-shadow:0 3px 5px #100610}
+.starts{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.3vw,22px)}
+.start{--tint:#842130;--deep:#39131d;--shine:#f2bf7e;position:relative;isolation:isolate;text-align:left;gap:clamp(10px,1.15vw,20px);padding:clamp(18px,2.8dvh,32px) 0 clamp(18px,2.8dvh,32px) clamp(14px,1.3vw,22px);border:1.5px solid var(--shine);border-radius:9px;background:repeating-linear-gradient(125deg,transparent 0 4px,#fff1cc08 4px 5px),linear-gradient(130deg,var(--tint),var(--deep) 87%);box-shadow:0 6px 14px #0009,inset 0 0 22px #0b060782;color:#fff2cd}
+.start.c1{--tint:#175563;--deep:#102630;--shine:#a5dfd9}
+.start.c2{--tint:#99451c;--deep:#431c13;--shine:#f9c176}
+.start:before,.paper:before{content:"";position:absolute;inset:5px;border:1px solid var(--shine);border-radius:5px;z-index:-1;opacity:.55;pointer-events:none}
+.start:hover{transform:translateY(-4px)}
+.seal{width:clamp(53px,5.3vw,80px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;flex-shrink:0;background:radial-gradient(#180b0c 49%,transparent 50%),repeating-conic-gradient(#e6b362 0 3deg,#743f21 3deg 6deg);box-shadow:0 0 0 2px #52171c,0 0 0 3px var(--shine),0 4px 10px #0007;transform:rotate(-10deg)}
+.seal svg{width:78%;height:78%;filter:drop-shadow(1px 2px 2px #22070a)}
+.blurb,.itemInfo{display:flex;flex-direction:column;flex:1}
+.blurb{font-size:clamp(12px,1vw,15px);line-height:1.5;color:#ffe9ca;font-weight:500}
+.blurb strong{font-size:clamp(20px,1.83vw,30px);line-height:1.28;margin:.18em 0 .35em;color:#fff1cb;letter-spacing:-.06em}
+.blurb small{color:var(--shine);font-size:12px;font-weight:800;letter-spacing:.045em}
+.stub{align-self:stretch;width:11%;border-left:1px dashed var(--shine);display:grid;place-items:center;color:var(--shine)}
+.stub svg{width:70%}
+.fine{font-size:13px;color:var(--muted);min-height:clamp(46px,7.7dvh,88px)}
+.console{--side:clamp(186px,20vw,278px);--card:min(46vw,calc(100dvh - 195px),585px)}
+.table{display:grid;grid-template-columns:var(--side) var(--card) var(--side);gap:12px clamp(12px,2vw,34px);justify-content:center;align-content:center;min-height:calc(100dvh - clamp(52px,8dvh,76px));padding:10px 0}
+.scoreblock,.kit{display:flex;flex-direction:column;justify-content:center;gap:clamp(10px,2.2dvh,23px);min-width:0}
+.location h2{margin-top:5px}
+.location p{font-size:14px;margin-bottom:0;color:var(--muted)}
+.account,.safety,.kit .slots,.events,.odds{border:1px solid #92644483;background:var(--velvet);border-radius:8px;padding:clamp(11px,1.35vw,20px)}
+.account{display:grid;grid-template-columns:1fr;gap:12px}
+.account small,.safety small{color:var(--muted);display:block}
+.account strong,.subtotal{font:bold clamp(28px,2.8vw,48px)/1.3 Georgia,serif;font-variant-numeric:tabular-nums}
+.account i{font-size:64%;color:#dac19e}
+.unpaid i{font-size:14px;margin-left:4px;color:var(--gold)}
+.unpaid strong{color:var(--gold)}
+.meter{height:7px;border-radius:6px;background:#0e090c;position:relative;overflow:hidden}
+.meter>*{position:absolute;inset:0 auto 0 0;background:#c47333}
+.meter b{background:var(--gold)}
+.target{font-size:14px;color:var(--gold)}
+.safety{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px}
+.safety small{grid-column:1/-1}
+.danger{display:flex;gap:4px}
+.danger .ico{width:clamp(26px,3vw,40px);height:auto}
+.unlit{filter:grayscale(1);opacity:.24}
+.lit{filter:drop-shadow(0 0 6px #ff342b)}
+.safety span{color:#99e3dc;font-size:16px;font-weight:800}
+.warn .safety{border-color:#ff594a;box-shadow:0 0 18px #e8302c55;background:#4e121c}
+.warn .hint{color:#ff9985}
+.paper{--shine:#ffdd8a;position:relative;isolation:isolate;background:repeating-linear-gradient(48deg,#f2ae520c 0 1px,transparent 1px 4px),radial-gradient(ellipse,#6b1b1a 47%,#971f25 92%,#e97e36);border:3px double #f9ba59;border-radius:11px;box-shadow:0 5px 0 #51141a,0 11px 42px #000a,inset 0 0 32px #350910;padding:0 3%;align-self:center;container-type:inline-size}
+.paper:before{border-style:double;border-width:3px}
+.serial{height:clamp(36px,10cqi,55px);font-size:clamp(12px,3.55cqi,18px);font-weight:700;padding:0 1%}
+.serial b{color:#ffe69b}
+.serial i{font-size:.8em}
+.stamp{font:800 3.8cqi Georgia,serif;letter-spacing:.17em;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) 8%;gap:1.15cqi}
+.tile{position:relative;aspect-ratio:1;display:grid;place-items:center;border-radius:7%;color:#40343b78;border:1px solid #ddd8d0;box-shadow:0 2px 1px #430e10,0 0 0 2px #4c1016,inset 0 0 0 2px #8c77754d;background:repeating-linear-gradient(125deg,#4843580d 0 1px,transparent 1px 3px),linear-gradient(125deg,#a5a0a3,#eae1d2 34%,#c5bec0 56%,#ebe6dc 79%,#88828c);overflow:hidden}
+.tile:nth-child(3n){background-position:0 0,1em 0;background-size:100%,160% 100%}
+.tile .ico{width:91%;height:91%;filter:drop-shadow(1px 1px 0 #fff6)}
+.tile:not(.open,.peek,.guided) .ico{width:85%;height:85%}
+.tile.open{background:repeating-linear-gradient(25deg,#8433110d 0 1px,transparent 1px 3px),radial-gradient(#ffecc4,#e4b375);box-shadow:inset 0 0 12px #85451f99,0 0 0 2px #662217;border-color:#60241c}
+.tile.skull{background:radial-gradient(#fc5944,#981525)}
+.tile.guided,.tile.peek,.tile.marked{background:linear-gradient(155deg,#5a3741,#281723);border:2px dashed #f8c85f}
+.tile.guided{box-shadow:0 0 12px 3px #ffd36591,inset 0 0 8px #ffcc59;animation:glint 1.6s ease-in-out infinite}
+.tile.peek{border-color:#8fe4ee}
+.tile.peek .ico:first-child{opacity:.75;width:72%;height:72%}
+.tile .tiny{position:absolute;top:3%;right:5%;width:28%;height:28%;color:#a4e6f2;filter:none}
+.tile.marked{box-shadow:0 0 12px #ffd097;border:2px solid #ffe496}
+.order{position:absolute;inset:0;display:grid;place-items:center;color:#ffe399;text-shadow:0 2px 4px #000;font:bold 9cqi Georgia,serif;background:#270b15aa}
+.tile.fresh .ico{animation:pop .43s ease-out}
+.tile.fresh:after{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#8f8796,#f0e7e0,#b8b0b1);animation:peel .28s ease-out forwards}
+.rownum{flex-direction:column;gap:0;color:#ffe8bf;font:bold 4.4cqi Georgia,serif}
+.rownum .ico{width:5cqi;height:5cqi}
+.rownum.safe{color:#9ff7ce}
+.collections{height:clamp(40px,11.5cqi,66px);display:flex;justify-content:space-around;align-items:center}
+.collections button{font-size:clamp(13px,3.45cqi,18px);gap:.2em;min-height:36px;flex:1}
+.collections i{opacity:.74;font-size:.78em}
+.collections .ico{height:7.3cqi;width:7.3cqi}
+.near{color:#ffdf7f;filter:drop-shadow(0 0 5px #ffac416b)}
+.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;align-items:center}
+.slots.tools{grid-template-columns:repeat(4,1fr)}
+.slots>span{grid-column:1/-1;font-weight:700;color:var(--muted);font-size:14px}
+.slot,.blank{aspect-ratio:1;border:1px solid var(--line);border-radius:6px;background:#190d11;min-width:0;color:var(--gold)}
+.slot{height:auto;display:flex}
+.slot .ico{width:77%;height:77%;max-width:40px;max-height:40px}
+.slot span{display:none}
+.blank{display:grid;place-items:center;border-style:dashed;border-color:#604136;color:#59362d}
+.kit .tools .slot,.kit .tools .blank{border-color:#926e54}
+.glow{animation:glint .42s 3;box-shadow:0 0 9px var(--gold)}
+.curse{color:#ff908a!important;border-color:#ad4b4c!important}
+.legend:not(section){color:var(--gold);border-color:#dda944}
+.odds{justify-content:flex-start;font-size:14px;min-height:42px}
+.odds span{color:var(--gold);margin-left:auto}
+.events{font-size:13px;overflow:hidden}
+.events small{color:var(--gold)}
+.events div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:3px}
+.events div+div{opacity:.72}
+.actions{grid-column:2;min-width:0}
+.hint,.controls,.slip-actions,.swaps,.filters{display:flex;align-items:center;justify-content:center;gap:8px}
+.hint{color:#ffe6be;height:34px;font-size:14px;font-weight:600}
+.hintText{overflow:hidden;display:block;white-space:nowrap;text-overflow:ellipsis;line-height:32px}
+.skip{min-width:32px;height:32px}
+.skip svg{width:16px}
+.controls button,.slip-actions .gold{flex:1}
+.controls .gold{font-size:20px;min-height:50px}
+.miniOdds{display:none}
+dialog{background:linear-gradient(145deg,#391c20,#1d1015 80%);color:var(--cream);padding:0 0 12px;width:min(94vw,500px);max-width:none;border:1px solid #bb844b;box-shadow:0 20px 80px #000b,inset 0 0 0 4px #331619,inset 0 0 0 5px #a4703955;border-radius:12px;max-height:92dvh;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog.wide{width:min(94vw,680px)}
+dialog::backdrop{background:#0b0508c9;backdrop-filter:blur(5px)}
+body:has(dialog[open]){overflow:hidden}
+.dhead{border-bottom:1px solid #94633966;padding:13px 20px;flex-shrink:0}
+.dhead h2{font-size:23px;color:var(--gold)}
+.close{width:38px}
+.inner{padding:12px 22px;overflow-y:auto;overscroll-behavior:contain}
+.inner>.gold,.inner>.ghost,.ending>.gold{width:100%}
+.inner b,.inner .sub,.inner strong{color:var(--gold)}
+.inner p:first-child{margin-top:.1em}
+.inner .ex{font-size:14px;color:#edd2b1;background:#170c10;border-left:3px solid #c89456;padding:11px 14px}
+.legend>div,.wildlist button{display:grid;grid-template-columns:32px 50px 1fr auto;gap:5px;align-items:center;text-align:left;font-size:14px;padding:9px 0;border-bottom:1px solid #b581493d}
+.wildlist button{width:100%;min-height:56px}
+.wildlist button:hover,.item:hover{background:#5e2929}
+.wildlist .near{background:#803222}
+.legend svg,.wildlist svg{width:28px;height:28px}
+.rows{display:flex;justify-content:space-around;margin:10px 0;text-align:center}
+.rows b,.item small,.ending strong{display:block}
+.path>div{display:flex;justify-content:space-between;align-items:center;padding:8px;border-bottom:1px solid #9f704234}
+.path .here{background:#752728;color:var(--gold)}
+.filters,.swaps{margin:14px 0;flex-wrap:wrap}
+.filters button{padding:7px;border-bottom:2px solid transparent;font-size:14px;color:#e4c29e}
+.filters button.on{color:var(--gold);border-color:currentColor}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.item{padding:9px;justify-content:flex-start;background:#1b0f14;border:1px solid #704633;border-radius:5px;text-align:left}
+.item .ico{width:30px;height:30px}
+.history{padding:0;margin:0;list-style:none;font-size:14px;line-height:1.6}
+.history li{background:#1d0f14;padding:10px 12px;border-bottom:1px dashed #98673c69}
+.history li:first-child{color:var(--gold)}
+label{padding:15px 0;border-bottom:1px solid #96724e5c}
+input{accent-color:#d87a45}
+input[type=checkbox]{width:23px;height:23px}
+input[type=range]{width:60%}
+.shop,.ending{max-width:940px;margin:clamp(14px,5dvh,56px) auto 0;padding-bottom:22px}
+.offers{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.offer,.sold{color:var(--cream);background:var(--velvet);padding:16px;gap:15px;border:1px solid var(--line);text-align:left;border-radius:7px}
+.offer>.ico:first-child{width:48px;height:48px;color:var(--gold)}
+.offer strong{font-size:20px;display:block}
+.offer .itemInfo span{font-size:14px;color:var(--cream)}
+.sold{color:var(--muted);text-align:center;display:grid;place-content:center}
+.stock{display:flex;align-items:center;gap:30px;margin:20px 0}
+.stock .slots{display:flex;gap:8px;flex-wrap:wrap}
+.stock .slot,.stock .blank{width:clamp(42px,4vw,60px)}
+.nextgate{background:#281318;border:1px solid #864f39;border-radius:6px;padding:17px}
+.nextgate p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.nextgate b{color:var(--gold)}
+.stubwrap,.ending{width:min(96%,418px);margin:auto;display:flex;flex-direction:column;justify-content:center;min-height:88dvh;gap:22px;padding:16px 0}
+.receipt{color:#351b17;background:repeating-linear-gradient(165deg,#6c311109 0 1px,transparent 1px 3px),linear-gradient(145deg,#ffebbf,#e4be83);padding:clamp(18px,4dvh,42px) 9%;text-align:center;box-shadow:0 18px 38px #0009;transform:rotate(-1deg);animation:print .32s ease-out;mask:conic-gradient(from -45deg at bottom,#0000 90deg,#000 0) bottom/12px 6px repeat-x,linear-gradient(#000 0 0) top/100% calc(100% - 5px) no-repeat}
+.receipt h2{font-size:36px;margin:12px 0}
+.receipt small,.receipt p{color:#5e3826}
+.receipt small{letter-spacing:.08em;font-family:Georgia,serif}
+.receipt .subtotal{margin:10px 0;font-size:38px;color:#7c281d}
+.receipt .line{border-top:1px dashed #84542a99;padding:10px 0}
+.barcode{height:28px;background:repeating-linear-gradient(90deg,#3b2117 0 2px,transparent 2px 5px,#3b2117 5px 6px,transparent 6px 8px,#3b2117 8px 12px,transparent 12px 14px,#3b2117 14px 17px,transparent 17px 22px);margin:18px 0 8px}
+.ending{width:min(96%,550px);text-align:center;gap:5px}
+.ending h2{font-size:clamp(28px,4vw,46px)}
+.ending strong{font-size:42px;color:var(--gold)}
+.ending h3{margin:20px 0 8px}
+.ending .history{max-height:30dvh;text-align:left;overflow-y:auto}
+#spark,#notice{position:fixed;pointer-events:none;z-index:4}
+#spark{inset:0;overflow:hidden}
+#spark i,#spark b{position:absolute}
+#spark i{height:3px;width:6px;background:#ffefe1;box-shadow:0 0 5px #ffdba8}
+#spark b{transform:translateX(-50%);color:#ffe486;text-shadow:0 2px 3px #140b06,0 0 6px #1a0905;font:bold 25px Georgia,serif;animation:rise .62s forwards}
+#notice{top:10%;left:50%;transform:translateX(-50%);width:max-content;max-width:94vw;opacity:0;transition:opacity .18s;background:#201014f5;border:1px solid #c68c55;box-shadow:0 6px 28px #0008;padding:10px 16px;border-radius:6px;text-align:center;color:var(--gold);font-weight:700}
+#notice.on{opacity:1}
+@keyframes glint{50%{filter:brightness(1.42)}}
+@keyframes pop{0%,28%{transform:scale(.4)}72%{transform:scale(1.12)}}
+@keyframes peel{0%{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}100%{clip-path:polygon(100% 100%,100% 100%,100% 100%,100% 100%)}}
+@keyframes rise{0%{margin-top:0}80%,100%{margin-top:-58px}100%{opacity:0}}
+@keyframes print{from{opacity:.3;transform:translateY(-15px) rotate(0)}}
+body.fast *,body.fast *:after,body.calm *,body.calm *:after{animation-duration:.001s!important;animation-iteration-count:1!important;transition:none!important}
+@media(max-height:760px) and (min-width:861px){
+ .table{gap:5px 18px}
+ .scoreblock,.kit{gap:10px}
+ .location p,.events{font-size:12px}
+ .location h2{font-size:21px}
+ .account,.safety,.kit .slots,.events,.odds{padding:9px}
+ .account{gap:5px}
+ .account strong{font-size:27px}
+ .console{--card:min(46vw,calc(100dvh - 174px),555px)}
+ .serial{height:36px}
+ .collections{height:39px}
+ .controls .gold{min-height:44px;font-size:18px}
+}
+@media(max-width:860px){
+ #screen{width:96%}
+ header{padding:0 6px;height:50px}
+ .navbtn,.close{width:36px;min-height:36px}
+ nav{gap:3px}
+ .navbtn span,.stamp{display:none}
+ .branding{font-size:13px}
+ .branding svg{width:18px}
+ .money{font-size:15px}
+ .gatebtn{font-size:14px;gap:6px}
+ .entry{min-height:calc(100dvh - 50px - env(safe-area-inset-top) - env(safe-area-inset-bottom))}
+ .starts{grid-template-columns:1fr;gap:10px}
+ .start{padding:13px 0 13px 18px;gap:16px}
+ .blurb{font-size:14px}
+ .blurb strong{font-size:21px;margin:0 0 2px}
+ .blurb small{font-size:11px}
+ .seal{width:54px}
+ .stub{width:9%}
+ .stub svg{width:21px}
+ .rack{max-width:610px;margin:0 auto;width:100%}
+ .rackhead{margin:0 2px 8px}
+ .fine{min-height:38px;font-size:11px}
+ .lead{padding:12px 6px;max-width:610px;width:100%;margin:0 auto;justify-content:center}
+ .lead p{font-size:15px}
+ .lead h1{font-size:clamp(44px,10vw,67px)}
+ .kicker{font-size:12px}
+ body[data-scene="choose"]:before{background:linear-gradient(to top,#140d10 0%,#140d10f7 33%,#140d1066 55%,transparent 80%),linear-gradient(90deg,#130a0eeb 0%,#13080d95 36%,transparent 71%),linear-gradient(#10080ca6,transparent 15%),var(--art) 53% top/auto 67dvh no-repeat}
+ .table{--card:min(97%,calc(100dvh - 348px - env(safe-area-inset-top) - env(safe-area-inset-bottom)),495px);grid-template-columns:1fr;grid-template-rows:auto auto auto auto;justify-items:center;align-content:center;gap:10px;min-height:calc(100dvh - 50px - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding:6px 0 9px;margin:0 auto;width:min(100%,540px)}
+ .console .location,.kit .events,.odds,.target{display:none}
+ .scoreblock,.kit,.actions{grid-column:1;width:100%}
+ .scoreblock{display:grid;grid-template-columns:1.6fr 1fr;gap:8px}
+ .account,.safety{padding:5px 9px;gap:4px}
+ .account{grid-template-columns:1fr 1fr;align-items:center}
+ .account small,.safety small{font-size:12px}
+ .meter{grid-column:1/-1;height:4px}
+ .account strong{font-size:22px;line-height:1.05;white-space:nowrap}
+ .safety{align-items:center;gap:1px}
+ .safety small{grid-column:1;grid-row:1}
+ .safety span{grid-column:2;grid-row:1;white-space:nowrap;font-size:14px}
+ .danger{grid-column:1/-1;justify-content:space-between;gap:2px}
+ .danger .ico{width:27px}
+ .paper{width:max(268px,var(--card));max-width:100%;padding:0 3%}
+ .kit{display:grid;grid-template-columns:1.2fr 1fr;gap:6px}
+ .kit .slots{padding:6px;gap:3px}
+ .kit .gear{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .kit .tools{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .slots>span{font-size:12px}
+ .slot,.blank{width:100%}
+ .controls{gap:6px}
+ .controls .gold{min-height:46px;font-size:18px}
+ .controls .miniOdds{display:flex;flex:0 0 auto;background:#341b22;border:1px solid #86513f;border-radius:6px;padding:0 10px;height:46px;font-size:14px;color:var(--gold);font-weight:bold}
+ .hint{font-size:13px;height:31px}
+ .hintText{line-height:28px}
+ .shop{margin-top:12px}
+ .offers{grid-template-columns:1fr;gap:7px}
+ .shop>p{font-size:13px;margin:6px 3px}
+ .offer,.sold{padding:10px;gap:9px}
+ .offer>.ico:first-child{height:35px;width:35px}
+ .offer strong{font-size:16px;display:inline}
+ .offer .itemInfo small{font-size:11px}
+ .offer .itemInfo span{font-size:13px}
+ .stock{margin:10px 0;gap:6px;display:grid;grid-template-columns:1.25fr 1fr}
+ .stock .slots{display:grid;gap:3px}
+ .stock .slot,.stock .blank{width:100%;max-width:46px}
+ .nextgate{font-size:14px;padding:9px}
+ .nextgate p{font-size:12px}
+ .nextgate .gold,.rackhead .ghost{font-size:14px;padding:6px 12px}
+ .stubwrap,.ending{min-height:calc(100dvh - 54px)}
+}
+@media(max-width:520px){
+ .entry{width:96%;margin:auto}
+ .lead{justify-content:flex-end;padding:12px 0 16px}
+ .lead p{font-size:13px;margin:2px 0 0;letter-spacing:-.04em;text-shadow:0 1px 4px #13090b}
+ .lead h1{font-size:clamp(39px,11vw,54px)}
+ .bare{font-size:13px}
+ .rackhead h2{font-size:19px}
+ .start{padding:11px 0 11px 13px;gap:12px}
+ .blurb{font-size:12px;line-height:1.43}
+ .blurb strong{font-size:19px}
+ .seal{width:47px}
+ .kicker{font-size:10px}
+ .inner{padding:10px 15px;font-size:14px}
+ .item{font-size:13px;padding:8px 4px}
+ .item small{font-size:11px}
+ .filters{gap:3px}
+ .filters button{font-size:13px;padding:6px}
+ .dhead{padding:9px 16px}
+ .dhead h2{font-size:20px}
+ .legend>div,.wildlist button{font-size:13px;grid-template-columns:28px 42px 1fr auto}
+ .inner p{font-size:14px}
+ .stubwrap .receipt{padding:20px 8%}
+ .stock{padding-inline:4px}
+ .controls .gold,.controls .ghost{padding:.5em}
+}
+@media(max-width:860px) and (max-height:735px){
+ header{height:42px}
+ .table{--card:min(98%,calc(100dvh - 306px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));min-height:calc(100dvh - 42px);gap:6px;padding:3px 0 6px}
+ .entry{min-height:calc(100dvh - 42px)}
+ .kit .slots{padding:3px 5px;gap:2px}
+ .serial{height:30px}
+ .collections{height:34px}
+ .account,.safety{padding:3px 7px}
+ .account strong{font-size:20px}
+ .danger svg.ico{width:24px}
+ .hint{height:28px;font-size:12px}
+ .controls .gold,.controls .miniOdds{min-height:42px;height:42px;font-size:16px}
+ .controls .miniOdds{font-size:13px;padding:0 6px}
+ .lead{padding-bottom:4px}
+ .starts{gap:6px}
+ .blurb small{display:none}
+ .start{padding-block:10px}
+ .fine{min-height:30px}
+ .stock .slot,.stock .blank{max-width:37px}
+}
+@media(max-width:380px){
+ .navbtn{width:32px}
+ .navbtn .ico{width:18px}
+ .gatebtn{font-size:12px}
+ .gatebtn .ico{display:none}
+ .money{font-size:14px}
+ .serial{font-size:12px}
+ .seal{width:39px}
+ .blurb{font-size:11.5px}
+ .blurb strong{font-size:17px}
+ .controls .gold{font-size:15px}
+ .safety span{font-size:12px}
+ .fine{font-size:10px}
+ .account strong{font-size:18px}
+ .lead p{font-size:12px}
+}
+@media(max-width:860px) and (max-height:600px){
+ .kit .slots{padding:1px 4px}
+ .kit .slots>span{display:none}
+ .paper{width:260px}
+ .hint{height:24px}
+ .table{gap:4px}
+}
+@media(max-height:550px) and (min-width:861px){
+ .console{--card:365px}
+ .events,.location p{display:none}
+}
+.mobileRule{display:none}
+.finale{display:flex;align-items:center;justify-content:center;gap:6px;font-weight:700}
+.finale .ico{height:32px;width:32px}
+@media(min-width:861px){
+ .console{--card:min(46vw,calc(100dvh - 230px),585px)}
+ .paper{align-self:start}
+}
+@media(min-width:861px) and (max-height:760px){
+ .console{--card:min(46vw,max(328px,calc(100dvh - 187px)),555px)}
+ .scoreblock,.kit{align-self:center}
+ .location p{line-height:1.5}
+ .events div:nth-of-type(3){display:none}
+}
+@media(min-width:861px) and (max-height:660px){
+ .events{display:none}
+ .kit .slots,.safety,.account{padding:8px}
+ .location p{font-size:12px}
+}
+@media(max-width:860px){
+ .kit .slots{padding-inline:4px}
+ .kit .slot,.kit .blank{min-height:38px;aspect-ratio:auto;height:clamp(38px,9.5vw,53px)}
+ .tile .ico{width:86%;height:86%}
+ .rownum{font-size:clamp(14px,4.8cqi,20px)}
+ .rownum .ico{width:clamp(14px,5cqi,23px);height:clamp(14px,5cqi,23px)}
+ .offers .itemInfo span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+ .offers .itemInfo{min-width:0}
+ .rackhead .bare{font-size:12px}
+}
+@media(max-width:860px) and (min-height:786px){
+ .table{grid-template-rows:repeat(5,auto);--card:min(99%,calc(100dvh - 378px - env(safe-area-inset-top) - env(safe-area-inset-bottom)),495px)}
+ .mobileRule{display:flex;width:100%;justify-content:space-between;color:var(--muted);font-size:13px}
+ .mobileRule b{color:var(--gold)}
+ .kit .slot,.kit .blank{min-height:42px}
+}
+@media(max-width:860px) and (max-height:735px){
+ .offer,.sold{padding:6px 9px;min-height:52px}
+ .offer .itemInfo{display:block}
+ .offer .itemInfo small{font-size:10px;margin-right:6px}
+ .offer .itemInfo strong{font-size:15px}
+ .offer .itemInfo span{font-size:12px}
+ .offers{gap:5px}
+ .nextgate{padding:6px 9px}
+ .nextgate p{line-height:1.4}
+ .nextgate .gold{font-size:13px;padding-inline:8px}
+ .stock{margin:7px 0}
+ .receipt h2{margin:6px 0;font-size:28px}
+ .receipt p{font-size:13px}
+ .receipt .line{padding:6px 0}
+ .receipt .subtotal{font-size:32px}
+ .stubwrap{gap:12px;padding-block:8px}
+ .shop .rackhead{margin-bottom:4px}
+ .shop .rackhead .ghost{min-height:36px}
+ .shop>p{font-size:12px}
+}
+@media(max-width:380px){
+ .rackhead .bare{font-size:11px}
+ .rackhead h2{font-size:17px}
+ .mobileRule{font-size:12px}
+ .kit .slot,.kit .blank{min-height:34px;height:35px}
+ .kit .slots{gap:2px}
+}
+@media(max-width:860px) and (max-height:600px){
+ .kit .slot,.kit .blank{min-height:30px;height:33px}
+ .shop>p{display:none}
+ .offers .itemInfo span{-webkit-line-clamp:1}
+ .shop .stock .slots>span{display:none}
+ .nextgate{font-size:12px}
+}
+</style>
+</head>
+<body>
+<div id="etching"></div><div id="screen"></div><div id="spark" aria-hidden="true"></div>
+<dialog id="popup" aria-labelledby="heading"></dialog>
+<div id="notice" role="status"></div>
+<noscript>자바스크립트를 켜고 복권을 열어 주세요.</noscript>
+<script>globalThis.ScratchContent=(()=>{'use strict';const names={cherry:'체리',bell:'종',diamond:'다이아',star:'별',crown:'왕관',wild:'만능',skull:'해골'};const symbols=Object.keys(names);const effects={cherry:'3개로 60점 × 배율',bell:'3개로 이후 점수 세트 배율 +0.5',diamond:'3개로 150점 × 배율',star:'3개로 추가 긁기 2회',crown:'3개로 정산 후 보상 선택권 1장',wild:'일반 문양 중 한 가지로 한 번 배정',skull:'유효 해골 3개가 되면 이번 장 실패'};const stages=[['닫힌 매표소',135,4],['젖은 성냥',180,4],['검표관 모르',210,5],['은거울 복도',480,5],['뒤집힌 활자',590,5],['쌍둥이 재단사',690,6],['꺼진 가로등',265,4],['불씨 보관소',310,5],['인쇄소의 주인',750,6]].map(([name,target,skulls],i)=>{const zone=['자정 매점','거울 인쇄소','정전 구역'][Math.floor(i/3)];const mirror=i>=3&&i<6||i===8;const dark=i>=6;const rule=['해골 '+skulls+'칸.',mirror?'누른 칸 다음에 좌우 대칭 칸도 열립니다. 가운데 열은 혼자 열립니다.':'',dark?'첫 줄만 밝습니다. 다른 줄은 한 칸을 열면 남은 해골 수가 보입니다.':'줄 옆 숫자는 그 줄에 남은 해골 수입니다.'].filter(Boolean).join(' ');return{name,zone,boss:i%3===2,rule,target,mirror,dark,skulls};});const achievements={trio:'첫 세트 완성',edge:'해골 둘을 안고 100점 이상 정산',linked:'연쇄 칸에서 세트 완성',merchant:'장비 5칸 채우기',giant:'한 장에 500점 정산',boss:'검표관 통과',escape:'인쇄소 탈출'};const starters=[{name:'붉은 과수원',desc:'해골을 지워 체리를 얻고 체리 세트로 다음 해골을 막으세요.',gear:['orchard','charm'],tools:['eraser','red']},{name:'마지막 광맥',desc:'마지막 기본 긁기에 다이아 세트를 맞춰 세 배 점수와 추가 긁기를 노리세요.',gear:['cliff','drill'],tools:['stamp']},{name:'불꽃 도화선',desc:'첫 긁기가 한 칸 더 번집니다. 해골 없는 줄에 연쇄를 이어 가세요.',gear:['spark','resonance'],tools:['fuse']}];const items={};function add(type,price,rows){for(const[id,name,tag,desc,example]of rows)items[id]={id,type,price,name,tag,desc,example};}add('gear',5,[['orchard','묘지의 과수원','해골','해골 1개를 제거할 때마다 체리 +1. 막은 해골은 제외합니다.','체리 2개일 때 지우개를 쓰면 즉시 체리 세트가 됩니다.'],['charm','붉은 부적','해골','체리 세트마다 다음 해골을 막는 방어막 +1. 이번 장에서만 유지됩니다.','해골이 둘이어도 방어막이 있으면 다음 해골을 막습니다.'],['cliff','벼랑 끝 행운','점수','마지막 기본 긁기에서 완성한 점수 세트가 3배가 됩니다. 이어지는 연쇄도 포함합니다.','마지막 기본 칸에 체리 세트를 맞추면 기본 180점입니다.'],['drill','다이아 드릴','점수','복권마다 첫 다이아 세트의 점수를 받은 뒤 추가 긁기 +2.','마지막 긁기에도 정산보다 먼저 두 번을 돌려받습니다.'],['tower','황금 종탑','배율','종 세트가 다음 점수 세트를 2배로 만듭니다. 한 번만 예약됩니다.','다이아 전에 종 세트를 완성해 두세요.'],['twins','쌍둥이 보석','점수','다이아 세트의 기본 점수를 두 번 지급합니다. 세트 자체는 한 번만 발생합니다.','황금 종탑과 함께라면 150점 두 번에 각각 2배가 적용됩니다.'],['spark','점화 바늘','연쇄','복권마다 첫 긁기에 다음 미공개 칸 하나를 더 엽니다. 오른쪽으로 읽고 끝에서 처음으로 돌아갑니다.','줄의 끝에서는 다음 줄 첫 칸으로 이어집니다.'],['resonance','메아리 금속판','연쇄','연쇄로 열린 해골 아닌 칸마다 10점을 더합니다.','거울이 연 대칭 칸이 별이면 기본 5점에 10점을 더합니다.'],['wreath','잿빛 화환','해골','유효 해골이 정확히 둘인 채로 정산하면 110점을 더 받습니다.','해골 둘을 지울지 남겨 둘지 결정하세요.'],['poison','독 든 성배','해골','칸을 열어 유효 해골이 쌓일 때마다 이번 장의 배율 +1. 막은 해골은 제외합니다.','체리 세트 직전 해골을 받으면 60점 대신 120점을 얻습니다.'],['shovel','묘지기의 삽','해골','복권마다 처음 해골을 제거하면 추가 긁기 +1.','지우개를 써서 해골도 줄이고 한 칸 더 여세요.'],['map','감광지','단서','복권을 받을 때 줄마다 무작위 한 칸의 정체가 보입니다.','미리 보이는 해골은 다른 칸의 위험을 계산할 때 빼세요.'],['loupe','보석상의 눈','단서','복권을 받을 때 숨어 있는 다이아 한 칸의 위치가 보입니다.','다이아 두 개가 모일 때까지 그 칸을 남기세요.'],['copy','먹지 한 장','변환','복권마다 처음 만능에 배정한 일반 문양을 하나 더 줍니다. 복제한 문양은 다시 복제하지 않습니다.','종이 하나 있을 때 만능을 종으로 배정하면 세트가 됩니다.'],['pairs','종이 집게','점수','정산할 때 정확히 2개씩 남은 문양 한 종류당 15점.','체리 2개와 별 2개를 남겨 30점을 더 받습니다.'],['chime','풍경 달린 가지','배율','체리 세트마다 종 +1. 이 종도 세트를 완성할 수 있습니다.','종 2개일 때 체리 세트를 완성하면 다음 점수부터 배율이 오릅니다.'],['pawn','고물 저울','도구','도구를 소비할 때마다 이번 장에 15점을 더합니다.','투시 렌즈로 칸도 보고 점수도 챙기세요.'],['medal','왕실 인장','점수','왕관 세트마다 보상 선택권과 함께 고정 75점을 얻습니다.','점수가 부족할 때 만능을 왕관에 써도 좋습니다.'],['refund','잔돈 서랍','상점','한 칸 이상 열고 수동 정산하면 남은 긁기 1회당 동전 1개를 더 받습니다. 한 장에 최대 2개.','긁기 두 번을 남겼다면 일찍 정산해 도구 값을 모으세요.'],['column','조판공의 자','연쇄','같은 세로줄에서 세 번째 칸이 열리면 20점. 각 열마다 한 번만 적용합니다.','거울에서 서로 대칭인 두 열을 함께 채우세요.'],['report','특종 수첩','단서','미리 정체가 보이던 안전한 칸을 열면 10점 추가.','투시 렌즈가 찾아낸 종을 열면 총 15점입니다.'],['corner','놋쇠 모서리','상점','모서리 칸을 열 때마다 임시 동전 +1. 정산해야 동전을 받습니다.','네 모서리를 모두 열고 정산하면 동전 4개를 더 받습니다.'],['compass','별의 방위계','추가','별 세트마다 남은 해골 위치를 모두 보여 줍니다.','별로 얻은 추가 긁기를 안전하게 사용하세요.'],['sleeve','긴 소매','추가','복권마다 처음 도구를 쓰면 체리 +1.','체리 두 개를 모은 다음 도구를 쓰면 도구 효과와 함께 세트가 발동합니다.']]);add('tool',2,[['eraser','지우개','해골','유효 해골 1개를 제거합니다.','묘지의 과수원이 있으면 체리도 하나 얻습니다.'],['stamp','보석 도장','점수','다음에 직접 누르는 한 칸을 열기 전에 다이아로 바꿉니다.','마지막 기본 긁기에 다이아 세트를 완성해 보세요.'],['lens','투시 렌즈','단서','남은 종과 다이아 위치를 모두 보여 줍니다.','종부터 완성해 다이아 점수를 키우세요.'],['fuse','도화선','연쇄','다음 긁기에 미공개 2칸을 더 엽니다. 왼쪽 위부터 읽는 순서로 이어져 마지막에서 처음으로 돌아갑니다.','해골이 없는 줄에서 쓰면 한 번에 세 칸을 노릴 수 있습니다.'],['buckler','은방패','해골','이번 장에 다음 해골을 무효화하는 방어막 +1.','연쇄 전에 방어막을 씌워 실수를 한 번 막으세요.'],['flare','섬광탄','단서','아직 정체를 모르는 칸 중 무작위 5칸까지 보여 줍니다.','초반에 사용하면 긁기 순서를 정하기 좋습니다.'],['joker','백지 도장','변환','다음에 직접 누르는 한 칸을 만능으로 바꿉니다.','위치가 보이는 해골을 원하는 문양으로 바꿔 보세요.'],['jam','체리 잼','변환','수집 중인 체리에 1개를 더합니다.','체리 2개일 때 사용해 바로 점수를 받으세요.'],['spare','두 번째 동전','추가','추가 긁기 1회를 받습니다. 기본 긁기를 마친 뒤 사용됩니다.','마지막 기본 긁기의 3배 시점을 유지하며 한 번 더 긁으세요.'],['polish','세공 가루','변환','수집 중인 체리 1개를 소비해 다이아 1개를 받습니다.','다이아 두 개에 체리 하나라면 바로 150점을 만드세요.'],['red','붉은 잉크','해골','유효 해골을 직접 1개 더하는 대가로 50점. 해골이 둘이면 쓸 수 없습니다. 방어막과 성배는 작동하지 않습니다.','한 개만 더 받으면 화환을 쓸 수 있을 때 사용하세요.'],['torch','가스등','단서','각 줄에서 아직 보이지 않는 해골을 하나씩 찾아냅니다.','숫자가 1인 줄은 나머지 칸이 안전해집니다.'],['pouch','회수 봉투','상점','지금까지 모은 일반 문양 종류 수만큼 임시 동전을 얻습니다. 정산 시 확정됩니다.','체리와 별이 남아 있으면 동전 2개입니다.'],['wrench','거울 쐐기','연쇄','다음 직접 긁기 한 번은 거울과 추가 연쇄를 모두 막습니다.','대칭 위치에 해골이 보인다면 안전한 쪽만 여세요.'],['tuning','소리굽쇠','배율','수집 중인 종을 모두 소비합니다. 소비한 종 하나마다 이번 장의 배율 +0.5.','종 두 개를 쓰면 체리 세트가 120점이 됩니다.'],['hourglass','모래시계','추가','추가 긁기를 모두 반환합니다. 1회당 35점을 받습니다.','해골 위험이 높으면 별의 추가 긁기를 70점으로 바꾸세요.']]);add('legend',8,[['phoenix','불사조의 깃','해골','복권마다 세 번째 해골이 될 칸을 한 번 만능으로 바꿉니다. 방어막이 먼저 소모됩니다.','해골 둘일 때 방어막이 없다면 해골도 기회가 됩니다.'],['royal','왕의 유언','변환','왕관 세트마다 체리, 종, 다이아, 별을 하나씩 순서대로 줍니다.','체리와 다이아를 각각 둘 남기고 왕관을 완성하세요.'],['oracle','검표관의 눈','단서','복권을 받을 때 모든 해골의 위치를 밝힙니다. 검표관 통과 후 등장합니다.','안전한 칸만 고르거나 독 든 성배와 함께 해골을 먼저 찾으세요.'],['comet','유성 활판','추가','복권마다 첫 별 세트를 완성하면 남은 만능과 별이 보이고 다음 점수 세트가 2배가 됩니다. 황금 종탑과 중첩되지 않습니다.','별 세트 뒤 찾아낸 만능을 다이아 세트에 쓰세요.'],['echo','금빛 재인쇄기','점수','한 장에서 두 번째 점수 세트를 완성하면 첫 점수 세트의 최종 점수를 한 번 더 받습니다. 세트나 복제는 다시 발동하지 않습니다. 쌍둥이 재단사 통과 후 등장합니다.','첫 다이아 세트가 225점이었다면 두 번째 체리에 225점을 더합니다.']]);add('curse',3,[['blood','핏빛 계약','배율','각 장을 유효 해골 하나와 배율 1.5로 시작합니다.','해골을 두 번 더 받으면 실패합니다. 지우개를 챙기세요.'],['greed','탐욕의 활자','변환','새 장에서 체리 1칸을 해골로, 왕관 2칸을 다이아로 바꿉니다.','다이아가 5칸이 되지만 해골도 1칸 더 생깁니다.'],['ash','재가 된 입장권','변환','새 장에서 기본 긁기 2회를 잃는 대신 종 2칸이 만능이 됩니다.','짧은 장에서 만능을 모아 점수 세트를 일찍 완성하세요.'],['bond','사채 증서','상점','새 장마다 추가 긁기 1회. 장착 중 상점 새로고침 가격이 2동전 오릅니다.','새로고침을 마친 뒤 마지막에 구매하세요.'],['toll','악마의 수수료','점수','점수 세트마다 동전이 있다면 1개를 즉시 지불하고 35점을 더합니다. 실패해도 동전은 돌아오지 않습니다.','동전 2개를 남기면 두 세트까지 추가 점수를 받을 수 있습니다.']]);return{symbols,names,effects,stages,achievements,starters,items};})();;globalThis.ScratchEngine=(()=>{'use strict';const content=globalThis.ScratchContent;const{symbols,names,stages,items,starters}=content;const regular=symbols.slice(0,5);const indexes=Array.from({length:25},(_,i)=>i);const columns=[0,1,2,3,4];const owned=(s,id)=>s.gear.includes(id);const left=s=>s.base+s.extra;const integer=(x,min=0,max=1e9)=>Number.isInteger(x)&&x>=min&&x<=max;const inList=(a,i)=>integer(i,0,a.length-1);const include=(a,x)=>{if(!a.includes(x))a.push(x)};const earn=(s,x)=>include(s.meta.achievements,x);const location=i=>'ABCDE'[i%5]+(1+Math.floor(i/5));const note=(s,message)=>s.log.push((s.stage+1)+'관 '+s.ticket+'장 · '+message);const trigger=(s,id,message)=>note(s,items[id].name+' · '+message);const empty=keys=>Object.fromEntries(keys.map(k=>[k,0]));function random(s,n){s.rng=(s.rng+0x6D2B79F5)>>>0;let t=s.rng;t=Math.imul(t^(t>>>15),t|1);t^=t+Math.imul(t^(t>>>7),t|61);return Math.floor(((t^(t>>>14))>>>0)/4294967296*n);}function shuffle(s,arr){for(let i=arr.length-1;i>0;i--){const j=random(s,i+1);[arr[i],arr[j]]=[arr[j],arr[i]];}return arr;}function remaining(s){const count=empty(symbols);for(const i of indexes)if(!s.open[i])count[s.board[i]]++;return count;}function rows(s){return columns.map(r=>{const line=indexes.slice(5*r,5*r+5);if(stages[s.stage].dark&&r>0&& !line.some(i=>s.open[i]))return null;return line.filter(i=>!s.open[i]&&s.board[i]==='skull').length;});}const hidden=(s,i)=>!s.open[i]&&!s.shown[i];const find=(s,...kinds)=>indexes.filter(i=>hidden(s,i)&&kinds.includes(s.board[i]));function show(s,indices){for(const i of indices)s.shown[i]=true;}function torchTargets(s){const skulls=find(s,'skull');return columns.map(r=>skulls.find(i=>Math.floor(i/5)===r)).filter(Number.isInteger);}function create(seed,meta,tutorial=true){const s={seed:seed>>>0,rng:seed>>>0,stage:0,ticket:1,bank:0,total:0,coins:3,gear:[],tools:[],log:[],win:false,meta:meta?JSON.parse(JSON.stringify(meta)):{best:0,wins:0,runs:0,seen:[],achievements:[],unlocks:[]}};deal(s);s.phase='choose';s.tutorial=!!tutorial;if(s.tutorial)s.guide=find(s,'cherry').slice(0,3);return s;}function deal(s){const stage=stages[s.stage];const deck={cherry:10-stage.skulls,bell:4,diamond:3,star:3,crown:3,wild:2,skull:stage.skulls};Object.assign(s,{phase:'play',open:Array(25).fill(false),shown:Array(25).fill(false),counts:empty(regular),skulls:0,shield:0,mult:1,score:0,base:8,extra:0,queue:[],stamp:'',bonus:1,pending:0,guide:[],tutorial:false,offers:[],reroll:1,receipt:null,stash:0,fuse:false,wedge:false,lastBasic:false,linked:false,used:[],firstScore:0,latest:-1});note(s,stage.name+' · 목표 '+stage.target+'점');if(owned(s,'blood')){s.skulls=1;s.mult=1.5;trigger(s,'blood','해골 +1 · ×1.5');}if(owned(s,'greed')){deck.cherry--;deck.skull++;deck.crown-=2;deck.diamond+=2;trigger(s,'greed','해골 +1칸 · 다이아 +2칸');}if(owned(s,'ash')){s.base-=2;deck.bell-=2;deck.wild+=2;trigger(s,'ash','기본 긁기 −2 · 만능 +2칸');}if(owned(s,'bond')){s.extra++;trigger(s,'bond','추가 긁기 +1');}s.board=shuffle(s,symbols.flatMap(k=>Array(deck[k]).fill(k)));if(owned(s,'oracle')){show(s,find(s,'skull'));trigger(s,'oracle','해골 위치 확인');}if(owned(s,'loupe')){const diamonds=find(s,'diamond');show(s,[diamonds[random(s,diamonds.length)]]);trigger(s,'loupe','다이아 위치 확인');}if(owned(s,'map')){for(const r of columns){const line=indexes.filter(i=>hidden(s,i)&&Math.floor(i/5)===r);if(line.length)show(s,[line[random(s,line.length)]]);}trigger(s,'map','줄마다 한 칸 미리보기');}}function once(s,id){if(!owned(s,id)||s.used.includes(id))return false;s.used.push(id);return true;}function payout(s,id){let value=(id==='diamond'?150:60)*s.mult;if(id==='diamond'&&owned(s,'twins')){value*=2;trigger(s,'twins','기본 점수 두 번');}if(s.lastBasic&&owned(s,'cliff')){value*=3;trigger(s,'cliff','마지막 기본 긁기 ×3');}if(s.bonus===2){value*=2;s.bonus=1;note(s,'예약 배율 ×2 사용');}s.score+=value;note(s,names[id]+' 세트 · 총 ×'+(value/(id==='diamond'?150:60))+' · +'+value+'점');if(owned(s,'echo')){if(s.firstScore===0)s.firstScore=value;else if(once(s,'echo')){s.score+=s.firstScore;trigger(s,'echo','첫 점수 재지급 +'+s.firstScore+'점');}}if(owned(s,'toll')&&s.coins>0){s.coins--;s.score+=35;trigger(s,'toll','동전 −1 · +35점');}}const setEffects={cherry(s){payout(s,'cherry');if(owned(s,'charm')){s.shield++;trigger(s,'charm','방어막 +1');}if(owned(s,'chime')){trigger(s,'chime','종 +1');collect(s,'bell');}},diamond(s){payout(s,'diamond');if(once(s,'drill')){s.extra+=2;trigger(s,'drill','추가 긁기 +2');}},bell(s){s.mult+=0.5;note(s,'종 세트 · 배율 ×'+s.mult);if(owned(s,'tower')){s.bonus=2;trigger(s,'tower','다음 점수 세트 ×2 예약');}},star(s){s.extra+=2;note(s,'별 세트 · 추가 긁기 +2');if(owned(s,'compass')){show(s,find(s,'skull'));trigger(s,'compass','남은 해골 위치 확인');}if(once(s,'comet')){show(s,find(s,'wild','star'));s.bonus=2;trigger(s,'comet','만능과 별 위치 확인 · 다음 점수 세트 ×2');}},crown(s){s.pending++;note(s,'왕관 세트 · 정산 후 보상 +1');if(owned(s,'medal')){s.score+=75;trigger(s,'medal','+75점');}if(owned(s,'royal')){trigger(s,'royal','체리 · 종 · 다이아 · 별 +1');for(const id of regular.slice(0,4))collect(s,id);}}};function collect(s,id){s.counts[id]++;while(s.counts[id]>=3){s.counts[id]-=3;earn(s,'trio');if(s.linked)earn(s,'linked');setEffects[id](s);}}function preview(s,i){if(!inList(indexes,i)||s.open[i])return[];const order=[i];if(s.wedge)return order;const mirror=i+4-2*(i%5);if(stages[s.stage].mirror&&!s.open[mirror])include(order,mirror);const more=(s.fuse?2:0)+(s.latest===-1&&owned(s,'spark')?1:0);const end=order.length+more;for(let offset=1;order.length<end&&offset<25;offset++){const j=(i+offset)%25;if(!s.open[j])include(order,j);}return order;}function advance(s){if(s.queue.length)s.phase='chain';else if(left(s)===0||s.open.every(Boolean))settle(s,'auto');else{s.phase='play';s.lastBasic=false;s.linked=false}}function flip(s,i,linked){s.latest=i;s.linked=linked;s.open[i]=true;s.guide=s.guide.filter(j=>j!==i);let id=s.board[i];if(id==='skull'&&!s.shield&&s.skulls===2&&once(s,'phoenix')){id=s.board[i]='wild';trigger(s,'phoenix',location(i)+' 해골 → 만능');}const label=(linked?'연쇄 ':'')+location(i)+' · ';if(id==='skull'){if(s.shield){s.shield--;note(s,label+'방어막으로 해골 방어');}else{s.skulls++;note(s,label+'해골 '+s.skulls+'/3');if(s.skulls===3)return settle(s,'bust');if(owned(s,'poison')){s.mult+=1;trigger(s,'poison','배율 ×'+s.mult);}}}else{s.score+=5;note(s,label+names[id]+' +5점');if(linked&&owned(s,'resonance')){s.score+=10;trigger(s,'resonance','+10점');}if(s.shown[i]&&owned(s,'report')){s.score+=10;trigger(s,'report','+10점');}if(id!=='wild')collect(s,id);}if(owned(s,'column')&&columns.filter(r=>s.open[r*5+i%5]).length===3){s.score+=20;trigger(s,'column','세로 세 칸 +20점');}if(owned(s,'corner')&&[0,4,20,24].includes(i)){s.stash++;trigger(s,'corner','임시 동전 +1');}if(id==='wild')s.phase='wild';else advance(s);}function tap(s,i){const order=preview(s,i);if(!order.length||!left(s))return false;s.lastBasic=s.base===1;if(s.base)s.base--;else s.extra--;if(s.stamp){const target=s.stamp;trigger(s,target==='diamond'?'stamp':'joker',location(i)+' → '+names[target]);s.board[i]=target;s.stamp='';}if(!s.wedge&&s.latest===-1&&owned(s,'spark'))trigger(s,'spark','첫 긁기 연쇄');s.queue=order.slice(1);s.fuse=false;s.wedge=false;if(s.queue.length)note(s,'공개 순서 '+order.map(location).join(' → '));flip(s,i,false);return true;}const useEffects={eraser(s){s.skulls--;trigger(s,'eraser','해골 −1');if(owned(s,'orchard')){trigger(s,'orchard','체리 +1');collect(s,'cherry');}if(once(s,'shovel')){s.extra++;trigger(s,'shovel','추가 긁기 +1');}},stamp(s){s.stamp='diamond'},joker(s){s.stamp='wild'},lens(s){show(s,find(s,'bell','diamond'))},fuse(s){s.fuse=true},buckler(s){s.shield++},flare(s){show(s,shuffle(s,indexes.filter(i=>hidden(s,i))).slice(0,5))},jam(s){collect(s,'cherry')},spare(s){s.extra++},polish(s){s.counts.cherry--;collect(s,'diamond')},red(s){s.skulls++;s.score+=50;trigger(s,'red','해골 +1 · +50점')},torch(s){show(s,torchTargets(s))},pouch(s){const n=Object.values(s.counts).filter(Boolean).length;s.stash+=n;trigger(s,'pouch','임시 동전 +'+n);},wrench(s){s.wedge=true},tuning(s){s.mult+=0.5*s.counts.bell;s.counts.bell=0;trigger(s,'tuning','배율 ×'+s.mult);},hourglass(s){const value=35*s.extra;s.score+=value;s.extra=0;trigger(s,'hourglass','+'+value+'점');}};function usable(s,i){if(s.phase!=='play')return'긁기 차례에 사용할 수 있습니다.';if(!inList(s.tools,i))return'빈칸입니다.';switch(s.tools[i]){case'eraser':if(!s.skulls)return'지울 해골이 없습니다.';break;case'stamp':case'joker':if(s.stamp)return'이미 도장을 찍었습니다.';break;case'lens':if(!find(s,'bell','diamond').length)return'숨은 종과 다이아가 없습니다.';break;case'fuse':if(s.fuse||s.wedge||s.open.filter(x=>!x).length<=1)return'추가로 연결할 수 없습니다.';break;case'flare':if(!indexes.some(j=>hidden(s,j)))return'숨은 칸이 없습니다.';break;case'polish':if(!s.counts.cherry)return'체리가 필요합니다.';break;case'red':if(s.skulls>=2)return'해골이 둘이면 쓸 수 없습니다.';break;case'torch':if(!torchTargets(s).length)return'숨은 해골이 없습니다.';break;case'pouch':if(!Object.values(s.counts).some(Boolean))return'남은 문양이 필요합니다.';break;case'wrench':if(!indexes.some(j=>preview(s,j).length>1))return'막을 연쇄가 없습니다.';break;case'tuning':if(!s.counts.bell)return'종이 필요합니다.';break;case'hourglass':if(!s.extra)return'추가 긁기가 필요합니다.';break;}return'';}function use(s,i){if(usable(s,i))return false;const id=s.tools.splice(i,1)[0];trigger(s,id,'도구 사용');useEffects[id](s);if(owned(s,'pawn')){s.score+=15;trigger(s,'pawn','+15점');}if(once(s,'sleeve')){trigger(s,'sleeve','체리 +1');collect(s,'cherry');}advance(s);return true;}const pairBonus=s=>owned(s,'pairs')?15*Object.values(s.counts).filter(n=>n===2).length:0;const edgeBonus=s=>owned(s,'wreath')&&s.skulls===2?110:0;const bankBonus=s=>pairBonus(s)+edgeBonus(s);function settle(s,reason){const bust=reason==='bust';const stage=stages[s.stage];let coins=0;if(bust){note(s,'해골 셋 · '+s.score+'점과 임시 보상 소멸');s.pending=0;}else{if(pairBonus(s))trigger(s,'pairs','+'+pairBonus(s)+'점');if(edgeBonus(s))trigger(s,'wreath','+'+edgeBonus(s)+'점');s.score+=bankBonus(s);s.bank+=s.score;s.total+=s.score;if(s.skulls===2&&s.score>=100)earn(s,'edge');if(s.score>=500)earn(s,'giant');coins=(s.score>0?1:0)+s.stash;if(reason==='manual'&&owned(s,'refund')&&s.open.some(Boolean)){const refund=Math.min(2,left(s));coins+=refund;trigger(s,'refund','동전 +'+refund);}}const pass=!bust&&s.bank>=stage.target;if(pass){coins+=stage.boss?3:2;s.pending++;if(s.stage===2){earn(s,'boss');include(s.meta.unlocks,'oracle')}if(s.stage===5)include(s.meta.unlocks,'echo');}if(!bust)note(s,(reason==='auto'?'자동 ':'')+'정산 +'+s.score+'점 · 동전 +'+coins);s.coins+=coins;s.receipt={reason,score:s.score,coins,pass};s.queue=[];s.phase='receipt';s.score=0;s.stash=0;s.guide=[];s.lastBasic=false;s.linked=false;s.wedge=false;s.fuse=false;s.stamp='';s.meta.best=Math.max(s.total,s.meta.best);}function nextReceipt(s){if(s.receipt.pass?s.stage===stages.length-1:s.ticket===3){s.win=s.receipt.pass;s.meta.runs++;if(s.win){s.meta.wins++;earn(s,'escape')}s.phase='result';s.coins=0;s.tools=[];s.gear=[];s.pending=0;return;}distribute(s);}function distribute(s){if(s.pending>0){s.phase='reward';stock(s);}else if(s.receipt.pass){s.phase='shop';s.reroll=owned(s,'bond')?3:1;stock(s);}else{s.ticket++;deal(s);}}const pairs=[['orchard','eraser','shovel','charm','chime','sleeve','jam'],['poison','wreath','red','blood','phoenix','buckler','eraser','torch'],['cliff','drill','stamp','twins','tower','lens','loupe','polish','tuning','greed'],['spark','resonance','fuse','column','wrench','corner'],['map','report','oracle','flare','torch','lens','loupe','compass'],['royal','medal','joker','copy','ash','echo','pairs'],['pawn','sleeve','toll','pouch','refund','bond','corner'],['comet','compass','hourglass','spare','drill','bond']];function companions(s,id){return s.gear.concat(s.tools).filter(other=>other!==id&&pairs.some(group=>group.includes(other)&&group.includes(id)));}function synergy(s,id){const partners=companions(s,id);const messages=[];if(partners.length)messages.push('함께 쓰기 · '+[...new Set(partners)].map(k=>items[k].name).join(', '));if(s.used.includes(id))messages.push('이번 장의 1회 효과를 사용했습니다.');if(['play','chain','wild'].includes(s.phase)){const equipment=id=>s.gear.includes(id)||s.tools.includes(id);if(['eraser','orchard','charm'].includes(id)&&equipment('orchard')&&equipment('eraser')&&s.skulls){const gain=1+Number(equipment('sleeve')&&!s.used.includes('sleeve'));const chain=s.counts.cherry+gain>=3;messages.push('지금 지우개를 쓰면 체리 +'+gain+(chain?' → 세트 완성'+(equipment('charm')?' → 방어막 +1':''):''));}if(['cliff','stamp','drill','twins','tower','lens'].includes(id)&&s.counts.diamond===2){const target=150*s.mult*s.bonus*(owned(s,'twins')?2:1)*((s.lastBasic||s.base===1&&s.phase==='play')&&owned(s,'cliff')?3:1);messages.push('지금 다이아 세트는 '+target+'점'+(owned(s,'drill')&&!s.used.includes('drill')?' · 추가 긁기 +2':''));}}const tags={해골:'해골 '+s.skulls+'/3 · 방어막 '+s.shield,점수:'다이아 '+s.counts.diamond+'/3 · 체리 '+s.counts.cherry+'/3',연쇄:'남은 칸 '+s.open.filter(v=>!v).length+'개'+(stages[s.stage].mirror?' · 좌우 거울':''),단서:'미리 본 칸 '+indexes.filter(i=>s.shown[i]&&!s.open[i]).length+'개',추가:'기본 '+s.base+'회 · 추가 '+s.extra+'회',상점:'보유 동전 '+s.coins+'개',변환:'만능 '+remaining(s).wild+'칸 남음',배율:'현재 ×'+s.mult+' · 종 '+s.counts.bell+'/3',도구:'도구 '+s.tools.length+'/4'};messages.push(tags[items[id].tag]);return messages.join(' · ');}function stock(s){const pool=shuffle(s,Object.keys(items).filter(id=>!owned(s,id)&&(!['echo','oracle'].includes(id)||s.meta.unlocks.includes(id))));const isTool=id=>items[id].type==='tool';const fits=id=>companions(s,id).length>0;const offers=[];const draw=(tool,prefer)=>{const source=pool.filter(id=>isTool(id)===tool&&!offers.includes(id));const id=source.find(prefer)||source[0];offers.push(id);include(s.meta.seen,id);};draw(false,fits);draw(false,id=>!fits(id));draw(true,fits);if(s.phase==='shop')draw(true,id=>!fits(id));s.offers=offers;}function grant(s,index,replace){if(!inList(s.offers,index)||!s.offers[index])return false;const id=s.offers[index],tool=items[id].type==='tool',bag=tool?s.tools:s.gear;const full=bag.length===(tool?4:5);const price=s.phase==='shop'?items[id].price:0;if((full&&!inList(bag,replace))||s.coins<price||owned(s,id))return false;const wasBond=owned(s,'bond');s.coins-=price;if(full){note(s,items[bag[replace]].name+' 반납');bag[replace]=id;}else bag.push(id);if(s.gear.length===5)earn(s,'merchant');include(s.meta.seen,id);s.offers[index]=null;trigger(s,id,price?'동전 −'+price:'보상 획득');if(s.phase==='reward'){s.pending--;distribute(s);}else s.reroll+=2*(Number(owned(s,'bond'))-Number(wasBond));return true;}function sell(s,bag,i){if(!['gear','tools'].includes(bag)||!inList(s[bag],i))return false;const id=s[bag].splice(i,1)[0];const coins=Math.floor(items[id].price/2);s.coins+=coins;if(id==='bond')s.reroll-=2;trigger(s,id,'판매 · 동전 +'+coins);return true;}function stateHints(s){const hints=[];if(s.shield)hints.push('방어막 '+s.shield);if(s.stamp)hints.push('다음 칸 '+names[s.stamp]);if(s.wedge)hints.push('연쇄 차단');else if(s.fuse)hints.push('연쇄 +2칸');if(s.bonus===2)hints.push('다음 세트 ×2');if(s.stash)hints.push('임시 동전 '+s.stash);if(s.pending)hints.push('보상 '+s.pending);if(bankBonus(s))hints.push('정산 +'+bankBonus(s)+'점');return hints;}function act(s,action,value,replaceIndex){switch(s.phase){case'choose':{if(action!=='start'||!inList(starters,value))return false;const kit=starters[value];s.gear=kit.gear.slice();s.tools=kit.tools.slice();for(const id of s.gear.concat(s.tools))include(s.meta.seen,id);note(s,kit.name+' 선택');s.phase='play';return true;}case'play':if(action==='tap')return tap(s,value);if(action==='use')return use(s,value);if(action==='skip'&&s.tutorial){s.guide=[];s.tutorial=false;return true}if(action==='bank'){settle(s,'manual');return true}break;case'chain':if(action==='step'){flip(s,s.queue.shift(),true);return true}break;case'wild':if(action==='wild'&&regular.includes(value)){note(s,'만능 → '+names[value]);collect(s,value);if(once(s,'copy')){trigger(s,'copy',names[value]+' +1');collect(s,value);}advance(s);return true;}break;case'receipt':if(action==='next'){nextReceipt(s);return true}break;case'reward':if(action==='take')return grant(s,value,replaceIndex);if(action==='pass'){s.pending--;s.coins+=2;note(s,'보상 대신 동전 +2');distribute(s);return true;}break;case'shop':if(action==='buy')return grant(s,value,replaceIndex);if(action==='sell')return sell(s,value,replaceIndex);if(action==='reroll'&&s.coins>=s.reroll){note(s,'새로고침 · 동전 −'+s.reroll);s.coins-=s.reroll++;stock(s);return true;}if(action==='next'){s.stage++;s.ticket=1;s.bank=0;deal(s);return true;}break;case'result':if(action==='retry'&&integer(value,0,0xffffffff)){Object.assign(s,create(value,s.meta,false));return true;}}return false;}function valid(s){const phases=['choose','play','wild','chain','receipt','reward','shop','result'];const id=x=>typeof x==='string'&&Object.hasOwn(items,x);const gear=x=>id(x)&&items[x].type!=='tool';const tool=x=>id(x)&&items[x].type==='tool';const list=(a,max,fn,min=0)=>Array.isArray(a)&&integer(a.length,min,max)&&a.every(fn);const unique=(a,max,fn)=>list(a,max,fn)&&new Set(a).size===a.length;const bool=x=>typeof x==='boolean';if(!s||!phases.includes(s.phase)||!integer(s.seed,0,0xffffffff)||!integer(s.rng,0,0xffffffff))return false;if(!inList(stages,s.stage)||!integer(s.ticket,1,3)||!integer(s.skulls,0,3)||!integer(s.base,0,8)|| !integer(s.mult*2,2,200)||typeof s.mult!=='number'||!integer(s.bonus,1,2)||!['','wild','diamond'].includes(s.stamp))return false;if(!['score','total','bank','coins','firstScore','stash','shield','pending','extra'].every(k=>integer(s[k]))||s.total<s.bank||!integer(s.reroll,1,10000)||!integer(s.latest,-1,24)|| !['win','wedge','fuse','tutorial','lastBasic','linked'].every(k=>bool(s[k])))return false;if(!list(s.board,25,x=>symbols.includes(x),25)||!list(s.open,25,bool,25)||!list(s.shown,25,bool,25)|| !s.counts||!regular.every(k=>integer(s.counts[k],0,2)))return false;const closed=i=>inList(indexes,i)&&!s.open[i];if(!unique(s.queue,4,closed)||!unique(s.guide,3,i=>closed(i)&&s.board[i]==='cherry')|| !unique(s.gear,5,gear)||!list(s.tools,4,tool)||!unique(s.used,20,gear))return false;const meta=s.meta;if(!meta||!integer(meta.best)||!integer(meta.runs)||!integer(meta.wins,0,meta.runs)|| !unique(meta.seen,500,id)||!unique(meta.unlocks,100,gear)|| !unique(meta.achievements,100,x=>typeof x==='string'&&Object.hasOwn(content.achievements,x)))return false;if(!list(s.log,5000,x=>typeof x==='string'&&x.length<=200&&!/[<>]/.test(x)))return false;if(s.phase==='chain'&&!s.queue.length||s.queue.length&&!['chain','wild'].includes(s.phase))return false;if(s.latest!==-1&&!s.open[s.latest]||s.phase==='wild'&&s.board[s.latest]!=='wild')return false;const n=s.phase==='reward'?3:s.phase==='shop'?4:0;if(!list(s.offers,n,x=>id(x)||s.phase==='shop'&&x===null,n))return false;if(['choose','play','wild','chain'].includes(s.phase)){return s.receipt===null&&s.skulls<3&&!s.win&&(s.phase!=='play'||left(s)>0&&s.open.includes(false));}const r=s.receipt;if(!r||!['auto','manual','bust'].includes(r.reason)||!bool(r.pass)||!integer(r.score)||!integer(r.coins)||(r.reason==='bust')!==(s.skulls===3)||r.pass!==(s.bank>=stages[s.stage].target))return false;if(s.phase==='shop')return r.pass&&s.stage<8&&s.pending===0;if(s.phase==='reward')return s.pending>0&&(r.pass?s.stage<8:s.ticket<3);if(s.phase==='result')return s.win===r.pass&&(s.win?s.stage===8:s.ticket===3)&&!s.gear.length&&!s.tools.length&&!s.coins;return true;}return{...content,create,act,valid,left,remaining,rows,preview,usable,synergy,stateHints,bankBonus};})();;'use strict';globalThis.ScratchSave=(()=>{const key='kai.scratch.v1',spare='kai.scratch.recovery',E=globalThis.ScratchEngine;const defaults=()=>({volume:55,vibrate:true,fast:false,reduce:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches||false});function validSettings(p){return p&&Number.isInteger(p.volume)&&p.volume>=0&&p.volume<=100&&['vibrate','fast','reduce'].every(k=>typeof p[k]==='boolean');}function decode(raw){try{const data=JSON.parse(raw);if(data?.v===0&&data.run&&typeof data.settings==='object'){data.settings=Object.assign(defaults(),data.settings);data.v=1;}if(data?.v===1&&validSettings(data.settings)&&E.valid(data.run))return data;}catch{}return null;}function load(store){try{const raw=store.getItem(key),data=decode(raw);if(data)return{data,migrated:JSON.parse(raw).v===0};const backup=decode(store.getItem(spare));if(raw){try{if(JSON.parse(raw)?.v>1)return{blocked:true,reason:'새 버전에서 만든 기록입니다. 새로고침해 버전을 확인하세요.'}}catch{}}if(backup)return{data:backup,recovered:true};return raw?{blocked:true,reason:'저장 기록을 읽을 수 없습니다. 홈페이지에서 백업을 복원할 수 있어요.'}:{};}catch{return{offline:true}
+}}function write(store,run,settings){try{if(!validSettings(settings)||!E.valid(run))return false;const raw=JSON.stringify({v:1,run,settings});store.setItem(key,raw);try{store.setItem(spare,raw)}catch{}return true;}catch{return false}}return{key,spare,defaults,load,write,decode};})();;'use strict';globalThis.ScratchAudio=(()=>{let ctx,master,noise;function unlock(volume){if(!volume&&!ctx)return;try{if(!ctx){const Audio=window.AudioContext||window.webkitAudioContext;if(!Audio)return;ctx=new Audio();master=ctx.createGain();master.connect(ctx.destination);noise=ctx.createBuffer(1,Math.floor(ctx.sampleRate*.52),ctx.sampleRate);const data=noise.getChannelData(0);for(let i=0;i<data.length;i++)data[i]=(Math.random()*2-1)*(.68+.32*Math.sin(i/173));}if(ctx.state==='suspended')ctx.resume().catch(()=>{});master.gain.value=volume/100;}catch{}}function play(kind){if(!master||!master.gain.value||document.hidden)return;function hit(hz,end,duration,volume,offset=0,dust=false){const t=ctx.currentTime+offset,g=ctx.createGain();g.gain.setValueAtTime(.0001,t);g.gain.linearRampToValueAtTime(volume,t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+duration);g.connect(master);const node=dust?ctx.createBufferSource():ctx.createOscillator();let freq=node.frequency;if(dust){const filter=ctx.createBiquadFilter();filter.type='bandpass';filter.Q.value=.85;node.buffer=noise;node.connect(filter);filter.connect(g);freq=filter.frequency;}else{node.type='sine';node.connect(g)}freq.setValueAtTime(hz,t);freq.exponentialRampToValueAtTime(end,t+duration);node.start(t);node.stop(t+duration+.005);}if(kind==='tap'){hit(5300,1050,.17,.43,0,true);hit(1700,4700,.13,.35,.062,true);hit(2830,2780,.12,.065,.095);}else if(kind==='skull'||kind==='bust'){hit(120,31,.64,.54);hit(760,65,.31,.34,0,true);if(kind==='bust')hit(160,45,.85,.35,.195);}else if(kind==='cash'){for(let j=0;j<7;j++)hit(2000,670,.085,.25,j*.046,true);hit(1650,1650,.55,.11,.32);hit(3650,3650,.29,.06,.32);}else if(kind==='set'||kind==='tool'){const f=kind==='set'?1220:810;hit(f,f,.47,.13);hit(f*2.71,f*2.705,.21,.062,.006);hit(f*.49,f*.49,.62,.14,.014);}else{hit(530,245,.06,.13);hit(3000,880,.047,.17,0,true)}}return{unlock,play};})();;'use strict';globalThis.ScratchArt=(()=>{const cuts={cherry:'<path d="M19 43Q24 29 44 10Q43 27 45 42" fill="none" stroke-width="6"/><path d="M19 43Q24 29 44 10Q43 27 45 42" fill="none" stroke="#e8bb61" stroke-width="2"/><path d="M42 11Q18 1 8 19Q27 25 42 11" fill="#84b75f"/><circle cx="18" cy="43" r="14" fill="url(#berry)"/><circle cx="45" cy="45" r="14" fill="url(#berry)"/><path d="M9 42q1-5 6-6m21 8q1-5 6-6" stroke="#ffeec2" stroke-width="4" fill="none"/>',bell:'<circle cx="32" cy="52" r="7" fill="#f29123"/><circle cx="32" cy="10" r="6" fill="#ffd56b"/><path fill="url(#amber)" d="M6 51C6 40 14 42 14 31C14 3 50 3 50 31C50 42 58 40 58 51Z"/><path d="M11 43h42M21 31q0-10 8-12" fill="none"/><path d="M22 30q0-8 6-10" stroke="#fff7ba" stroke-width="4"/>',diamond:'<path d="M4 23 16 8H48L60 23 32 57Z" fill="#44b9d3"/><path d="M4 23H60L48 8H16Z" fill="#c5f8fa"/><path d="M18 23 32 57 46 23 32 8Z" fill="#80edfb"/><path d="M4 23H60M16 8 18 23M48 8 46 23" fill="none"/><path d="M32 11 22 21H29Z" fill="#fff" stroke="none"/>',star:'<path d="M32 4 41 22 61 24 47 38 50 58 32 48 14 58 17 38 3 24 23 22Z" fill="url(#amber)"/><path d="M32 14V38L19 50 23 35 14 28 27 27Z" fill="#fff4af" stroke="none"/>',crown:'<path d="M10 53 4 18 21 31 32 10 43 31 60 18 54 53Z" fill="url(#amber)"/><path d="M10 45H54M32 29l-5 7 5 6 5-6Z" fill="#ef3339"/><g fill="#fff29e"><circle cx="32" cy="10" r="5"/><circle cx="6" cy="18" r="4"/><circle cx="58" cy="18" r="4"/></g>',wild:'<path d="M32 3C36 23 42 27 61 32Q38 36 32 61Q28 38 3 32Q27 27 32 3Z" fill="#d193ff"/><path d="M32 22 39 32 32 42 25 32Z" fill="#fff"/><path d="M10 14h10m-5-5v10m29 31h10m-5-5v10" stroke="#fff6af"/>',skull:'<path fill="#ffe1ac" d="M19 56V46Q7 43 7 28C7 -2 57 -2 57 28Q57 43 45 46V56Z"/><g fill="#311318"><path d="M15 25 27 30C26 43 9 39 15 25ZM49 25 37 30C38 43 55 39 49 25ZM30 43 32 39 34 43ZM27 51v6m10-6v6"/></g>',coin:'<circle cx="32" cy="32" r="28" fill="url(#amber)"/><circle cx="32" cy="32" r="21" fill="#e29b3c" stroke="#70401b"/><path d="M32 14 43 32 32 50 21 32Z" fill="#ffdf86" stroke="#945218"/>',foil:'<g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M32 3 61 32 32 61 3 32Z"/><path d="M32 9 55 32 32 55 9 32Z"/><path d="M9 9 14 14M50 50 55 55M9 55 14 50M50 14 55 9"/></g><path d="M17 20Q14 28 23 34C16 46 31 50 32 50Q47 43 41 34Q50 27 47 20Q42 30 32 26Q21 30 17 20ZM23 33 30 36Q25 39 23 33ZM41 33 34 36Q39 39 41 33ZM25 40Q32 43 39 40Q31 51 25 40Z" fill="currentColor" stroke="none" fill-rule="evenodd"/>',flame:'<path d="M17 55C-2 37 27 29 24 4Q42 16 40 30L49 20Q69 57 32 60Z" fill="url(#berry)"/><path d="M32 32Q12 58 32 58Q47 57 32 32Z" fill="#ffcc53" stroke="none"/>'};const plain={help:'M9 9a3.2 3.2 0 1 1 5 2.7Q12 13 12 14.5M12 18v.1M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0',book:'M12 6Q7 2 2 4V19Q7 17 12 21Q17 17 22 19V4Q17 2 12 6V21',opts:'M4 6h10m4 0h2M4 12h2m4 0h10M4 18h9m4 0h3M18 6a2 2 0 1 1-4 0 2 2 0 1 1 4 0M10 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0M17 18a2 2 0 1 1-4 0 2 2 0 1 1 4 0',x:'M5 5 19 19M5 19 19 5',arrow:'M3 12h18M14 5l7 7-7 7',back:'M21 12H3M10 5l-7 7 7 7',log:'M5 2h14v20l-4-2-3 2-3-2-4 2ZM9 7h6M9 11h6M9 15h4',eye:'M1 12Q12-3 23 12Q12 27 1 12ZM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0',shield:'M12 2Q18 6 21 5Q21 18 12 22Q3 18 3 5Q6 6 12 2ZM8 12l3 3 5-6',ticket:'M2 5h20v4a3 3 0 0 0 0 6v4H2v-4a3 3 0 0 0 0-6ZM15 6v2m0 3v2m0 3v2',eraser:'M3 13 14 2 22 10 11 21H9L3 15ZM8 8l8 8M11 21h10',stamp:'M5 16h14l2 5H3ZM9 16V12C9 8 3 2 12 2S15 8 15 12V16',lens:'M15 15l7 7M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M6 10l4-4',fuse:'M16 10Q15 1 6 6Q2 7 6 10T8 16M12 17a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 10h8M16 6v8M13 7l6 6m0-6-6 6',red:'M12 2Q5 11 5 15a7 7 0 1 0 14 0Q19 11 12 2ZM9 15q0 3 3 3',torch:'M7 21h10M5 6h14M9 6Q9-1 15 6M7 17h10l2-8H5ZM12 12v2',wrench:'M13 7a6 6 0 0 0-7-5l4 5-3 3-5-4a6 6 0 0 0 7 7l9 9 4-4-9-9Z',hourglass:'M5 3h14M5 21h14M7 3V8L17 16V21M17 3V8L7 16V21',tuning:'M7 2v8Q12 16 17 10V2M12 13v9',bag:'M8 3h8l-2 5Q25 20 15 21H9Q-1 20 10 8ZM8 8h8',charm:'M12 2 20 8 17 22 4 19 7 5ZM11 7h2m-4 5 5 1m-2-2-1 5',drill:'M5 3h14v5H5ZM7 8l5 14 5-14M8 14l8-4m-6 8 5-3',cliff:'M2 5h14l-3 5-5 2v9M17 15l2 5 3-5M19 9v10',spark:'M15 2 4 14h7l-2 8 11-12h-7Z',resonance:'M3 9v6M7 6v12M12 2v20M17 6v12M21 9v6',map:'M2 6l6-3 8 3 6-3v15l-6 3-8-3-6 3ZM8 3v15M16 6v15',poison:'M4 3h16q-1 12-8 12T4 3M12 15v6m-5 0h10M6 8h12',shovel:'M4 5l4-3 2 3-3 3ZM8 7l7 7m-4 3 6-6 4 4v6h-6Z',plus:'M5 12h14M12 5v14'};const defs='<svg width="0" height="0" aria-hidden="true"><defs><linearGradient id="amber" x2=".4" y2="1"><stop stop-color="#fff7ba"/><stop offset=".45" stop-color="#ffd359"/><stop offset="1" stop-color="#ed7725"/></linearGradient><linearGradient id="berry" x2=".25" y2="1"><stop stop-color="#ff9571"/><stop offset=".48" stop-color="#f32834"/><stop offset="1" stop-color="#a9092b"/></linearGradient></defs></svg>';const alias={orchard:'cherry',tower:'bell',twins:'diamond',wreath:'skull',loupe:'lens',copy:'ticket',pairs:'ticket',chime:'bell',pawn:'coin',medal:'crown',refund:'coin',column:'map',report:'log',corner:'coin',compass:'star',sleeve:'cherry',buckler:'shield',flare:'spark',joker:'wild',jam:'cherry',spare:'coin',polish:'diamond',pouch:'bag',phoenix:'flame',royal:'crown',oracle:'eye',comet:'star',echo:'resonance',blood:'red',greed:'diamond',ash:'flame',bond:'ticket',toll:'coin'};function icon(id,cls=''){const k=alias[id]||id,large=!!cuts[k];return'<svg aria-hidden="true" class="ico '+cls+'" viewBox="0 0 '+(large?'64 64':'24 24')+'" stroke="'+(large?'#351920':'currentColor')+'" stroke-width="'+(large?'3.4':'1.8')+'" stroke-linejoin="round" stroke-linecap="round" fill="none">'+(large?cuts[k]:'<path d="'+(plain[k]||plain.ticket)+'"/>')+'</svg>';}return{defs,icon};})();;'use strict';(()=>{const E=ScratchEngine,S=ScratchSave,A=ScratchAudio,I=ScratchArt.icon;const $=q=>document.querySelector(q),root=$('#screen'),pop=$('#popup');const real=E.symbols.slice(0,5);const types={gear:'일반 장비',tool:'일회용 도구',legend:'전설 장비',curse:'저주 장비'};const seed=()=>crypto.getRandomValues(new Uint32Array(1))[0]||7;const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');const fmt=n=>n.toLocaleString('ko-KR');const serial=n=>String(n).padStart(2,'0');const row=i=>Math.floor(i/5),cell=i=>(row(i)+1)+'행 '+(i%5+1)+'열';const coord=i=>'ABCDE'[i%5]+(row(i)+1);const button=(cmd,html,cls='',label='',disabled=false)=>`<button type="button" class="${cls}" data-act="${cmd}" ${label?'aria-label="'+esc(label)+'" title="'+esc(label)+'"':''} ${disabled?'disabled':''}>${html}</button>`;const gold=(cmd,text,off=false)=>button(cmd,text,'gold','',off);const ghost=(cmd,text,off=false)=>button(cmd,text,'ghost','',off);const badge=n=>`<span class="money">${I('coin')} ${n}</span>`;const name=id=>E.items[id].name;let store;try{store=localStorage}catch{}const loaded=S.load(store);let s=loaded.data?.run||E.create(seed()),prefs=loaded.data?.settings||S.defaults();let blocked=loaded.blocked,unsaved=loaded.offline,idleTimer,nextTimer,turnTimer,plan=[],currentPage='',last='',glow=[],marked=-1,lock=false;$('#etching').innerHTML=ScratchArt.defs;function tip(t,ms=1850){clearTimeout(idleTimer);const n=$('#notice');n.textContent=t;n.classList.add('on');idleTimer=setTimeout(()=>n.classList.remove('on'),ms);}function save(){if(blocked)return;const ok=S.write(store,s,prefs);if(!ok&&!unsaved)tip('자동 저장 실패 · 브라우저 저장 공간을 확인하세요.',4500);unsaved=!ok;}function area(n=s.stage){const g=E.stages[n];return`${g.boss?'보스':'관문'} ${serial(n+1)} · ${g.name}`;}function rule(n=s.stage){const g=E.stages[n];return g.rule.replace('해골 '+g.skulls+'칸','해골 '+(g.skulls+Number(s.gear.includes('greed')))+'칸');}function top(play=false){const home=`<a class="branding" href="../../" aria-label="KAI Studio 홈페이지"><svg viewBox="0 0 42 36" fill="currentColor"><path d="M0 1h9v34H0zm12 0h7v11L30 1h12L25 18l16 17H28L12 18z"/></svg>KAI STUDIO</a>`;const link=(cmd,ico,label)=>button(cmd,I(ico)+'<span>'+label+'</span>','navbtn',label);return`<header>${play?button('gate',I('ticket')+area(),'gatebtn'):window.top===window?home:'<span class="branding">KAI STUDIO</span>'}
+   <nav>${unsaved?'<em>저장 꺼짐</em>':''}${play?badge(s.coins)+link('log','log','기록'):''}${link('book','book','도감')}${link('help','help','게임 방법')}${link('opts','opts','설정')}</nav></header>`;}function choose(){return`${top()}<main class="entry">
+     <div class="lead"><div class="kicker">✦　S C R A T C H　✦</div>
+     <h1>악마의 <b>복권</b></h1>
+     <p>같은 그림 셋이면 당첨.<br>세 번째 해골이 뜨면 이번 장은 잿더미다.</p></div>
+     <section class="rack"><div class="rackhead"><h2>시작 복권 선택</h2>${button('gate','첫 관문 · '+E.stages[0].target+'점 · 해골 4칸 '+I('help'),'bare')}</div>
+     <div class="starts">${E.starters.map((v,i)=>button('start:'+i,`<span class="seal">${I(['cherry','diamond','flame'][i])}</span>
+     <span class="blurb"><small>NO. 0${i+1}　/　${['방어','고득점','연쇄'][i]}</small><strong>${v.name}</strong><span>${v.desc}</span></span>
+     <span class="stub">${I('arrow')}</span>`,'start c'+i,v.name+' 복권으로 시작')).join('')}</div>
+     <div class="fine"><span>9개 관문　·　관문당 3장　·　한 장에 8회</span><span>${s.meta.best?'최고 '+fmt(s.meta.best)+'점　·　':''}v1.0.0</span></div></section></main>`;}function inventory(key){const tools=key==='tools',max=tools?4:5;return`<div class="slots ${key}"><span>${tools?'도구':'장비'}</span>${Array.from({length:max},(_,i)=>{const id=s[key][i];if(!id)return'<i class="blank" aria-hidden="true">✦</i>';return button('slot:'+key+':'+i,I(id)+'<span>'+name(id)+'</span>','slot '+E.items[id].type+(glow.includes(id)?' glow':''),name(id));}).join('')}</div>`;}function board(){const rows=E.rows(s),show=plan.length?plan:s.queue;const guide=s.tutorial?s.guide.filter(i=>!s.open[i]):[];let html='';for(let r=0;r<5;r++){for(let j=0;j<5;j++){const i=5*r+j,face=s.board[i],open=s.open[i],seen=s.shown[i],mark=show.indexOf(i),teach=guide.includes(i);const cls=open?'open '+face+(i===marked?' fresh':''):seen?'peek':teach?'guided':'';let glyph=I(open||seen?face:teach?'cherry':'foil');if(!open&&seen)glyph+=I('eye','tiny');if(mark!==-1)glyph+='<b class="order">'+(mark+1)+'</b>';html+=button('cell:'+i,glyph,'tile '+cls+(mark!==-1?' marked':''),cell(i)+(open?' 공개 ':seen?' 단서 ':teach?' 연습 체리':' 은박')+((open||seen)?E.names[face]:''),open||s.phase!=='play');}html+=button('info',I('skull')+'<b>'+(rows[r]??'?')+'</b>','rownum '+(rows[r]===0?'safe':''),(r+1)+'행 남은 해골 '+(rows[r]??'미확인'));}return html;}function guidance(){if(plan.length)return'공개 순서　'+plan.map(coord).join(' → ');if(s.phase==='chain')return'연쇄 공개　'+s.queue.map(coord).join(' → ');if(s.phase==='wild')return'만능 문양을 배정하세요.';if(s.skulls>=2&&!s.shield)return'해골 하나 더 나오면 이번 장을 잃습니다.';if(s.stamp||s.fuse||s.wedge)return E.stateHints(s).join(' · ');if(s.tutorial){const left=s.guide.filter(i=>!s.open[i]).length;if(left)return'빛나는 체리를 눌러 세 개 모으세요.　'+(s.counts.cherry)+'/3';return'정산하면 점수를 지킵니다. 더 긁어도 좋아요.';}return E.stateHints(s).join(' · ')||last||'오른쪽 숫자는 줄마다 남은 해골 수입니다.';}function group(){const g=E.stages[s.stage],total=s.bank+s.score+E.bankBonus(s);const left=E.left(s),active=s.phase==='play';const skulls=[0,1,2].map(n=>I('skull',n<s.skulls?'lit':'unlit')).join('');const risk=E.remaining(s).skull,hidden=s.open.filter(x=>!x).length;const meter=n=>Math.min(100,n/g.target*100);return`<div class="console ${s.skulls===2?'warn':''}">${top(true)}
+    <main class="table">
+    <div class="mobileRule"><span>${g.dark?'정전 · 줄을 열어 단서 확인':'줄 오른쪽 숫자 = 남은 해골'}</span><b>${g.mirror?'거울 · 좌우 대칭 공개':'목표까지 '+Math.max(0,g.target-total)+'점'}</b></div>
+    <section class="scoreblock">
+    <div class="location"><small>${g.zone}　/　${serial(s.stage+1)} · 09</small><h2>${g.name}</h2><p>${rule()}</p></div>
+    <div class="account"><div class="banked"><small>정산 / 목표</small><strong>${fmt(s.bank)} <i>/ ${g.target}</i></strong></div>
+    <div class="unpaid"><small>이번 장 <i>×${s.mult}</i></small><strong>+${fmt(s.score)}</strong></div>
+    <div class="meter"><i style="width:${meter(total)}%"></i><b style="width:${meter(s.bank)}%"></b></div>
+    <span class="target">${total>=g.target?'지금 정산하면 통과':'목표까지 '+(g.target-total)+'점'}</span></div>
+    <div class="safety"><small>해골 ${s.skulls}/3</small><div class="danger">${skulls}</div><span>${I('shield')} ${s.shield}</span></div>
+    </section>
+    <section class="paper">
+     <div class="serial"><span>${I('ticket')} 복권 <b>${s.ticket}/3</b></span><span class="stamp">SCRATCH</span><span>긁기 <b>${left}회</b>${s.extra?' <i>(+'+s.extra+' 포함)</i>':''}</span></div>
+     <div class="grid">${board()}</div>
+     <div class="collections">${real.map(id=>button('info',I(id)+'<b>'+s.counts[id]+'<i>/3</i></b>',s.counts[id]===2?'near':'',E.names[id]+' '+s.counts[id]+'개 · '+E.effects[id])).join('')}</div>
+    </section>
+    <section class="kit">
+     ${button('info',I('eye')+' 남은 문양 <span>해골 '+risk+' / '+hidden+'</span>','odds','남은 문양과 줄별 위험 보기')}
+     ${inventory('gear')}${inventory('tools')}
+     <div class="events"><small>발동 기록</small>${s.log.slice(-3).reverse().map(l=>'<div>'+esc(l)+'</div>').join('')}</div>
+    </section>
+    <section class="actions">
+      <div class="hint">${button('info',esc(guidance()),'hintText')}${s.tutorial&&!plan.length?button('skip',I('x'),'skip','연습 안내 닫기'):''}</div>
+      <div class="controls">${button('info',I('eye')+' '+risk+'/'+hidden,'miniOdds','남은 문양과 해골 보기')}
+      ${plan.length?ghost('cancel','취소')+gold('confirm','순서대로 긁기'):gold('bank',(total>=g.target?'정산하고 통과':'정산하기')+'　+'+fmt(s.score+E.bankBonus(s)),!active)}</div>
+    </section></main></div>`;}function menu(title,body,{close=true,wide=false,extra=''}={}){pop.className=(wide?'wide ':'')+extra;pop.innerHTML=`<div class="dhead"><h2 id="heading">${title}</h2>${close?button('close',I('x'),'close','닫기'):''}</div><div class="inner">${body}</div>`;if(!pop.open)pop.showModal();pop.querySelector('.inner').scrollTop=0;}function gate(){menu(area(),`<p class="sub">${E.stages[s.stage].zone}　·　목표 ${E.stages[s.stage].target}점</p>
+    <p>${rule()}</p><div class="path">${E.stages.map((g,i)=>`<div class="${i===s.stage?'here':''}"><span>${serial(i+1)}　${g.boss?'♛ ':''}${g.name}</span><b>${g.target}점</b></div>`).join('')}</div><p>보스 ♛ 관문을 통과해 마지막 인쇄소에서 탈출하세요.</p>`);}function help(){menu('게임 방법',`<p>열린 칸에서 같은 그림을 세 개 모으면 위치와 상관없이 세트가 발동해요. 사용한 그림은 사라지고, 해골이 아닌 칸은 각각 5점입니다.</p>
+   ${legend()}<p><b>목표를 채웠다면 정산하세요.</b> 장당 기본 8회, 관문당 최대 세 장입니다. 정산하면 이 장의 점수를 누적하고 빈칸을 포기합니다. 남은 긁기와 연쇄가 소진되면 자동 정산합니다.</p>
+   <p>세 번째 해골이 나오면 지금까지 정산한 점수만 남아요. 줄 오른쪽 숫자를 보고, 방어막과 도구를 활용하세요. 장비는 자동으로 발동하고 도구는 한 번만 사용할 수 있어요.</p>
+   <p>여러 칸이 열릴 땐 숫자 순서를 보고 확인하세요. 위험한 칸에서 실패하면 남은 연쇄는 취소됩니다. 거울은 대칭 칸도 열리고, 정전 구역은 각 줄을 한 칸 열어야 단서를 봅니다.</p>
+   <small>싱글플레이 · 게임 속 동전과 점수만 사용합니다.</small>`);}function legend(rem){return`<section class="legend">${E.symbols.map(id=>`<div>${I(id)}<b>${E.names[id]}</b><span>${E.effects[id]}</span>${rem?'<strong>'+rem[id]+'</strong>':''}</div>`).join('')}</section>`;}function info(){const rem=E.remaining(s),n=s.open.filter(x=>!x).length;menu('남은 문양과 단서',`<p>전체 미공개 ${n}칸 중 해골 <b>${rem.skull}칸 (${n?Math.round(100*rem.skull/n):0}%)</b>. 각 칸의 위험은 줄과 이미 보이는 단서에 따라 달라집니다.</p>
+   <div class="rows">${E.rows(s).map((v,r)=>{const cells=s.open.map((o,i)=>i).filter(i=>row(i)===r&&!s.open[i]);const known=cells.filter(i=>s.shown[i]||s.guide.includes(i));const unknown=cells.length-known.length;const risk=v-known.filter(i=>s.board[i]==='skull').length;return`<div>${r+1}행<b>${v==null?'암전':unknown?risk+'/'+unknown:'확인'}</b></div>`;}).join('')}</div><small>행별 해골 / 단서 없는 칸 · 눈으로 확인한 칸은 제외</small>
+   ${legend(rem)}<p>기본 긁기 ${s.base}회 · 추가 ${s.extra}회 · 배율 ×${s.mult} · 방어막 ${s.shield}</p>
+   <p>${esc(E.stateHints(s).join(' · '))}</p>${s.tutorial?ghost('skip','연습 안내 닫기'):''}`);}function log(){menu('발동 기록',`<p>누적 정산 ${fmt(s.total)}점　·　최근 순</p>${logLines()}`);}function logLines(){return'<ol class="history">'+s.log.slice().reverse().map(l=>'<li>'+esc(l)+'</li>').join('')+'</ol>';}function book(tab='gear'){currentPage=tab;const m=s.meta,entries=Object.values(E.items).filter(v=>v.type===tab);menu('복권 도감',`<p>발견 ${m.seen.length} / ${Object.keys(E.items).length}종　·　최고 ${fmt(m.best)}점　·　완주 ${m.wins}회</p>
+   <div class="filters">${Object.entries({...types,ach:'업적'}).map(([id,title])=>button('book:'+id,title.replace('일회용 ','').replace(' 장비',''),id===tab?'on':'')).join('')}</div>
+   ${tab==='ach'?`<div class="path">${Object.entries(E.achievements).map(([k,v])=>'<div class="'+(m.achievements.includes(k)?'here':'')+'">'+v+'<span>'+(m.achievements.includes(k)?'획득':'미획득')+'</span></div>').join('')}</div><p>장비 해금　${m.unlocks.map(k=>esc(E.items[k]?.name||k)).join(' · ')||'보스 관문에 도전하세요.'}</p>`:'<div class="items">'+entries.map(v=>button('detail:'+v.id,I(v.id)+'<span>'+v.name+'<small>'+v.tag+' · '+(m.seen.includes(v.id)?'발견':'미발견')+'</small></span>','item '+v.type)).join('')+'</div>'}`,{wide:true});}function settings(){menu('설정',`<label>효과음 <output>${prefs.volume}%</output><input id="volume" type="range" min="0" max="100" value="${prefs.volume}"></label>
+    ${[['vibrate','진동'],['fast','연출 단축'],['reduce','모션 감소']].map(([id,t])=>`<label>${t}<input type="checkbox" id="${id}" ${prefs[id]?'checked':''}></label>`).join('')}
+    <p>${unsaved?'저장 공간에 접근할 수 없어요. 이 화면을 닫으면 진행 상황을 잃을 수 있습니다.':'자동 저장 중 · 홈페이지의 저장 기록 관리에서 백업할 수 있어요.'}</p>
+    <p>진동은 지원 기기에서만 작동합니다.</p>
+    ${s.phase!=='choose'&&s.phase!=='result'?ghost('end','이번 도전 포기'):''}
+    <div class="fine">KAI STUDIO　·　SCRATCH　v1.0.0</div>`);}function detail(id,mode='',i=-1){const it=E.items[id],tool=it.type==='tool',bag=tool?'tools':'gear',full=s[bag].length===(tool?4:5);let controls='';if(mode==='book')controls=ghost('book:'+currentPage,'도감으로');else if(mode==='slot'){if(s.phase==='shop')controls=gold('sell:'+bag+':'+i,'판매　'+badge(Math.floor(it.price/2)));else if(tool&&s.phase==='play'){const why=E.usable(s,i);controls=gold('use:'+i,why||'도구 사용',!!why);}}else if(mode==='offer'){const paid=s.phase==='shop',ok=!paid||s.coins>=it.price;const cmd=(paid?'buy:':'take:')+i;if(!ok)controls=gold(cmd,'동전이 부족합니다',true);else if(!full)controls=gold(cmd,paid?'구매　'+badge(it.price):'보상 받기');else controls=`<p>교체할 ${tool?'도구':'장비'}를 고르세요. 고른 물건은 ${paid?'구매':'획득'}과 동시에 사라집니다. ${paid?badge(it.price):''}</p>
+       <section class="swaps">${s[bag].map((old,j)=>button('swap:'+i+':'+j,I(old)+' '+name(old)+' 교체','ghost')).join('')}</section>`;}menu(I(id)+' '+it.name,`<p class="sub">${types[it.type]} · ${it.tag}</p>
+     <p>${it.desc}</p><p class="ex">${it.example}</p><p>${esc(E.synergy(s,id))}</p>${controls}`);}function market(){const paid=s.phase==='shop';const upcoming=s.stage+1;return`${top(true)}<main class="shop"><div class="rackhead"><h2>${paid?'심야 상점':'보상 선택'}</h2>
+    ${paid?ghost('reroll','새로고침 '+badge(s.reroll),s.coins<s.reroll):ghost('pass','대신 받기 '+badge(2))}</div>
+    <p>${paid?'진열품을 눌러 구매하고, 보유품을 눌러 팔 수 있습니다.':'세 가지 중 하나를 고르세요. 남은 선택 '+s.pending+'회'}</p>
+    <div class="offers">${s.offers.map((id,i)=>{if(!id)return'<div class="sold">판매 완료</div>';const it=E.items[id];return button('offer:'+i,`${I(id)}<span class="itemInfo"><small>${types[it.type]} · ${it.tag}</small><strong>${it.name}</strong><span>${it.desc}</span></span>${paid?badge(it.price):I('arrow')}`,'offer '+it.type);}).join('')}</div>
+    <div class="stock">${inventory('gear')}${inventory('tools')}</div>
+    ${paid?`<div class="nextgate"><div><b>${area(upcoming)}　·　${E.stages[upcoming].target}점</b><p>${rule(upcoming)}</p></div>${gold('next','다음 관문 '+I('arrow'))}</div>`:''}
+    </main>`;}function receipt(){const r=s.receipt,bust=r.reason==='bust',final=r.pass?s.stage===8:s.ticket===3;const title=bust?'해골 셋':r.pass?'관문 통과':r.reason==='auto'?'자동 정산':'정산 완료';const finale=s.latest>=0&&r.reason!=='manual'?I(s.board[s.latest])+' '+coord(s.latest)+' · '+E.names[s.board[s.latest]]:'';const what=final?'결과 보기':s.pending?'보상 선택':r.pass?'상점으로':'다음 복권';return`${top(true)}<main class="stubwrap"><section class="receipt">
+   <small>Nº ${serial(s.stage+1)} — 0${s.ticket}　/　${E.stages[s.stage].name}</small>
+   <h2>${title}</h2>
+   ${finale?'<div class="finale">'+finale+'</div>':''}
+   <div class="subtotal ${bust?'lost':''}">${bust?'−':'+'}${fmt(r.score)}점</div>
+   <p>${bust?'이번 장의 점수와 보상이 사라졌습니다.':(r.pass?'목표 달성 · ':'')+'동전 +'+r.coins+'개'}</p>
+   <div class="line"><span>관문 정산 / 목표</span><b>${fmt(s.bank)} / ${E.stages[s.stage].target}</b></div>
+   <div class="line"><span>${r.pass?'누적 정산':'남은 복권'}</span><b>${r.pass?fmt(s.total)+'점':(3-s.ticket)+'장'}</b></div>
+   <p>${final?(r.pass?'인쇄기가 멈추고 문이 열립니다.':'세 장을 모두 사용했습니다.'):r.pass?'다음 관문 전에 장비를 정비하세요.':'목표까지 '+(E.stages[s.stage].target-s.bank)+'점이 더 필요합니다.'}</p>
+   <div class="barcode"></div><small>SCRATCH　·　KAI STUDIO</small>
+   </section><div class="slip-actions">${ghost('log','기록')+gold('next',what+I('arrow'))}</div></main>`;}function result(){return`${top()}<main class="ending">
+    <small>${s.win?'ENDING　/　09':'GAME OVER　/　'+serial(s.stage+1)}</small>
+    <h2>${s.win?'가게에 아침이 왔다':'한 장이 모자랐다'}</h2>
+    <p>${s.win?'마지막 영수증 뒷면에 작은 글씨가 보인다. “이 가게의 다음 주인은 당신입니다.”':'악마가 빈 복권을 내민다. “이번엔 어느 칸부터 긁겠나?”'}</p>
+    <strong>${fmt(s.total)}점</strong><p>최고 ${fmt(s.meta.best)}점　·　완주 ${s.meta.wins} / 도전 ${s.meta.runs}</p>
+    ${gold('retry','다시 도전 '+I('arrow'))}
+    <h3>장비 발동과 점수 변화</h3>${logLines()}</main>`;}function wild(){menu(I('wild')+' 만능 문양',`<p>한 가지로 바꿀 수 있습니다. 세 개가 되면 지금 바로 발동합니다.</p>
+   <div class="wildlist">${real.map(id=>button('wild:'+id,`${I(id)}<b>${E.names[id]}</b><span>${E.effects[id]}</span><strong>${s.counts[id]} / 3</strong>`,s.counts[id]===2?'near':'')).join('')}</div>`,{close:false});}function render(){clearTimeout(nextTimer);document.body.dataset.scene=s.phase;document.body.classList.toggle('calm',prefs.reduce);document.body.classList.toggle('fast',prefs.fast);const fn=({choose,receipt,shop:market,reward:market,result})[s.phase]||group;root.innerHTML=fn();if(s.phase==='chain')nextTimer=setTimeout(()=>act('step'),prefs.fast?105:595);if(s.phase==='wild')wild();}function sprinkle(i,delta,red){const el=$('[data-act="cell:'+i+'"]');if(!el||prefs.reduce||prefs.fast)return;const box=el.getBoundingClientRect(),x=box.left+box.width/2,y=box.top+box.height/2;for(let n=0;n<14;n++){const a=document.createElement('i');a.style.left=x+'px';a.style.top=y+'px';$('#spark').append(a);const arc=Math.random()*Math.PI*2,d=25+Math.random()*46;const p=Math.sin(arc)*d,q=Math.cos(arc)*d;const fx=a.animate([{transform:'translate(0,0)'},{transform:`translate(${p}px,${q}px) rotate(155deg)`,opacity:1},{transform:`translate(${p*1.25}px,${q+32}px) rotate(295deg)`,opacity:0}],{duration:360+Math.random()*290});fx.onfinish=()=>a.remove();}if(red||delta>0){const a=document.createElement('b');a.style.left=x+'px';a.style.top=y+'px';a.textContent=red?'해골':'+'+delta;$('#spark').append(a);setTimeout(()=>a.remove(),620);}}function act(cmd,v,j){const before=s.score,old=s.skulls,logStart=s.log.length,phase=s.phase;if(blocked||!E.act(s,cmd,v,j))return;if(pop.open)pop.close();plan=[];last='';glow=[];marked=-1;save();const events=s.log.slice(logStart),red=s.skulls>old,delta=(s.phase==='receipt'?s.receipt.score:s.score)-before;const opened=cmd==='tap'||cmd==='step',combo=events.some(e=>e.includes('세트'));if(opened)marked=s.latest;if(cmd!=='retry'&&cmd!=='next'){glow=s.gear.filter(k=>events.some(l=>l.includes(name(k)+' · ')));last=events.at(-1)?.split('장 · ').slice(1).join('')||'';}render();if(opened)sprinkle(s.latest,delta,red);if(s.phase==='receipt')A.play(s.receipt.reason==='bust'?'bust':'cash');else if(red)A.play('skull');else if(s.skulls<2||combo)A.play(combo?'set':opened?'tap':cmd==='use'?'tool':'press');if(prefs.vibrate&&(red||combo))try{navigator.vibrate?.(red?[40,45,40]:22)}catch{}if(s.phase==='play'&&(combo||glow.length||cmd==='use'||red)){tip((red?'해골 '+s.skulls+'/3　':'')+(glow.map(name).join(' · ')||last)+(delta>5&&glow.length?'　+'+delta+'점':''),1450);}if(phase!==s.phase&&s.phase!=='chain'){window.scrollTo(0,0);if(phase!=='chain'&&s.phase!=='play'&&s.phase!=='wild'){lock=true;clearTimeout(turnTimer);turnTimer=setTimeout(()=>lock=false,prefs.fast?60:210);}}}function click(raw){const[cmd,param,z]=raw.split(':'),i=Number(param),j=Number(z);if(cmd==='reload'){location.reload();return}if(blocked)return;if(cmd==='close'){pop.close();return}if(cmd==='opts'){settings();return}if(cmd==='gate'){gate();return}if(cmd==='help'){help();return}if(cmd==='book'){book(param);return}if(cmd==='log'){log();return}if(cmd==='info'){info();return}if(cmd==='slot'){detail(s[param][j],'slot',j);return}if(cmd==='detail'){detail(param,'book');return}if(cmd==='offer'){detail(s.offers[i],'offer',i);return}if(cmd==='swap'){const id=s.offers[i],old=s[E.items[id].type==='tool'?'tools':'gear'][j];menu('교체 확인',`<p>${name(old)} → ${name(id)}</p><p>${E.items[old].desc}</p>${gold((s.phase==='shop'?'buy':'take')+':'+i+':'+j,'교체 확정')}`);return;}if(cmd==='end'){menu('도전을 포기할까요?',`<p>현재 점수와 소지품이 사라집니다. 도감과 최고 기록은 남습니다.</p>${gold('quit','포기하고 처음으로')}`);return}if(cmd==='quit'){pop.close();s=E.create(seed(),s.meta,false);plan=[];last='';marked=-1;glow=[];save();render();return;}if(cmd==='cell'){if(s.phase!=='play'||s.open[i])return;const steps=E.preview(s,i);if(steps.length>1){plan=steps;marked=-1;glow=[];render();return}act('tap',i);return;}if(cmd==='cancel'){plan=[];render();return}if(cmd==='confirm'){act('tap',plan[0]);return}if(cmd==='bank'&&s.score===0&&!E.bankBonus(s)){menu('빈 복권을 정산할까요?',`<p>0점으로 이 장을 끝냅니다. 정산 후 남은 긁기는 사라져요.</p>${gold('zero','0점 정산')}`);return;}if(cmd==='retry')act(cmd,seed());else if(cmd==='zero')act('bank');else if(['wild','sell'].includes(cmd))act(cmd,param,j);else act(cmd,param===undefined?undefined:i,z===undefined?undefined:j);}document.addEventListener('click',e=>{const b=e.target.closest('button[data-act]');if(!b||b.disabled||lock||s.phase==='chain'&&!blocked)return;A.unlock(prefs.volume);click(b.dataset.act);});pop.addEventListener('cancel',e=>{if(blocked||s.phase==='wild')e.preventDefault()});pop.addEventListener('input',e=>{const id=e.target.id;if(id==='volume'){prefs.volume=Number(e.target.value);pop.querySelector('output').textContent=prefs.volume+'%';A.unlock(prefs.volume);}else if(['vibrate','fast','reduce'].includes(id)){prefs[id]=e.target.checked;document.body.classList.toggle('calm',prefs.reduce);document.body.classList.toggle('fast',prefs.fast);}save();});pop.addEventListener('change',()=>A.play('press'));window.addEventListener('storage',e=>{if(e.key!==S.key&&e.key!==null)return;clearTimeout(nextTimer);blocked=true;menu('다른 창에서 기록이 바뀌었습니다.',gold('reload','최신 기록 열기'),{close:false});});if(blocked){menu('저장 기록 보호',`<p>${esc(loaded.reason)}</p><a class="ghost" href="../../">홈페이지로 돌아가기</a>${gold('reload','다시 확인')}`,{close:false});}else{if(!loaded.data||loaded.recovered||loaded.migrated)save();render();if(loaded.recovered)tip('복구 사본에서 진행을 되살렸습니다.',3200);}})();
+</script>
+</body></html>
