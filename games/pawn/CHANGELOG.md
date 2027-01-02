@@ -2,6 +2,18 @@
 
 [게임 시작](https://superedbull.github.io/Kai_Studio/games/pawn/) · [KAI Studio](https://superedbull.github.io/Kai_Studio/)
 
+## 1.2.0　경쟁 감정사　2027.01.03
+
+낙찰봉이 떨어지기 전, 맞은편의 감정사가 손을 듭니다. 이번엔 한 점을 두고 어디까지 가격을 올리시겠어요?
+
+- 제목에서 **경쟁 감정사**를 선택하면 저장 없이 바로 입찰할 수 있습니다. 무한 경영에서는 출장지 한 곳에서 두 자리를 조사한 뒤 제안을 누르세요. 혼자 감정해도 됩니다.
+- 윤미란은 두 번째 호가에서 강하게 나오고 장기태는 큰 호가에 물러설 때가 있습니다. 권이준은 과감한 입찰에 더 비싸게 맞섭니다. 세 번 안에 1만원 또는 3만원씩 올려 보세요.
+- 나눔을 포기하고 상대의 한도를 읽거나 첫 맞불까지 한 점씩 나눠 다른 물건을 3만원 싸게 받을 수 있습니다. 낙찰품은 매입 목록에 고정되고 진품일 때만 6만원을 더 받습니다. 낙찰 뒤 빈손으로 철수하면 평판이 1 내려갑니다.
+- 출장 정산 뒤 손님 한 명과 거래를 마치세요. 놓친 물건도 돌아옵니다. 수리표, 선적 기록, 영화표에 남겨진 단서로 사연을 밝혀 보세요.
+- 기존 1.1.0 장부와 조사 중인 현장을 이어서 플레이할 수 있습니다.
+
+**Rival Appraisers** · Three rivals bid differently. Raise by 10,000 or 30,000 won up to three times. Read your rival or take a discount by splitting the lot. Win an authentic piece for a 60,000 won resale bonus. After your next customer, a repair slip, shipping record or cinema ticket reveals the next chapter. Existing trips and saves carry over.
+
 ## 1.1.0　출장 감정사　2026.12.31
 
 무한 경영의 영업대에서 하루 한 번 출장에 나설 수 있습니다. 제목 화면에서 **출장 감정사 → 바로 체험**을 누르면 내 가게의 기록을 바꾸지 않고 연습합니다.
