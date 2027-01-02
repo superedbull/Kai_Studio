@@ -15,7 +15,8 @@
 <td width="50%" valign="top">
 <a href="https://superedbull.github.io/Kai_Studio/games/dice/"><img src="art/dice.jpg" alt="용과 대장장이 사이에 떠오른 황금 주사위"></a>
 <h3>주사위 대장장이</h3>
-<p>전략 로그라이트 · v6.0.1</p>
+<p>전략 로그라이트 · v6.1</p>
+<p><a href="https://dice-smith.nearbyclove128.chatgpt.site/#trials">전설의 시련</a>에서 영웅마다 다른 무기를 빌려 왕관 10개를 모아 보세요. <a href="https://dice-smith.nearbyclove128.chatgpt.site/#growth">성장 길잡이</a>는 지금 쓸 조합과 다음에 강화할 장비를 추천합니다.</p>
 <p><a href="https://dice-smith.nearbyclove128.chatgpt.site/#learn">조합·강화 연습</a>에서 화염과 맹독으로 독불 폭발을 만들고, 주사위 합성과 장비 강화를 연습하세요. 원정 재료가 들지 않습니다.</p>
 <p><a href="https://dice-smith.nearbyclove128.chatgpt.site/#legend">전설 공방</a>에서 영웅별 전용 무기 10종과 최종 진화를 미리 보세요. 원정과 주간 도전의 보스를 처치해 얻은 불씨로 무기를 제작하고 강화할 수 있습니다.</p>
 <p><a href="https://dice-smith.nearbyclove128.chatgpt.site/#rush">각성 보스 연속전</a>에서 매일 달라지는 보스 5종에 도전하세요. 짝수 턴에 필살기를 막으며 체력을 지키고 전용 강화를 모아 S등급을 노려 보세요. </p>
